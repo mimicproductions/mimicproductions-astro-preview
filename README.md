@@ -88,3 +88,10 @@ Review image assets are cached outside the repository after validating their pub
 
 
 Blog cover images span the full title-container width and retain their natural aspect ratio. Blog headers use content height instead of shrinking the cover into a viewport-height frame. All 112 individual post pages were checked at five widths, including the 98 pages with cover images.
+
+
+## Footer subscriptions and community dialog
+
+The six social links sit below the company description. Newsletter and community actions use two responsive footer cards. The newsletter button links to the existing LinkedIn subscription flow, with a blue hover treatment and reduced-motion support.
+
+Community signup opens a centred native dialog with a blurred backdrop, a top-right close button, outside-click and Escape dismissal, and background scroll locking. The existing Wix form handles required fields, consent and contact details. A successful signup shows a thank-you message inside the dialog and stays on the current page, even if the Wix form has a redirect configured. Verification reads the real Wix schema and mocks submission writes, so no test registrations reach Wix.

@@ -8,7 +8,7 @@ for(const host of document.querySelectorAll<HTMLFormElement>('form[data-mp-enqui
  function start(){if(host.dataset.started)return;host.dataset.started='true';const formId=host.dataset.formId||config.formId;getForm(formId).then(form=>{
   store=createFormStore({formId,initialForm:form});
   store.subscribe((state:any)=>{
-   if(state.outcome){host.replaceChildren();const success=document.createElement('p');success.className='mp-form-success';success.setAttribute('role','status');success.textContent=state.outcome.message||host.dataset.successMessage||'Thank you. Your enquiry has been submitted.';host.append(success);if(state.outcome.url)location.assign(state.outcome.url);return;}
+   if(state.outcome){host.replaceChildren();const success=document.createElement('p');success.className='mp-form-success';success.setAttribute('role','status');success.textContent=host.dataset.successMessage||state.outcome.message||'Thank you. Your enquiry has been submitted.';host.append(success);if(host.closest('dialog')){host.closest('dialog')!.classList.add('mp-dialog-submitted');success.tabIndex=-1;success.focus();}if(state.outcome.url&&!host.hasAttribute('data-stay-on-page'))location.assign(state.outcome.url);return;}
    if(state.closed){status.textContent=state.form?.disabledMessage||'This form is no longer accepting enquiries.';submit.disabled=true;return;}
    if(!state.form)return;
    const sig=JSON.stringify(state.form.fields.map((f:any)=>[f.target,f.control,f.label,f.required,f.choices]));

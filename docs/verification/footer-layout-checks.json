@@ -1,0 +1,102 @@
+[
+  {
+    "test": "Footer identity and actions fit 1920",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1440",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1101",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1100",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1024",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 768",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 390",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 320",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Newsletter uses LinkedIn hover styling",
+    "pass": true
+  }
+]

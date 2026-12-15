@@ -1,0 +1,179 @@
+[
+  {
+    "test": "Footer identity and actions fit 1920",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1440",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1101",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1100",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 1024",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 768",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 390",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Footer identity and actions fit 320",
+    "pass": true,
+    "socialBelow": true,
+    "icons": 6,
+    "iconsSameRow": true,
+    "outsideAbout": 0,
+    "columns": 4,
+    "actions": 2,
+    "newsletterLinkedIn": true,
+    "overflow": 0
+  },
+  {
+    "test": "Newsletter uses LinkedIn hover styling",
+    "pass": true
+  },
+  {
+    "test": "Existing Wix community form loads",
+    "pass": true
+  },
+  {
+    "test": "Centered blurred modal 1440x900",
+    "pass": true,
+    "centered": true,
+    "inside": true,
+    "blur": "blur(8px)",
+    "closeAtTopRight": true,
+    "locked": true
+  },
+  {
+    "test": "Centered blurred modal 768x900",
+    "pass": true,
+    "centered": true,
+    "inside": true,
+    "blur": "blur(8px)",
+    "closeAtTopRight": true,
+    "locked": true
+  },
+  {
+    "test": "Centered blurred modal 390x844",
+    "pass": true,
+    "centered": true,
+    "inside": true,
+    "blur": "blur(8px)",
+    "closeAtTopRight": true,
+    "locked": true
+  },
+  {
+    "test": "Centered blurred modal 320x568",
+    "pass": true,
+    "centered": true,
+    "inside": true,
+    "blur": "blur(8px)",
+    "closeAtTopRight": true,
+    "locked": true
+  },
+  {
+    "test": "Centered blurred modal 844x390",
+    "pass": true,
+    "centered": true,
+    "inside": true,
+    "blur": "blur(8px)",
+    "closeAtTopRight": true,
+    "locked": true
+  },
+  {
+    "test": "Required fields prevent an empty signup",
+    "pass": true
+  },
+  {
+    "test": "Consent is required",
+    "pass": true
+  },
+  {
+    "test": "Signup uses the existing Wix form and carries contact details",
+    "pass": true
+  },
+  {
+    "test": "Thank-you stays in the popup despite a configured redirect",
+    "pass": true
+  },
+  {
+    "test": "Cross closes and unlocks the page",
+    "pass": true
+  },
+  {
+    "test": "Clicking outside closes the popup",
+    "pass": true
+  },
+  {
+    "test": "Escape closes the popup",
+    "pass": true
+  }
+]
