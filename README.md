@@ -29,7 +29,7 @@ Use the Python environment where `requirements.txt` was installed. Run the build
 
 ## Typography and navigation
 
-The preview loads the original live-site Helvetica Light and Nimbus Sans font faces from the same Wix font CDN. The service templates retain their Arial text where used in production. Shared services, industries and company mega menus support keyboard navigation, Escape and outside-click dismissal, with an accordion layout on smaller screens. Background videos have no visible pause buttons and respect reduced-motion preferences.
+The preview loads the original live-site Helvetica Light and Nimbus Sans font faces from the same Wix font CDN. The service templates retain their Arial text where used in production. Shared services, industries and company mega menus support keyboard navigation, Escape and outside-click dismissal, with an accordion layout on smaller screens. Mega menu text matches the 13px main navigation, without directional link arrows. Background videos have no visible pause buttons and respect reduced-motion preferences.
 
 ## Enquiries and other integrations
 
