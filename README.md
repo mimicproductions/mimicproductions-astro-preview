@@ -72,3 +72,7 @@ The footer includes the Mimic Productions logo and six social icons. Join Our Co
 All 301 media heroes fit within the available screen height below the sticky header. The title and visual stay in the first screen; supporting copy flows into a separate section when the screen is too short. Hero placement, visible titles, image bounds and horizontal overflow are checked at five desktop, phone and landscape sizes. Static pages use a consistent dark palette, with decorative raster arrows removed and legacy text colours corrected.
 
 All 42 project pages use artwork-led heroes, project facts, alternating story sections, contribution cards, credits and an accessible image gallery with close, previous/next and keyboard controls. Existing project copy and SEO headings are retained.
+
+## Static body alignment
+
+Static page bodies use a native document flow with the obsolete Wix canvas dimensions removed. Long video sections pair readable copy with a visible, controllable player; video-only sections span the content grid. Text-only sections use heading/body columns or balanced prose columns on desktop and stack on phones. Recovered project images use a responsive gallery. All words and SEO headings are preserved. The 39 static bodies pass 117 desktop/tablet/phone checks for unused columns, empty sections, text bounds and horizontal overflow.
