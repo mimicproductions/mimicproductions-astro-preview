@@ -24,6 +24,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - run: npm run build:production
+      - run: npm run check:seo:production
       - run: npm run build
         env:
           PREVIEW_BASE: /mimicproductions-astro-preview

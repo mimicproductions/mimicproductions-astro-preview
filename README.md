@@ -33,14 +33,22 @@ All 336 routes were checked from 320px phones through 1920px desktops. Original 
 
 ## Typography and navigation
 
-The preview loads the original live-site Helvetica Light and Nimbus Sans font faces from the same Wix font CDN. The service templates retain their Arial text where used in production. Shared services, industries and company mega menus support keyboard navigation, Escape and outside-click dismissal, with an accordion layout on smaller screens. Mega menu text matches the 13px main navigation, without directional link arrows. Background videos have no visible pause buttons and respect reduced-motion preferences.
+The preview loads the original live-site Helvetica Light and Nimbus Sans font faces from the same Wix font CDN. Shared services, industries and company mega menus support keyboard navigation, Escape and outside-click dismissal, with an accordion layout on smaller screens. Mega menu text matches the 13px main navigation, without directional link arrows. Background videos have no visible pause buttons and respect reduced-motion preferences.
 
 ## Enquiries and other integrations
 
 Enquiry buttons open the existing production contact form. The retained contact-page fields are disabled in the preview, with a link to the working form. No preview submissions are sent to Wix. External video/project destinations remain linked. Wix applications and visitor analytics have not been reimplemented.
 
-This is a separate review deployment. A production switch still needs direct enquiry integration, consent and analytics configuration, redirect and integration checks, and a production indexing configuration. There is no production cutover or CNAME in this project.
+This is a separate review deployment. A production switch still needs direct enquiry integration, consent and analytics configuration, redirect and integration checks, and a production cutover review. There is no production cutover or CNAME in this project.
 
 ## Automated review
 
 Browser reviews use isolated contexts with service workers blocked and request interception installed before navigation. Tracker requests are blocked, including Wix BI, Visitor Analytics, Google Analytics/Tag Manager/Ads, Meta, Clarity and Hotjar. Network evidence is in `docs/verification/`. No real enquiries are submitted during review. Blocking browser analytics does not hide source requests from hosting or server logs.
+
+## Layout and SEO parity
+
+Shared heading levels, body text, spacing and logo-aligned content gutters are applied across the preview. The journal has a featured article and responsive cards. The footer reproduces the current live footer content, links, partner logos and desktop layout, with responsive columns.
+
+Background video scenes fit below the header using the available viewport height. On compact screens, dense descriptions flow below a shorter player instead of being clipped. Inline article videos retain playback controls and stay within the available screen height. Video layouts were checked at nine desktop, tablet, phone and landscape sizes.
+
+Preview builds remain noindex. `npm run build:production` writes `dist-production` with the original robots directives and sitemap files. Both build modes validate all 336 routes against the original metadata, meaningful H1/H2/H3 headings, canonical links, social tags, language, alternate links and structured data. The deployment workflow validates production parity before publishing the noindex preview.

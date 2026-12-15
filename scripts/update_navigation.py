@@ -23,7 +23,7 @@ header+=menu('SERVICES','Character services','From the first scan to the final c
 header+=menu('INDUSTRIES','Find your industry','Character production across film, games and beyond.',sectors[1:],sectors[0][1],'Explore all industries','industries',industries)
 header+='<a href="@@BASE@@/project">PROJECTS</a><a href="@@BASE@@/mimicverse">MIMICVERSE</a>'
 header+=menu('ABOUT','Inside Mimic','Meet our studio, our team and the way we work.',company,about[0][1],'About Mimic','company')
-header+='<a href="@@BASE@@/blog">JOURNAL</a><a class="mp-header-contact" href="@@BASE@@/contact-mimic-productions">LET’S TALK <span aria-hidden="true">↗</span></a></nav></header>'
+header+='<a href="@@BASE@@/blog">JOURNAL</a><a class="mp-header-contact" href="@@BASE@@/contact-mimic-productions">LET’S TALK</a></nav></header>'
 (data/'header.html').write_text(header)
 for r in json.loads((data/'routes.json').read_text()):
  p=data/'pages'/r['file'];d=json.loads(p.read_text());d['body']=re.sub(r'<header class="mp-header"[^>]*>.*?</header>',lambda _:header,d['body'],count=1,flags=re.S);p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')))

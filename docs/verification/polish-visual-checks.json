@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "slug": "",
+      "height": 13128,
+      "overflow": 0,
+      "images": 44,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "body-and-facial-rigging",
+      "height": 3970,
+      "overflow": 0,
+      "images": 15,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "blog",
+      "height": 3973,
+      "overflow": 0,
+      "images": 24,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "services/ai-avatars/holograms",
+      "height": 8635,
+      "overflow": 0,
+      "images": 29,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "",
+      "height": 14706,
+      "overflow": 0,
+      "images": 44,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "body-and-facial-rigging",
+      "height": 6537,
+      "overflow": 0,
+      "images": 15,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "blog",
+      "height": 9001,
+      "overflow": 0,
+      "images": 24,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "services/ai-avatars/holograms",
+      "height": 17198,
+      "overflow": 0,
+      "images": 29,
+      "failedImages": []
+    }
+  ],
+  "errors": []
+}

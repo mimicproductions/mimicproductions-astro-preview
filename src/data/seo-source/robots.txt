@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+# Block URL parameters
+Disallow: /*?lightbox=
+Disallow: /*?sort=
+Disallow: /*?filter=
+Disallow: /*?page=
+
+# Googlebot specific
+User-agent: Googlebot
+Disallow: /*?lightbox=
+
+# Ads bots optimization
+User-agent: AdsBot-Google-Mobile
+Disallow: /_api/
+Disallow: /_partials
+Disallow: /pro-gallery-webapp/
+
+User-agent: AdsBot-Google
+Disallow: /_api/
+Disallow: /_partials
+Disallow: /pro-gallery-webapp/
+
+# Optional bot control
+User-agent: dotbot
+Crawl-delay: 10
+
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+# Sitemap
+Sitemap: https://www.mimicproductions.com/sitemap.xml

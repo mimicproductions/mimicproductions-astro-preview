@@ -1,13 +1,15 @@
 ---
 import routes from '../data/routes.json';
+import footer from '../data/footer.html?raw';
+import {renderHead} from '../utils/seo';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 export function getStaticPaths(){return routes.map(r=>({params:{slug:r.slug||undefined},props:{file:r.file}}));}
 const {file}=Astro.props;
 const page=JSON.parse(readFileSync(`src/data/pages/${file}`,'utf8'));
-const assetVersion=createHash('sha256').update(['headless.css','headless.js','live-fonts.css','responsive.css'].map(f=>readFileSync(`public/assets/${f}`)).join('')).digest('hex').slice(0,12);
+const assetVersion=createHash('sha256').update(['headless.css','headless.js','live-fonts.css','responsive.css','site-polish.css'].map(f=>readFileSync(`public/assets/${f}`)).join('')).digest('hex').slice(0,12);
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');
-const rewrite=(s:string)=>s.replaceAll('@@BASE@@',base);
+const rewrite=(s:string)=>s.replaceAll('@@FOOTER@@',footer).replaceAll('@@BASE@@',base);
 ---
 <!DOCTYPE html>
-<html lang={page.lang||'en'}><head><Fragment set:html={rewrite(page.head)}/><link rel="stylesheet" href={`${base}/assets/live-fonts.css?v=${assetVersion}`}/><link rel="stylesheet" href={`${base}/assets/headless.css?v=${assetVersion}`}/><link rel="stylesheet" href={`${base}/assets/responsive.css?v=${assetVersion}`}/></head><body data-slug={page.slug} data-layout={page.native?'native':'legacy'}><Fragment set:html={rewrite(page.body)}/><script is:inline src={`${base}/assets/headless.js?v=${assetVersion}`}></script></body></html>
+<html lang={page.lang||'en'}><head><Fragment set:html={rewrite(renderHead(page.head,page.slug))}/><link rel="stylesheet" href={`${base}/assets/live-fonts.css?v=${assetVersion}`}/><link rel="stylesheet" href={`${base}/assets/headless.css?v=${assetVersion}`}/><link rel="stylesheet" href={`${base}/assets/responsive.css?v=${assetVersion}`}/><link rel="stylesheet" href={`${base}/assets/site-polish.css?v=${assetVersion}`}/></head><body id="mp-site" data-slug={page.slug} data-layout={page.native?'native':'legacy'}><Fragment set:html={rewrite(page.body)}/><script is:inline src={`${base}/assets/headless.js?v=${assetVersion}`}></script></body></html>

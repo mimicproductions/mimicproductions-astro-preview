@@ -1,4 +1,5 @@
 {
+  "production": false,
   "routes": 336,
   "baselineRoutes": 336,
   "errors": [],
