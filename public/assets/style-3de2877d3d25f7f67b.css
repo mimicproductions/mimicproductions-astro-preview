@@ -1,0 +1,24 @@
+/* END STYLABLE DIRECTIVE RULES */
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root{-st-extends: StylableButton;transition: all 0.2s ease, visibility 0s;background: #000000}
+
+/* START STYLABLE DIRECTIVE RULES */
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root:hover{background: #FFFFFF;border: 1px solid #000000}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root:hover .StylableButton2545352419__label{
+    color: #000000}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root:disabled{background: #E2E2E2}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root:disabled .StylableButton2545352419__label{color: #8F8F8F}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root:disabled .StylableButton2545352419__icon{fill: #8F8F8F}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root .StylableButton2545352419__container{transition: inherit}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root .StylableButton2545352419__label{transition: inherit;letter-spacing: 0em;margin: 0px 4px 0px 0px;display: inherited;text-shadow: none;font-family: avenir-lt-w01_35-light1475496,avenir-lt-w05_35-light,sans-serif;font-weight: normal;font-style: normal;font-size: 14px;color: #FFFFFF}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root .StylableButton2545352419__icon{transition: inherit;fill: #FFFFFF;width: 10px;height: 10px;margin: 0px 0px 0px 4px;display: none}
+
+#comp-mxiubpa94 .style-mxiubpaa2tib8__root:hover .StylableButton2545352419__icon{fill: #000000}

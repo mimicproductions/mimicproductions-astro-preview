@@ -1,0 +1,1718 @@
+[
+  {
+    "slug": "post/weight-painting-explained",
+    "title": "Weight Painting Explained: Skin Weights and Skinning in 3D Rigging",
+    "date": "2026-12-14",
+    "description": "What weight painting is, how skinning and skin weights work, linear vs dual quaternion skinning, a step-by-step workflow and fixes for common deformation problems.",
+    "image": "https://static.wixstatic.com/media/2471da_b112920ba88d4594befafd258313c24a~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_b112920ba88d4594befafd258313c24a~mv2.jpg",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/inverse-kinematics-explained",
+    "title": "Inverse Kinematics Explained: IK vs FK in Animation and Rigging",
+    "date": "2026-12-10",
+    "description": "What inverse kinematics is, how IK solvers work, IK vs FK, IK/FK switching, pole vectors, full body IK, mocap retargeting and IK in games explained simply.",
+    "image": "https://static.wixstatic.com/media/2471da_7c3db121221b4aadb54ec45c12f6e401~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_7c3db121221b4aadb54ec45c12f6e401~mv2.jpg",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ],
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/previs-explained",
+    "title": "What Is Previs? Previsualization Explained for Film, Games and Animation",
+    "date": "2026-12-07",
+    "description": "What previs is, how previsualization works step by step, previs vs pitchvis, techvis, stuntvis and postvis, tools, motion capture and AI previs explained.",
+    "image": "https://static.wixstatic.com/media/2471da_b9164e4ca4b7463b83c369f8e974a8d8~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_b9164e4ca4b7463b83c369f8e974a8d8~mv2.jpg",
+    "categories": [
+      [
+        "VFX",
+        "@@BASE@@/blog/categories/vfx"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ],
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/are-holograms-real",
+    "title": "Are Holograms Real? How True Holograms Work and Why Most \"Holograms\" Are Illusions",
+    "date": "2026-12-03",
+    "description": "Are holograms real? Learn how true holography works, why most concert and event holograms are illusions, the main hologram types and what is real in 2026.",
+    "image": "https://static.wixstatic.com/media/2471da_89ab016a875f4a4fb996a77f96cb6eed~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_89ab016a875f4a4fb996a77f96cb6eed~mv2.jpg",
+    "categories": [
+      [
+        "Hologram",
+        "@@BASE@@/blog/categories/hologram"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/pbr-textures-explained",
+    "title": "PBR Textures Explained: How Physically Based Materials Make 3D Characters Look Real",
+    "date": "2026-12-01",
+    "description": "What PBR textures are, the main maps (base color, metallic, roughness, normal), metal/rough vs spec/gloss workflows, and how studios use PBR for realistic characters.",
+    "image": "https://static.wixstatic.com/media/2471da_a651825021c54824980c9e89415a4c47~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_a651825021c54824980c9e89415a4c47~mv2.jpg",
+    "categories": [
+      [
+        "Character Texturing",
+        "@@BASE@@/blog/categories/character-texturing"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/normal-map-explained",
+    "title": "Normal Map Explained: How 3D Characters Get Fine Detail Without Heavy Geometry",
+    "date": "2026-11-27",
+    "description": "What a normal map is, how it works, tangent vs object space, OpenGL vs DirectX, baking from high to low poly, and how studios use normal maps on digital humans.",
+    "image": "https://static.wixstatic.com/media/2471da_0f57ab39ad244941beac20ec511e1a0e~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_0f57ab39ad244941beac20ec511e1a0e~mv2.jpg",
+    "categories": [
+      [
+        "Character Texturing",
+        "@@BASE@@/blog/categories/character-texturing"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/facial-action-coding-system-facs-explained",
+    "title": "Facial Action Coding System (FACS) Explained: How Studios Build Realistic Digital Faces",
+    "date": "2026-11-24",
+    "description": "What the Facial Action Coding System is, how FACS action units work, and how studios use FACS to build facial rigs, capture and animate digital humans.",
+    "image": "https://static.wixstatic.com/media/2471da_83da73856e3b41f0a400c93df79ab8e0~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_83da73856e3b41f0a400c93df79ab8e0~mv2.jpg",
+    "categories": [
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Performance Capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/uncanny-valley-digital-humans",
+    "title": "The Uncanny Valley: Why Digital Humans Feel Eerie and How Studios Cross It",
+    "date": "2026-11-18",
+    "description": "What the uncanny valley is, why near-human faces feel eerie, what the research says, and how studios use scanning, rigging and capture to cross it.",
+    "image": "https://static.wixstatic.com/media/2471da_c3d147d3745e430d89565e7af106e738~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_c3d147d3745e430d89565e7af106e738~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Performance Capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ],
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/uv-mapping-explained",
+    "title": "UV Mapping Explained: How 3D Characters Are Unwrapped for Realistic Texturing",
+    "date": "2026-11-12",
+    "description": "UV mapping explained: how 3D surfaces are unwrapped for texturing, where to place seams, how UDIMs and texel density work, and how studios UV digital humans.",
+    "image": "https://static.wixstatic.com/media/2471da_b630805da7334cc9810a29c625fb0e83~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_b630805da7334cc9810a29c625fb0e83~mv2.jpg",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ],
+      [
+        "Character Texturing",
+        "@@BASE@@/blog/categories/character-texturing"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-character-modeling-services-process-deliverables-and-studio-checklist",
+    "title": "3D Character Modeling Services: Process, Deliverables and Studio Checklist",
+    "date": "2026-11-09",
+    "description": "Compare 3D character modeling services by process, topology, textures, rig compatibility and delivery. Use this checklist before hiring a character studio.",
+    "image": "https://static.wixstatic.com/media/2471da_64c4c7b9b6024a528aafc871030400e0~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_64c4c7b9b6024a528aafc871030400e0~mv2.jpg",
+    "categories": [
+      [
+        "Character Texturing",
+        "@@BASE@@/blog/categories/character-texturing"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-scanning-cost-what-changes-the-price-of-a-digital-double",
+    "title": "3D Scanning Cost: What Changes the Price of a Digital Double?",
+    "date": "2026-11-09",
+    "description": "Understand 3D scanning cost for digital doubles, full-body scans and face scans. See which capture, cleanup, texture and delivery choices change the budget.",
+    "image": "https://static.wixstatic.com/media/2471da_5c0cea53917d48458981bd9890d983fe~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_5c0cea53917d48458981bd9890d983fe~mv2.jpg",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Digital Twin",
+        "@@BASE@@/blog/categories/digital-twin"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-human-production-from-capture-to-a-real-time-character",
+    "title": "Digital Human Production: From Capture to a Real-Time Character",
+    "date": "2026-11-09",
+    "description": "See how digital human production moves from scanning and facial capture to modelling, rigging, animation and real-time delivery for Unreal, film and interactive use.",
+    "image": "https://static.wixstatic.com/media/2471da_1fa5198e96fb45efb68d0b650611ece8~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_1fa5198e96fb45efb68d0b650611ece8~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ],
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-studio-guide-how-to-plan-a-professional-mocap-shoot",
+    "title": "Motion Capture Studio Guide: How to Plan a Professional Mocap Shoot",
+    "date": "2026-11-09",
+    "description": "Choose a motion capture studio with the right stage, camera system, crew and delivery pipeline. Use this practical checklist before booking a mocap shoot.",
+    "image": "https://static.wixstatic.com/media/2471da_38af11aac57a47909c8233ac186ad9b8~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_38af11aac57a47909c8233ac186ad9b8~mv2.jpg",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ],
+      [
+        "Performance Capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/metahuman-explained",
+    "title": "MetaHuman Explained: What It Does, What It Costs and When You Need a Custom Digital Human",
+    "date": "2026-11-04",
+    "description": "Learn what MetaHuman is, how Unreal Engine's digital character system works, and how scanning, animation and performance capture fit into production.",
+    "image": "https://static.wixstatic.com/media/2471da_76dfebce2db849748a98fe48c35f39bd~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_76dfebce2db849748a98fe48c35f39bd~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/retopology-explained",
+    "title": "Retopology Explained: Clean Topology for Scanned Digital Humans, Rigging and Real-Time",
+    "date": "2026-10-28",
+    "description": "Retopology explained: why scanned and sculpted meshes need clean topology, how edge loops help faces deform, and manual vs automatic vs AI retopology.",
+    "image": "https://static.wixstatic.com/media/2471da_16639ef17d5c422886f0679c39425050~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_16639ef17d5c422886f0679c39425050~mv2.jpg",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/blend-shapes-explained",
+    "title": "Blend Shapes Explained: How Digital Faces Move in Film, Games and Real-Time Avatars",
+    "date": "2026-10-21",
+    "description": "Blend shapes explained: how morph targets drive facial expressions, how FACS and ARKit shape sets work, and how studios build them for film, games and XR.",
+    "image": "https://static.wixstatic.com/media/2471da_d0f75ddbeb01447da9b2de688292aa47~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_d0f75ddbeb01447da9b2de688292aa47~mv2.jpg",
+    "categories": [
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/volumetric-video-explained",
+    "title": "Volumetric Video Explained: How Volumetric Capture Works for Film, XR and Digital Humans",
+    "date": "2026-10-16",
+    "description": "Learn how volumetric video records a performance in 3D, how it differs from motion capture and digital doubles, and what to check before a shoot.",
+    "image": "https://static.wixstatic.com/media/2471da_0484baa9d36446a2a481034a0974d29b~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_0484baa9d36446a2a481034a0974d29b~mv2.jpg",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ],
+      [
+        "Virtual Reality",
+        "@@BASE@@/blog/categories/virtual-reality"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/facial-animation-explained",
+    "title": "Facial Animation Explained: From Actor Performance to a Production Ready Digital Face",
+    "date": "2026-09-30",
+    "description": "Learn how facial animation turns expressions and speech into digital performance using keyframes, blendshapes, motion capture and real-time tracking.",
+    "image": "https://static.wixstatic.com/media/1a8f1f_a51770a8325f48b7b78ddd495ac66d25~mv2.jpg/v1/fill/w_1088,h_584,al_c,q_85/1a8f1f_a51770a8325f48b7b78ddd495ac66d25~mv2.jpg",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-subsurface-scattering-the-secret-behind-realistic-digital-human-skin",
+    "title": "What Is Subsurface Scattering? The Secret Behind Realistic Digital Human Skin",
+    "date": "2026-09-23",
+    "description": "Learn how subsurface scattering makes digital skin look realistic, how light moves through skin, and how artists control the effect in modern renderers.",
+    "image": "https://static.wixstatic.com/media/2471da_079a88e10d0e4302ab30d93b238d69c1~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_079a88e10d0e4302ab30d93b238d69c1~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-gaussian-splatting-vs-photogrammetry-vs-nerf",
+    "title": "3D Gaussian Splatting vs Photogrammetry vs NeRF: Which Method Fits Film, Games and XR?",
+    "date": "2026-09-18",
+    "description": "Explore 3D Gaussian splatting, photogrammetry, and NeRF for film and games. Discover their rendering speeds and production benefits.",
+    "image": "https://static.wixstatic.com/media/2471da_152475d3a0e547a7b4ff98a64adcf837~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_152475d3a0e547a7b4ff98a64adcf837~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/ai-3d-model-generator-vs-custom-3d-character-production",
+    "title": "AI 3D Model Generator vs Custom 3D Character Production: What Is Actually Production Ready?",
+    "date": "2026-09-10",
+    "description": "Explore whether AI 3D model generators are production ready compared with custom 3D character creation. Learn about professional workflows.",
+    "image": "https://static.wixstatic.com/media/2471da_09b6d5b929e244349798c320614297a1~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_09b6d5b929e244349798c320614297a1~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/best-3d-animation-software-for-character-production-maya-vs-blender-vs-3ds-max",
+    "title": "Best 3D Animation Software for Character Production: Maya vs Blender vs 3ds Max",
+    "date": "2026-09-01",
+    "description": "Compare Maya, Blender and 3ds Max for character production, including modeling, rigging, animation, rendering, pipeline fit, licensing and team needs.",
+    "image": "https://static.wixstatic.com/media/2471da_3c22cf40fbdd4ae196b5a443dcf6660e~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_3c22cf40fbdd4ae196b5a443dcf6660e~mv2.png",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ],
+      [
+        "Character Texturing",
+        "@@BASE@@/blog/categories/character-texturing"
+      ]
+    ]
+  },
+  {
+    "slug": "post/will-3d-holograms-replace-traditional-tv",
+    "title": "Will 3D Holograms Replace Traditional TV?",
+    "date": "2026-08-27",
+    "description": "Explore whether 3D holograms could replace traditional TV and how holographic technology, digital humans and motion capture shape entertainment.",
+    "image": "https://static.wixstatic.com/media/2471da_53b4812e050d45a389b2fbb637bce4a1~mv2.png/v1/fill/w_870,h_467,al_c,q_90/2471da_53b4812e050d45a389b2fbb637bce4a1~mv2.png",
+    "categories": [
+      [
+        "Hologram",
+        "@@BASE@@/blog/categories/hologram"
+      ]
+    ]
+  },
+  {
+    "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+    "title": "AI Video Generators vs VFX Studios: What Each Does Best",
+    "date": "2026-08-20",
+    "description": "Compare AI video generators with VFX studios across control, consistency, cost, revisions and quality. See when a hybrid production workflow works best.",
+    "image": "https://static.wixstatic.com/media/2471da_bad65d7572fc41b1ba3ead0a9d039599~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_bad65d7572fc41b1ba3ead0a9d039599~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-motion-capture-for-film",
+    "title": "Motion Capture for Film Explained",
+    "date": "2026-08-13",
+    "description": "Learn how motion capture supports film through performance capture, VFX workflows, digital humans and production-ready animation pipelines.",
+    "image": "https://static.wixstatic.com/media/2471da_d601d316135b42f499582157994968cf~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_d601d316135b42f499582157994968cf~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/virtual-influencer-how-they-re-made",
+    "title": "Virtual Influencer - How They're Made (Step-by-Step)",
+    "date": "2026-08-07",
+    "description": "Learn how to create a virtual influencer step by step using Mimic AI Studio. Design an AI avatar, add personality, generate videos, and publish online.",
+    "image": "https://static.wixstatic.com/media/2471da_7178b33b12ac4d6a9188dcd18e29bcb7~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_7178b33b12ac4d6a9188dcd18e29bcb7~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/artificial-intelligence-for-animation",
+    "title": "Artificial Intelligence for Animation",
+    "date": "2026-07-30",
+    "description": "How artificial intelligence for animation supports modelling, rigging, motion capture, facial performance, rendering, games, film, XR, and digital humans.",
+    "image": "https://static.wixstatic.com/media/2471da_d06c52680b9b41968d41c0f7f35ff86b~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_d06c52680b9b41968d41c0f7f35ff86b~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "Ai in Animation",
+        "@@BASE@@/blog/categories/ai-in-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/de-aging-in-film-and-television",
+    "title": "Digital De-Aging in Film: How VFX Makes Actors Look Younger",
+    "date": "2026-07-24",
+    "description": "Learn how digital de-aging works in film and TV using face scans, digital doubles, facial tracking, compositing and machine learning.",
+    "image": "https://static.wixstatic.com/media/2471da_fd5514c9b5c04d2a82610a19e604fa1b~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_fd5514c9b5c04d2a82610a19e604fa1b~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "VFX",
+        "@@BASE@@/blog/categories/vfx"
+      ]
+    ]
+  },
+  {
+    "slug": "post/ai-in-influencer-marketing",
+    "title": "AI in Influencer Marketing",
+    "date": "2026-07-16",
+    "description": "Explore how AI is reshaping influencer marketing through digital humans, virtual influencers, real-time production and scalable campaigns.",
+    "image": "https://static.wixstatic.com/media/2471da_6310bf3979af4ad18ea3df548ddf0b3f~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_6310bf3979af4ad18ea3df548ddf0b3f~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "virtual influencers",
+        "@@BASE@@/blog/categories/virtual-influencers"
+      ]
+    ]
+  },
+  {
+    "slug": "post/mimic-productions-ai-digital-humans-ifa-kick-off-2026",
+    "title": "Conversational AI Digital Humans at IFA Berlin 2026",
+    "date": "2026-07-14",
+    "description": "See how Mimic Productions presented real-time conversational AI and 3D digital humans at IFA Berlin 2026 for events and customer experiences.",
+    "image": "https://static.wixstatic.com/media/55f68b_2e44310ec05b4e9ba0e07012e2569134~mv2.jpg/v1/fill/w_1600,h_1069,al_c,q_85/55f68b_2e44310ec05b4e9ba0e07012e2569134~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "News",
+        "@@BASE@@/blog/categories/news"
+      ]
+    ]
+  },
+  {
+    "slug": "post/markerless-vs-marker-based-motion-capture",
+    "title": "Markerless vs Marker Based Motion Capture: Which Is Best?",
+    "date": "2026-07-09",
+    "description": "Compare markerless and marker-based motion capture by accuracy, setup, cost, cameras, suits and use cases for animation, sports and real-time production.",
+    "image": "https://static.wixstatic.com/media/2471da_c04200102682459bba354094d26d8d54~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_c04200102682459bba354094d26d8d54~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-scanning-studio-checklist-for-full-body-digital-doubles",
+    "title": "Full-Body 3D Scanning Studio Checklist",
+    "date": "2026-07-03",
+    "description": "Use this 3D scanning studio checklist to compare vendors, evaluate digital-double workflows and select the right full-body scanning partner.",
+    "image": "https://static.wixstatic.com/media/2471da_920713dab8b54d18b3cea41c17abdab4~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_920713dab8b54d18b3cea41c17abdab4~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/vfx-studios-use-ai-to-accelerate-digital-double-creation",
+    "title": "How VFX Studios Use AI for Digital Doubles",
+    "date": "2026-06-25",
+    "description": "Discover how VFX studios use AI to accelerate digital double creation for film and games through scanning, markerless motion solve, facial animation.",
+    "image": "https://static.wixstatic.com/media/2471da_a41110c9161d41e88c0b8871e7185ad8~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_a41110c9161d41e88c0b8871e7185ad8~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "VFX",
+        "@@BASE@@/blog/categories/vfx"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-animation-pipeline",
+    "title": "3D Animation Pipeline: From Concept to Final Render",
+    "date": "2026-06-19",
+    "description": "Follow the 3D animation pipeline from concept, modeling and rigging through layout, animation, lighting, rendering and compositing for film and games.",
+    "image": "https://static.wixstatic.com/media/2471da_a0668aedb5fd496db0a080dc4117841c~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_a0668aedb5fd496db0a080dc4117841c~mv2.png",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ],
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-services-for-games-and-film",
+    "title": "Motion Capture Services for Games and Film",
+    "date": "2026-06-12",
+    "description": "Learn how to choose motion capture services for games and film, including capture quality, cleanup, retargeting, rigging and delivery.",
+    "image": "https://static.wixstatic.com/media/2471da_60f9d26f65e147e786380040e3171cd1~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_60f9d26f65e147e786380040e3171cd1~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-motion-capture-and-how-is-it-used-in-ai-character-creation",
+    "title": "What Is Motion Capture and How Is It Used in AI Character Creation?",
+    "date": "2026-06-09",
+    "description": "Learn how motion capture supplies body and facial performance data for AI characters, digital humans and avatars across video, games and real-time applications.",
+    "image": "https://static.wixstatic.com/media/2471da_155148a30a224779828b59c325a4f69a~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_155148a30a224779828b59c325a4f69a~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/metahuman-vs-photogrammetry",
+    "title": "MetaHuman vs Photogrammetry: Which Creates Better Digital Humans?",
+    "date": "2026-06-05",
+    "description": "Compare MetaHuman and photogrammetry for realism, speed, custom likenesses, animation and real-time production in film, games and AI avatars.",
+    "image": "https://static.wixstatic.com/media/2471da_da35e4948c874b8da8ffef4d9d975e6d~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_da35e4948c874b8da8ffef4d9d975e6d~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/ai-video-generator-vs-real-time-digital-human",
+    "title": "AI Video Generators vs. Real-Time Digital Humans",
+    "date": "2026-06-02",
+    "description": "Compare AI video generators and real-time digital humans by speed, control, interaction, cost and use case for marketing, training, service and live events.",
+    "image": "https://static.wixstatic.com/media/2471da_6693e669291b43999e8db92baced4a99~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_6693e669291b43999e8db92baced4a99~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/4d-facial-capture-explained",
+    "title": "4D Facial Capture Explained",
+    "date": "2026-05-29",
+    "description": "Learn how 4D facial capture differs from 3D face scanning and facial mocap, and when each method fits real-time character pipelines.",
+    "image": "https://static.wixstatic.com/media/2471da_6ab2ac2ab2b0479ab4497820645b0bfd~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_6ab2ac2ab2b0479ab4497820645b0bfd~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/ai-avatar-vs-digital-human",
+    "title": "AI Avatar vs Digital Human: What’s the Difference?",
+    "date": "2026-05-27",
+    "description": "Compare AI avatars and digital humans by appearance, intelligence, interaction, production needs and use case, with clear examples for project planning.",
+    "image": "https://static.wixstatic.com/media/2471da_7f2c1a73c53847adaae67656f385b608~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_7f2c1a73c53847adaae67656f385b608~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-markerless-mocap",
+    "title": "How Markerless Motion Capture Works",
+    "date": "2026-05-22",
+    "description": "Learn how markerless motion capture tracks movement without suits or markers, what cameras and AI models it uses, and where its accuracy fits production needs.",
+    "image": "https://static.wixstatic.com/media/2471da_d87868d96af74b2582c2b1359ef526c2~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_d87868d96af74b2582c2b1359ef526c2~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-scanning-technologies",
+    "title": "3D Scanning Technologies - What is 3D Scanning and How Does it Work?",
+    "date": "2026-05-19",
+    "description": "Compare photogrammetry, structured light, laser and full-body 3D scanning. Learn how capture methods differ and where each fits in production.",
+    "image": "https://static.wixstatic.com/media/2471da_f01518ff342c4369a74ffc6484c71935~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_f01518ff342c4369a74ffc6484c71935~mv2.png",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-digital-fashion-is-replacing-traditional-photoshoots",
+    "title": "Why 3D Digital Fashion Is Replacing Traditional Photoshoots",
+    "date": "2026-05-15",
+    "description": "Learn why 3D digital fashion can replace some photoshoots through faster production, reusable assets and realistic garment visualisation.",
+    "image": "https://static.wixstatic.com/media/2471da_f8a2a16768564fce8260a7509735818d~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_f8a2a16768564fce8260a7509735818d~mv2.png",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-hair-and-cloth-simulation-in-3d-characters",
+    "title": "Hair and Cloth Simulation for 3D Characters",
+    "date": "2026-05-12",
+    "description": "Learn what hair and cloth simulation in 3D characters really involves, why it is technically difficult, and how production pipelines affect realism.",
+    "image": "https://static.wixstatic.com/media/2471da_a2aa8b376a064491876ec1be9e80e98a~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_a2aa8b376a064491876ec1be9e80e98a~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/building-digital-athletes-how-sports-and-fitness-brands",
+    "title": "How Brands Build Digital Athletes",
+    "date": "2026-05-08",
+    "description": "Learn how sports and fitness brands create digital athletes using 3D scanning, motion capture and animation for campaigns, training and interactive experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_6ed89518f9b84507b75b4285193404bc~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_6ed89518f9b84507b75b4285193404bc~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Digital Twin",
+        "@@BASE@@/blog/categories/digital-twin"
+      ]
+    ]
+  },
+  {
+    "slug": "post/why-advertisers-are-choosing-ai-digital-humans-over-human-talent",
+    "title": "Why Advertisers Choose AI Digital Humans",
+    "date": "2026-05-05",
+    "description": "Learn why advertisers use AI digital humans for scalable campaigns, localisation, continuity and long-term control of brand assets.",
+    "image": "https://static.wixstatic.com/media/2471da_8d9be2a4abb64303bb0f635ab7584f45~mv2.png/v1/fill/w_1305,h_701,al_c,q_90/2471da_8d9be2a4abb64303bb0f635ab7584f45~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/embodied-ai-vs-physical-ai",
+    "title": "Embodied AI vs. Physical AI",
+    "date": "2026-04-30",
+    "description": "Compare embodied AI and physical AI, including agents, robots, sensors, simulation and real-world interaction, with examples of how each term is used.",
+    "image": "https://static.wixstatic.com/media/2471da_ef1446e4a18e41c08fc14d262dbd775b~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_ef1446e4a18e41c08fc14d262dbd775b~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/difference-between-mixed-reality-and-extended-reality",
+    "title": "Difference Between Mixed Reality and Extended Reality",
+    "date": "2026-04-28",
+    "description": "Learn the difference between mixed reality and extended reality, how MR fits within XR, and how both relate to AR and VR hardware, software and experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_010201eff3da4c2b817ef1ae77e09395~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_010201eff3da4c2b817ef1ae77e09395~mv2.png",
+    "categories": [
+      [
+        "Virtual Reality",
+        "@@BASE@@/blog/categories/virtual-reality"
+      ]
+    ]
+  },
+  {
+    "slug": "post/optical-vs-inertial-motion-capture",
+    "title": "Optical vs Inertial Motion Capture: Which Is Right for Your Studio?",
+    "date": "2026-04-24",
+    "description": "Compare optical and inertial motion capture for accuracy, cost, portability, cleanup and studio use across film, games and XR.",
+    "image": "https://static.wixstatic.com/media/2471da_1d773d84579b4e109ffb61477dd44de4~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_1d773d84579b4e109ffb61477dd44de4~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/full-body-3d-scanning-for-fashion-virtual-try-on",
+    "title": "Full Body 3D Scanning for Fashion & Virtual Try On",
+    "date": "2026-04-21",
+    "description": "See how full-body 3D scanning supports virtual try-on, digital fashion, garment fitting and avatar creation, from capture through production-ready assets.",
+    "image": "https://static.wixstatic.com/media/2471da_0805a07943a046078cc8bf1d145fb94f~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_0805a07943a046078cc8bf1d145fb94f~mv2.png",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-double-vs-digital-human",
+    "title": "Digital Double vs. Digital Human: what's the difference?",
+    "date": "2026-04-17",
+    "description": "Compare digital doubles and digital humans by purpose, likeness, animation, AI and control, with examples from film, advertising, training and live interaction.",
+    "image": "https://static.wixstatic.com/media/2471da_f955b9c4a36b4477904bfc7a2da1b7cc~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_f955b9c4a36b4477904bfc7a2da1b7cc~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Digital Twin",
+        "@@BASE@@/blog/categories/digital-twin"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-twins-in-events",
+    "title": "Digital Twins in Events: Transforming Event Management",
+    "date": "2026-04-14",
+    "description": "See how digital twins improve event planning, venue simulation, audience flow and live production for conferences, activations and entertainment.",
+    "image": "https://static.wixstatic.com/media/2471da_7307c832e27e4445b7566d57fb532589~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_7307c832e27e4445b7566d57fb532589~mv2.png",
+    "categories": [
+      [
+        "Digital Twin",
+        "@@BASE@@/blog/categories/digital-twin"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-for-sports",
+    "title": "Motion Capture for Sports Biomechanics & Athlete Training",
+    "date": "2026-04-10",
+    "description": "See how sports motion capture records athlete movement for performance analysis, training, games, digital humans and realistic animation.",
+    "image": "https://static.wixstatic.com/media/2471da_6adfdc2d828e4379b63adc692eaf4454~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_6adfdc2d828e4379b63adc692eaf4454~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-humans-in-retail",
+    "title": "Digital Humans in Retail: Personalisation at Scale with AI in Retail",
+    "date": "2026-04-07",
+    "description": "Explore how digital humans support retail through guided selling, real-time interaction, personalised service and scalable brand experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_8900bc5bed724a6ca6e3656d7c557b62~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_8900bc5bed724a6ca6e3656d7c557b62~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/real-time-facial-motion-capture",
+    "title": "Real-Time Facial Motion Capture",
+    "date": "2026-04-02",
+    "description": "Learn how real-time facial capture tracks expressions and speech, streams animation to a character, and supports games, live events and virtual production.",
+    "image": "https://static.wixstatic.com/media/2471da_e0bb06f9b80b4d3ebeb8b9be288d0708~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_e0bb06f9b80b4d3ebeb8b9be288d0708~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/animation-cleanup-in-character-production",
+    "title": "Animation Cleanup in Character Production",
+    "date": "2026-03-31",
+    "description": "Learn how animation cleanup removes jitter, foot sliding, collisions and data errors, then refines motion capture for games, film and real-time characters.",
+    "image": "https://static.wixstatic.com/media/2471da_c9faad763072490bbca0bec3f7295f94~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_c9faad763072490bbca0bec3f7295f94~mv2.png",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-in-animation",
+    "title": "How Motion Capture Works in Animation",
+    "date": "2026-03-27",
+    "description": "Follow motion capture in animation from performer recording to solving, retargeting and animator polish. See how mocap and keyframe work fit together.",
+    "image": "https://static.wixstatic.com/media/2471da_f3e32d24a4fa4e7fb4a6bdbdce83b3b1~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_f3e32d24a4fa4e7fb4a6bdbdce83b3b1~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ],
+      [
+        "Performance Capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-human-could-change-life-for-patients",
+    "title": "How a Digital Human Could Change Life for Patients",
+    "date": "2026-03-24",
+    "description": "Explore how digital humans can support patient communication, rehabilitation, remote care and more human-centred healthcare experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_2600abbd945a4e8b8e69e9464b48c4dd~mv2.png/v1/fill/w_1305,h_701,al_c,q_90/2471da_2600abbd945a4e8b8e69e9464b48c4dd~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-in-game-development",
+    "title": "How Motion Capture Works in Game Development",
+    "date": "2026-03-20",
+    "description": "Learn how game studios plan, record and process motion capture for gameplay, cinematics and characters, including cleanup, retargeting and engine integration.",
+    "image": "https://static.wixstatic.com/media/2471da_15bc21ad668a4a04b712ea6ac9a84964~mv2.png/v1/fill/w_1305,h_701,al_c,q_90/2471da_15bc21ad668a4a04b712ea6ac9a84964~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ],
+      [
+        "Performance Capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/cgi-vs-vfx-vs-sfx",
+    "title": "CGI vs VFX: What’s the Difference, and Where Does SFX Fit?",
+    "date": "2026-03-17",
+    "description": "Compare CGI, VFX and SFX with clear production examples. Learn what each term means, where they overlap and which approach fits a film or animation project.",
+    "image": "https://static.wixstatic.com/media/2471da_d58bebc169b04d7eb6fa203fe6255b29~mv2.png/v1/fill/w_1305,h_701,al_c,q_90/2471da_d58bebc169b04d7eb6fa203fe6255b29~mv2.png",
+    "categories": [
+      [
+        "VFX",
+        "@@BASE@@/blog/categories/vfx"
+      ]
+    ]
+  },
+  {
+    "slug": "post/holobox-is-changing-movie-promotions",
+    "title": "How Holobox Is Changing Movie Promotions",
+    "date": "2026-03-13",
+    "description": "Plan Holobox content for movie promotions: filmed talent or digital characters, display requirements, rights, venue testing and campaign measurement.",
+    "image": "https://static.wixstatic.com/media/2471da_da0f001bebc943878baff84343d64675~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_da0f001bebc943878baff84343d64675~mv2.png",
+    "categories": [
+      [
+        "Hologram",
+        "@@BASE@@/blog/categories/hologram"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/can-ai-replace-actors-here-s-how-digital-double-tech-works",
+    "title": "Can AI Replace Actors? Here’s How Digital Double Tech Works",
+    "date": "2026-03-10",
+    "description": "Can AI replace actors? Learn how digital doubles are made, where AI fits, and why performance, consent, rights and human direction still matter.",
+    "image": "https://static.wixstatic.com/media/2471da_36978d46036a44d987091fae848dfa63~mv2.png/v1/fill/w_1305,h_701,al_c,q_90/2471da_36978d46036a44d987091fae848dfa63~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "Digital Twin",
+        "@@BASE@@/blog/categories/digital-twin"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-face-scanning",
+    "title": "3D Face Scanning: How It Works, Accuracy and Production Uses",
+    "date": "2026-03-06",
+    "description": "See how 3D face scanning captures likeness for digital doubles, what affects scan quality, and how geometry and textures move into a character pipeline.",
+    "image": "https://static.wixstatic.com/media/2471da_15d9e44067014550bf4039ece5cbfa2b~mv2.png/v1/fill/w_1305,h_701,al_c,q_90/2471da_15d9e44067014550bf4039ece5cbfa2b~mv2.png",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ]
+    ]
+  },
+  {
+    "slug": "post/virtual-influencers-for-fashion",
+    "title": "Virtual Influencers for Fashion: Lookbooks, Runways, and Campaigns",
+    "date": "2026-03-03",
+    "description": "Learn how virtual influencers are created and used across fashion lookbooks, runway content, campaigns and scalable brand storytelling.",
+    "image": "https://static.wixstatic.com/media/2471da_daa3666c050e4d44817765411681f691~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_daa3666c050e4d44817765411681f691~mv2.png",
+    "categories": [
+      [
+        "virtual influencers",
+        "@@BASE@@/blog/categories/virtual-influencers"
+      ]
+    ]
+  },
+  {
+    "slug": "post/embodied-ai-for-digital-characters",
+    "title": "Embodied AI for Digital Characters",
+    "date": "2026-02-27",
+    "description": "Learn how embodied AI gives digital characters perception, memory and real-time behavior for training, customer service, games and live experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_e946418cb5db43699ba288b7d3443200~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_e946418cb5db43699ba288b7d3443200~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/facial-rigging-the-art-and-science-of-character-animation",
+    "title": "Facial Rigging: Blendshapes, Joints and Production Tests",
+    "date": "2026-02-25",
+    "description": "Learn how facial rigs use joints, blendshapes and corrective shapes, plus the expression and capture tests to run before approving a character rig.",
+    "image": "https://static.wixstatic.com/media/2471da_719d9d2bba824b7b914aa9b952d0f116~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_719d9d2bba824b7b914aa9b952d0f116~mv2.png",
+    "categories": [
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/virtual-production-workflow",
+    "title": "Virtual Production Workflow: Previs, On Set, and Post",
+    "date": "2026-02-20",
+    "description": "Explore the virtual production workflow from previs and environment building to on-set volume capture and post-production refinement.",
+    "image": "https://static.wixstatic.com/media/2471da_6b969d4a81fa408c893be8322c956fa5~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_6b969d4a81fa408c893be8322c956fa5~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/facial-mocap-vs-face-tracking",
+    "title": "Facial Mocap vs Face Tracking: Practical Differences",
+    "date": "2026-02-17",
+    "description": "Compare facial motion capture and face tracking by data, accuracy, equipment and output, with use cases for animation, avatars, games and live applications.",
+    "image": "https://static.wixstatic.com/media/2471da_0cefe5e236904d07b63124ca8ad57c57~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_0cefe5e236904d07b63124ca8ad57c57~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/holograms-vs-ar-vs-vr",
+    "title": "Holograms vs AR vs VR: Choosing the Right Format",
+    "date": "2026-02-15",
+    "description": "Compare holograms, augmented reality and virtual reality by hardware, viewing experience, interaction and use cases for events, training and entertainment.",
+    "image": "https://static.wixstatic.com/media/2471da_d557e669251d4cb98f5b3a646156d1e3~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_d557e669251d4cb98f5b3a646156d1e3~mv2.png",
+    "categories": [
+      [
+        "Hologram",
+        "@@BASE@@/blog/categories/hologram"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "Virtual Reality",
+        "@@BASE@@/blog/categories/virtual-reality"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-a-digital-human",
+    "title": "What Is a Digital Human: Definition, Examples, and Use Cases",
+    "date": "2026-02-10",
+    "description": "Learn what a digital human is, how realistic characters are created and animated, and where companies use them in media, training and interactive experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_57eae464024745bb9664d30227a87062~mv2.png/v1/fill/w_1305,h_701,al_c,q_90/2471da_57eae464024745bb9664d30227a87062~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/live-performances-with-digital-humans",
+    "title": "Live Performances with Digital Humans: What You Need to Plan",
+    "date": "2026-02-06",
+    "description": "Plan live digital-human performances, from character creation and motion capture to real-time engines, ethics and on-site operation.",
+    "image": "https://static.wixstatic.com/media/2471da_fbb7f40a2f9f49829591dbc721ab8f3e~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_fbb7f40a2f9f49829591dbc721ab8f3e~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-humans-in-customer-experience",
+    "title": "Digital Humans in Customer Experience: Benefits and Limits",
+    "date": "2026-02-03",
+    "description": "See how digital humans support customer service, sales and guided experiences, where they help, and when human oversight is still necessary.",
+    "image": "https://static.wixstatic.com/media/2471da_4ca8fad600b046d7b2caaf2c440cf2ef~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_4ca8fad600b046d7b2caaf2c440cf2ef~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-twins-in-fashion-industry",
+    "title": "What Is a Digital Twin in Apparel Manufacturing?",
+    "date": "2026-01-30",
+    "description": "Learn what a digital twin means in apparel manufacturing and how fashion teams use virtual samples, fit data and 3D garments to improve product development.",
+    "image": "https://static.wixstatic.com/media/2471da_63755bc0b34f404dafeae278d5248801~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_63755bc0b34f404dafeae278d5248801~mv2.png",
+    "categories": [
+      [
+        "Digital Twin",
+        "@@BASE@@/blog/categories/digital-twin"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-character-texturing-skin-realism",
+    "title": "3D Character Texturing: Skin Maps, Shaders and Workflow",
+    "date": "2026-01-28",
+    "description": "Learn the 3D character texturing workflow for realistic skin, including UVs, UDIMs, texture maps, roughness, displacement and subsurface scattering.",
+    "image": "https://static.wixstatic.com/media/2471da_04681232d5e64823a2b4c0f576ced83c~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_04681232d5e64823a2b4c0f576ced83c~mv2.png",
+    "categories": [
+      [
+        "Character Texturing",
+        "@@BASE@@/blog/categories/character-texturing"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-doubles-vs-digital-twins",
+    "title": "Digital Double vs Digital Twin: Differences and Uses",
+    "date": "2026-01-23",
+    "description": "A digital double recreates appearance and performance. A digital twin models a real system using data. Compare their workflows, uses and project requirements.",
+    "image": "https://static.wixstatic.com/media/2471da_3c6ac1132fa6451e984937c1e1c8b247~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_3c6ac1132fa6451e984937c1e1c8b247~mv2.png",
+    "categories": [
+      [
+        "Digital Twin",
+        "@@BASE@@/blog/categories/digital-twin"
+      ]
+    ]
+  },
+  {
+    "slug": "post/ai-vs-traditional-animation",
+    "title": "AI vs Traditional Animation: Control, Revisions and Cost",
+    "date": "2026-01-20",
+    "description": "Compare AI-assisted and traditional animation by creative control, editable assets, consistency and revision work. Choose a workflow around your actual shot.",
+    "image": "https://static.wixstatic.com/media/2471da_57eaea598da448d8bde786af165b27ec~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_57eaea598da448d8bde786af165b27ec~mv2.png",
+    "categories": [
+      [
+        "Ai in Animation",
+        "@@BASE@@/blog/categories/ai-in-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-body-scanning-vs-photogrammetry",
+    "title": "3D Body Scanning vs Photogrammetry: When to Use Each",
+    "date": "2026-01-16",
+    "description": "Compare 3D body scanning and photogrammetry by capture setup, speed, accuracy, texture quality and use cases for avatars, fashion, VFX and digital humans.",
+    "image": "https://static.wixstatic.com/media/2471da_5eca24b74b014289b266f18d4baeff61~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_5eca24b74b014289b266f18d4baeff61~mv2.png",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ]
+    ]
+  },
+  {
+    "slug": "post/rigging-for-real-time",
+    "title": "Rigging for Real Time: Keeping Performance High",
+    "date": "2026-01-13",
+    "description": "Learn how real-time rigs balance deformation quality and performance, with practical requirements for games, Unreal Engine, avatars and virtual production.",
+    "image": "https://static.wixstatic.com/media/2471da_2484b80972bd415ab76c0362476d104b~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_2484b80972bd415ab76c0362476d104b~mv2.png",
+    "categories": [
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/performance-capture-explained",
+    "title": "Performance Capture Explained. How Human Movement Becomes Animation",
+    "date": "2026-01-06",
+    "description": "Learn how performance capture turns body, face and voice into believable digital characters for film, games and real-time experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_aed01c80096f47cf880ed122e020b59e~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_aed01c80096f47cf880ed122e020b59e~mv2.png",
+    "categories": [
+      [
+        "Performance Capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-doubles-in-hollywood-the-future-of-acting",
+    "title": "Digital Doubles in Hollywood: The Future of Acting?",
+    "date": "2025-12-30",
+    "description": "Learn how film studios create digital doubles using scanning, motion capture, facial animation and VFX, plus where consent and performance rights matter.",
+    "image": "https://static.wixstatic.com/media/2471da_5070eb4f074346e1918871766f0bb986~mv2.jpg/v1/fill/w_1305,h_701,al_c,q_85/2471da_5070eb4f074346e1918871766f0bb986~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/will-digital-humans-replace-customer-service-agents",
+    "title": "Will Digital Humans Transform Customer Service?",
+    "date": "2025-12-23",
+    "description": "Explore how digital humans and AI avatars can support customer service, where human agents remain essential and how hybrid teams improve CX.",
+    "image": "https://static.wixstatic.com/media/2471da_72ae3b4425894fa7a55c817baa8e0a94~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_72ae3b4425894fa7a55c817baa8e0a94~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/from-concept-to-customer-interaction-how-mimic-studio-lets-you-build-human-like-avatars",
+    "title": "Building Human-Like Avatars with Mimic Studio",
+    "date": "2025-12-18",
+    "description": "See how Mimic Studio moves from character concept to customer interaction with avatar design, live conversation and scalable deployment.",
+    "image": "https://static.wixstatic.com/media/2471da_ee6b4797321141d8a72a2685f0a338de~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_ee6b4797321141d8a72a2685f0a338de~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/meet-mimic-studio",
+    "title": "Meet Mimic Studio: A One-Stop Platform for Designing AI Avatars",
+    "date": "2025-12-18",
+    "description": "See how Mimic Studio combines real-time digital humans, conversational AI and character animation for customer service, training, events and brand experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_61704fde688f4c3481aaf468857a5588~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_61704fde688f4c3481aaf468857a5588~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/the-rise-of-virtual-influencers",
+    "title": "What Are Virtual Influencers? How AI Influencers Work",
+    "date": "2025-12-11",
+    "description": "Learn how virtual influencers are created, how brands use AI influencers, and the benefits, costs and risks of digital personalities in campaigns.",
+    "image": "https://static.wixstatic.com/media/2471da_ea06b11146c24de4bdec301305a64879~mv2.png/v1/fill/w_1521,h_817,al_c,q_90/2471da_ea06b11146c24de4bdec301305a64879~mv2.png",
+    "categories": [
+      [
+        "virtual influencers",
+        "@@BASE@@/blog/categories/virtual-influencers"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-myths-debunked",
+    "title": "Motion Capture Myths Debunked: What Mocap Really Is - and Isn’t",
+    "date": "2025-12-09",
+    "description": "Separate common motion capture myths from reality, including cleanup, acting, animation quality, costs, suits and the role of animators after capture.",
+    "image": "https://static.wixstatic.com/media/2471da_ee488700cc244f92a52349efb132f6e9~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/2471da_ee488700cc244f92a52349efb132f6e9~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-vs-performance-capture",
+    "title": "Motion Capture vs. Performance Capture: Key Differences Explained",
+    "date": "2025-12-05",
+    "description": "Learn the difference between motion capture and performance capture, including body, face and voice recording, workflows, equipment and production uses.",
+    "image": "https://static.wixstatic.com/media/2471da_22cc5195eedf4aed834b424c5d54fe8e~mv2.png/v1/fill/w_1088,h_584,al_c,q_90/2471da_22cc5195eedf4aed834b424c5d54fe8e~mv2.png",
+    "categories": [
+      [
+        "performance capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ],
+      [
+        "Performance Capture",
+        "@@BASE@@/blog/categories/performance-capture"
+      ],
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/top-industries-adopting-digital-humans",
+    "title": "Top Industries Adopting Digital Humans",
+    "date": "2025-12-02",
+    "description": "Top Industries Adopting Digital Humans in 2026. Discover how entertainment, retail, sports, healthcare, education, and more are embracing digital humans.",
+    "image": "https://static.wixstatic.com/media/2471da_f071106f68f441ca8fba00e6dabf54ad~mv2.png/v1/fill/w_870,h_467,al_c,q_90/2471da_f071106f68f441ca8fba00e6dabf54ad~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/facial-motion-capture",
+    "title": "Facial Motion Capture Explained",
+    "date": "2025-11-28",
+    "description": "Learn how facial motion capture records expressions and speech, what cameras and markers are used, and how data becomes production-ready facial animation.",
+    "image": "https://static.wixstatic.com/media/2471da_fc442f3ccea543e5be84e6ad73dc11c1~mv2.jpg/v1/fill/w_1088,h_584,al_c,q_85/2471da_fc442f3ccea543e5be84e6ad73dc11c1~mv2.jpg",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-photogrammetry",
+    "title": "What Is Photogrammetry for 3D Character Scanning?",
+    "date": "2025-11-25",
+    "description": "Learn how photogrammetry turns overlapping photos into measurable 3D models, including capture setup, processing, accuracy and uses in VFX, games and scanning.",
+    "image": "https://static.wixstatic.com/media/2471da_8e91391b029c4fd8a8add96ee60f10b0~mv2.jpg/v1/fill/w_1196,h_642,al_c,q_85/2471da_8e91391b029c4fd8a8add96ee60f10b0~mv2.jpg",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-twins-a-beginner-guide",
+    "title": "Unlocking the Power of Digital Twins in Creative Industries",
+    "date": "2025-11-21",
+    "description": "Learn how digital twins work, their benefits and applications across entertainment, virtual production and real-world industries.",
+    "image": "https://static.wixstatic.com/media/2471da_272cb1a963874f519d47081659de600a~mv2.jpg/v1/fill/w_1088,h_584,al_c,q_85/2471da_272cb1a963874f519d47081659de600a~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/what-is-3d-character-modeling",
+    "title": "What Is 3D Character Modeling?",
+    "date": "2025-11-15",
+    "description": "Learn how 3D character modeling works, from concept and sculpting to topology, texturing and rigging, with examples for film, games and digital humans.",
+    "image": "https://static.wixstatic.com/media/2471da_864e4b2d9d7c4a01a4837be39cb4da22~mv2.jpg/v1/fill/w_1414,h_759,al_c,q_85/2471da_864e4b2d9d7c4a01a4837be39cb4da22~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-humans-are-changing-sports",
+    "title": "How Digital Humans Are Changing Sports Industries",
+    "date": "2025-11-14",
+    "description": "Explore how digital humans are changing sports through motion capture, AI avatars, athlete visualization, fan engagement and holographic experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_b5e624c88fd8442397149819639cc6e4~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/2471da_b5e624c88fd8442397149819639cc6e4~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/3d-printing-vs-3d-scanning",
+    "title": "3D Printing vs. 3D Scanning",
+    "date": "2025-11-11",
+    "description": "Compare 3D printing and 3D scanning, learn how each works and see how both technologies support digital humans, prototypes and production.",
+    "image": "https://static.wixstatic.com/media/2471da_416454ceea604f16a8c67df388e3977d~mv2.png/v1/fill/w_1305,h_700,al_c,q_90/2471da_416454ceea604f16a8c67df388e3977d~mv2.png",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ]
+    ]
+  },
+  {
+    "slug": "post/holograms-digital-humans-the-future-of-live-entertainment",
+    "title": "Holograms & Digital Humans: The Future of Live Entertainment",
+    "date": "2025-11-07",
+    "description": "See how holograms and digital humans are used in concerts, events and interactive shows, including capture, real-time animation and display requirements.",
+    "image": "https://static.wixstatic.com/media/2471da_efa4f030c4cc4634a23b79f5500df2f1~mv2.png/v1/fill/w_1414,h_759,al_c,q_90/2471da_efa4f030c4cc4634a23b79f5500df2f1~mv2.png",
+    "categories": [
+      [
+        "Hologram",
+        "@@BASE@@/blog/categories/hologram"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/the-ethics-of-artificial-intelligence",
+    "title": "Ethics of Artificial Intelligence and Digital Identity",
+    "date": "2025-11-04",
+    "description": "Understand AI ethics issues including bias, privacy, consent, transparency, ownership and accountability, with examples from creative technology.",
+    "image": "https://static.wixstatic.com/media/2471da_e4dd90b0617245efaa1065343dc97bfe~mv2.jpg/v1/fill/w_1088,h_584,al_c,q_85/2471da_e4dd90b0617245efaa1065343dc97bfe~mv2.jpg",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/psychology-of-digital-humans",
+    "title": "The Psychology of AI-Powered Digital Humans",
+    "date": "2025-11-01",
+    "description": "Learn why people trust or reject digital humans, how realism, eye contact and behavior affect perception, and what causes the uncanny valley response.",
+    "image": "https://static.wixstatic.com/media/2471da_0f7197f3428948978c55d9e07c19ab37~mv2.jpg/v1/fill/w_1088,h_584,al_c,q_85/2471da_0f7197f3428948978c55d9e07c19ab37~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/hologram-technology",
+    "title": "Hologram Technology: How It Works, Types and Uses",
+    "date": "2025-10-28",
+    "description": "Learn how hologram technology works, the difference between true holograms and holographic displays, and how 3D visuals are used in events and media.",
+    "image": "https://static.wixstatic.com/media/2471da_c3ffc31544074e5b9a3201e753acd1d1~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/2471da_c3ffc31544074e5b9a3201e753acd1d1~mv2.jpg",
+    "categories": [
+      [
+        "Hologram",
+        "@@BASE@@/blog/categories/hologram"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-twin-technology",
+    "title": "Digital Twin Technology: How It Works and Where 3D Fits",
+    "date": "2025-10-24",
+    "description": "Learn how digital twin technology works, what data and 3D assets it requires, and how teams use digital twins for simulation, training and operations.",
+    "image": "https://static.wixstatic.com/media/2471da_fd76f12c3eef4c46abbbe8ef46666d02~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/2471da_fd76f12c3eef4c46abbbe8ef46666d02~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/how-3d-character-modeling-enhances-realism-in-ai-avatars",
+    "title": "How 3D Character Modeling Enhances Realism in AI Avatars",
+    "date": "2025-10-21",
+    "description": "Learn how topology, anatomy, textures, shaders, hair and rigging make AI avatars look and move more realistically across video and real-time applications.",
+    "image": "https://static.wixstatic.com/media/2471da_796dbd125e1c4f13a9c9a3e11748b628~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/2471da_796dbd125e1c4f13a9c9a3e11748b628~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/deepfakes-vs-digital-humans-how-to-detect-the-difference",
+    "title": "Deepfakes vs. Digital Humans",
+    "date": "2025-10-17",
+    "description": "Compare deepfakes and digital humans by creation method, consent, control and purpose, with practical signs that help identify manipulated or synthetic media.",
+    "image": "https://static.wixstatic.com/media/2471da_1381d73980d14d1aae9c3a4eb45c2170~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/2471da_1381d73980d14d1aae9c3a4eb45c2170~mv2.jpg",
+    "categories": [
+      [
+        "Digital humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ],
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ]
+    ]
+  },
+  {
+    "slug": "post/realtime-rendering-vs-pre-rendered",
+    "title": "Realtime Rendering vs Pre-Rendered: Choosing the Right Workflow",
+    "date": "2025-10-14",
+    "description": "Compare real-time and pre-rendered graphics by speed, image quality, hardware and workflow, with examples from games, film and virtual production.",
+    "image": "https://static.wixstatic.com/media/2471da_e5520afddd0443d68f322f5ec82ad41f~mv2.png/v1/fill/w_1305,h_700,al_c,q_90/2471da_e5520afddd0443d68f322f5ec82ad41f~mv2.png",
+    "categories": [
+      [
+        "Rendering",
+        "@@BASE@@/blog/categories/rendering"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-technology-types-of-motion-capture",
+    "title": "Motion Capture Technology: How It Works and 5 Types",
+    "date": "2025-10-10",
+    "description": "Learn how motion capture technology works, compare optical, inertial and markerless systems, and see how studios use mocap in games, film and animation.",
+    "image": "https://static.wixstatic.com/media/2471da_7e23e310153e43babec7954792114a2d~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/2471da_7e23e310153e43babec7954792114a2d~mv2.jpg",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/the-future-of-3d-body-scanning",
+    "title": "The Future of 3D Body Scanning: From Film to Fashion",
+    "date": "2025-10-07",
+    "description": "Explore how 3D body scanning is used for sizing, fashion, health, fitness and digital humans, plus the accuracy, privacy and workflow issues teams must solve.",
+    "image": "https://static.wixstatic.com/media/2471da_54931764daa94b3ea6e9bd9790b86d94~mv2.png/v1/fill/w_1305,h_700,al_c,q_90/2471da_54931764daa94b3ea6e9bd9790b86d94~mv2.png",
+    "categories": [
+      [
+        "3d Scanning",
+        "@@BASE@@/blog/categories/3d-scanning"
+      ]
+    ]
+  },
+  {
+    "slug": "post/character-rigging",
+    "title": "Character Rigging: How, Why, and Where You Can Use It",
+    "date": "2025-10-03",
+    "description": "Character Rigging — learn how character rigging works, why it’s essential, and where it’s used across industries. Explore character rigging and more.",
+    "image": "https://static.wixstatic.com/media/2471da_440da714dfd84831901fb8d53a6578f2~mv2.png/v1/fill/w_1305,h_700,al_c,q_90/2471da_440da714dfd84831901fb8d53a6578f2~mv2.png",
+    "categories": [
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/rigging-in-animation",
+    "title": "Rigging in Animation: Skeletons, Skinning and Controls",
+    "date": "2025-09-30",
+    "description": "Understand character rigging, skinning, IK and FK, how rigging differs from modelling, and the tests that make a rig usable for animation and motion capture.",
+    "image": "https://static.wixstatic.com/media/c0d39c_3e10852735fc4b60b2be2614c5d4d575~mv2.jpg/v1/fill/w_1196,h_642,al_c,q_85/c0d39c_3e10852735fc4b60b2be2614c5d4d575~mv2.jpg",
+    "categories": [
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ],
+      [
+        "Rigging",
+        "@@BASE@@/blog/categories/rigging"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-suits",
+    "title": "Motion Capture Suits: How They Work and What to Check",
+    "date": "2025-09-25",
+    "description": "Compare optical and inertial motion capture suits, their sensors, accuracy, setup and cost, plus how studios choose the right mocap system for a production.",
+    "image": "https://static.wixstatic.com/media/c0d39c_b578539c82374d19ac92e8261398190f~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/c0d39c_b578539c82374d19ac92e8261398190f~mv2.jpg",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ]
+    ]
+  },
+  {
+    "slug": "post/ai-in-animation",
+    "title": "AI in Animation: Uses, Tools and Production Limits",
+    "date": "2025-09-22",
+    "description": "See where AI supports rigging, motion capture and animation, what artists still review, and how to test editable outputs before choosing a workflow.",
+    "image": "https://static.wixstatic.com/media/c0d39c_547a41dde33346dda6aabcfab29a28bb~mv2.jpg/v1/fill/w_1305,h_700,al_c,q_85/c0d39c_547a41dde33346dda6aabcfab29a28bb~mv2.jpg",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/virtual-production-vs-traditional-filmmaking",
+    "title": "Virtual Production vs Traditional Filmmaking: Which Is the Future?",
+    "date": "2025-09-18",
+    "description": "Compare virtual production and traditional filmmaking by sets, lighting, VFX, cost, schedule and creative control to choose the right workflow.",
+    "image": "https://static.wixstatic.com/media/c0d39c_a7f6533c0e564d75b3ab1b6438436dd5~mv2.png/v1/fill/w_870,h_467,al_c,q_90/c0d39c_a7f6533c0e564d75b3ab1b6438436dd5~mv2.png",
+    "categories": [
+      [
+        "AI",
+        "@@BASE@@/blog/categories/ai"
+      ],
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/digital-doubles-in-cinema",
+    "title": "Digital Doubles in Cinema: How Digital Doubles Are Changing Filmmaking",
+    "date": "2025-09-15",
+    "description": "Learn how filmmakers create digital doubles with scanning, motion capture, facial animation and VFX for stunts, de-aging, crowds and impossible shots.",
+    "image": "https://static.wixstatic.com/media/c0d39c_c6c0b361b433464999592cca46c6a479~mv2.png/v1/fill/w_1196,h_642,al_c,q_90/c0d39c_c6c0b361b433464999592cca46c6a479~mv2.png",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/motion-capture-vs-animation-a-detailed-comparison",
+    "title": "Motion Capture vs 3D Animation: Which is Right for Your Project?",
+    "date": "2025-09-10",
+    "description": "Compare motion capture and keyframe animation by workflow, realism, cost, speed and creative control, with examples for games, films and digital characters.",
+    "image": "https://static.wixstatic.com/media/c0d39c_027494512c72434aa6797aa29982b184~mv2.png/v1/fill/w_977,h_525,al_c,q_90/c0d39c_027494512c72434aa6797aa29982b184~mv2.png",
+    "categories": [
+      [
+        "Motion Capture",
+        "@@BASE@@/blog/categories/motion-capture"
+      ],
+      [
+        "3D Animation",
+        "@@BASE@@/blog/categories/3d-animation"
+      ]
+    ]
+  },
+  {
+    "slug": "post/from-hollywood-to-ai-avatars-the-evolution-of-digital-human",
+    "title": "From Hollywood to AI Avatars: The Evolution of Digital Human",
+    "date": "2025-09-01",
+    "description": "See how digital humans evolved from film VFX and motion capture to real-time AI avatars used in entertainment, training, service and live experiences.",
+    "image": "",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  },
+  {
+    "slug": "post/how-digital-humans-are-transforming-the-entertainment-industry",
+    "title": "How Digital Humans Are Transforming the Entertainment Industry",
+    "date": "2025-05-13",
+    "description": "Discover how digital humans are transforming film, music and games through AI, VFX, motion capture and lifelike virtual performances.",
+    "image": "https://static.wixstatic.com/media/c0d39c_33ea76b26eed47a0918dd79714bfc6f7~mv2.jpg/v1/fill/w_1280,h_720,al_c,q_85/c0d39c_33ea76b26eed47a0918dd79714bfc6f7~mv2.jpg",
+    "categories": [
+      [
+        "Digital Humans",
+        "@@BASE@@/blog/categories/digital-humans"
+      ]
+    ]
+  }
+]

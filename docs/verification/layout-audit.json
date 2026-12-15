@@ -1,0 +1,6050 @@
+[
+  {
+    "slug": "",
+    "width": 390,
+    "status": 200,
+    "height": 12303,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-animation",
+    "width": 390,
+    "status": 200,
+    "height": 4981,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-body-scanning",
+    "width": 390,
+    "status": 200,
+    "height": 7479,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-character-services",
+    "width": 390,
+    "status": 200,
+    "height": 14279,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 390,
+    "status": 200,
+    "height": 5103,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-industries",
+    "width": 390,
+    "status": 200,
+    "height": 17295,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-modeling-for-games",
+    "width": 390,
+    "status": 200,
+    "height": 12272,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-rendering-services",
+    "width": 390,
+    "status": 200,
+    "height": 5265,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "3d-sports-fitness",
+    "width": 390,
+    "status": 200,
+    "height": 3694,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "about-mimic-productions",
+    "width": 390,
+    "status": 200,
+    "height": 9628,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "advertising-agencies",
+    "width": 390,
+    "status": 200,
+    "height": 8191,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 390,
+    "status": 200,
+    "height": 7203,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "ai-avatars-for-advertising-studios",
+    "width": 390,
+    "status": 200,
+    "height": 12942,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog",
+    "width": 390,
+    "status": 200,
+    "height": 8729,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/3d-animation",
+    "width": 390,
+    "status": 200,
+    "height": 8770,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/3d-scanning",
+    "width": 390,
+    "status": 200,
+    "height": 7793,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/ai",
+    "width": 390,
+    "status": 200,
+    "height": 8195,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/ai-in-animation",
+    "width": 390,
+    "status": 200,
+    "height": 2543,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/character-texturing",
+    "width": 390,
+    "status": 200,
+    "height": 4999,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/digital-humans",
+    "width": 390,
+    "status": 200,
+    "height": 8738,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/digital-twin",
+    "width": 390,
+    "status": 200,
+    "height": 5337,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/events",
+    "width": 390,
+    "status": 200,
+    "height": 2010,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/hologram",
+    "width": 390,
+    "status": 200,
+    "height": 4836,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 8270,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/news",
+    "width": 390,
+    "status": 200,
+    "height": 2010,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/performance-capture",
+    "width": 390,
+    "status": 200,
+    "height": 5564,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/rendering",
+    "width": 390,
+    "status": 200,
+    "height": 2010,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/rigging",
+    "width": 390,
+    "status": 200,
+    "height": 7923,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 3684,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/virtual-influencers",
+    "width": 390,
+    "status": 200,
+    "height": 3108,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/virtual-reality",
+    "width": 390,
+    "status": 200,
+    "height": 3206,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 390,
+    "status": 200,
+    "height": 5149,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "careers",
+    "width": 390,
+    "status": 200,
+    "height": 3672,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "cartoon",
+    "width": 390,
+    "status": 200,
+    "height": 2042,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "cn",
+    "width": 390,
+    "status": 200,
+    "height": 10995,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "contact-mimic-productions",
+    "width": 390,
+    "status": 200,
+    "height": 3113,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "conversationalai",
+    "width": 390,
+    "status": 200,
+    "height": 3189,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "creatures",
+    "width": 390,
+    "status": 200,
+    "height": 4192,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "digital-fashion",
+    "width": 390,
+    "status": 200,
+    "height": 5543,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "facial-motion-capture-studio",
+    "width": 390,
+    "status": 200,
+    "height": 11589,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "freelance-photogrammetry-motion-capture-berlin",
+    "width": 390,
+    "status": 200,
+    "height": 3232,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "gaming",
+    "width": 390,
+    "status": 200,
+    "height": 6861,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "holograms",
+    "width": 390,
+    "status": 200,
+    "height": 7094,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "immersive",
+    "width": 390,
+    "status": 200,
+    "height": 6560,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "influencers",
+    "width": 390,
+    "status": 200,
+    "height": 4887,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "medical",
+    "width": 390,
+    "status": 200,
+    "height": 2351,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "mimicverse",
+    "width": 390,
+    "status": 200,
+    "height": 10422,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 8792,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-animation",
+    "width": 390,
+    "status": 200,
+    "height": 11200,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-games",
+    "width": 390,
+    "status": 200,
+    "height": 12337,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-music-videos-studios",
+    "width": 390,
+    "status": 200,
+    "height": 11638,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-sports",
+    "width": 390,
+    "status": 200,
+    "height": 11675,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-vr",
+    "width": 390,
+    "status": 200,
+    "height": 12286,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 9314,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "photo-realistic-3d-character-models",
+    "width": 390,
+    "status": 200,
+    "height": 6382,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-animation-pipeline",
+    "width": 390,
+    "status": 200,
+    "height": 30287,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-body-scanning-vs-photogrammetry",
+    "width": 390,
+    "status": 200,
+    "height": 24375,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-character-modeling-services-process-deliverables-and-studio-checklist",
+    "width": 390,
+    "status": 200,
+    "height": 16841,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-character-texturing-skin-realism",
+    "width": 390,
+    "status": 200,
+    "height": 21812,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-digital-fashion-is-replacing-traditional-photoshoots",
+    "width": 390,
+    "status": 200,
+    "height": 20309,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-face-scanning",
+    "width": 390,
+    "status": 200,
+    "height": 21761,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-gaussian-splatting-vs-photogrammetry-vs-nerf",
+    "width": 390,
+    "status": 200,
+    "height": 50779,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-printing-vs-3d-scanning",
+    "width": 390,
+    "status": 200,
+    "height": 17007,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-scanning-cost-what-changes-the-price-of-a-digital-double",
+    "width": 390,
+    "status": 200,
+    "height": 16989,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-scanning-studio-checklist-for-full-body-digital-doubles",
+    "width": 390,
+    "status": 200,
+    "height": 25018,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-scanning-technologies",
+    "width": 390,
+    "status": 200,
+    "height": 21738,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/4d-facial-capture-explained",
+    "width": 390,
+    "status": 200,
+    "height": 19855,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-3d-model-generator-vs-custom-3d-character-production",
+    "width": 390,
+    "status": 200,
+    "height": 24251,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-avatar-vs-digital-human",
+    "width": 390,
+    "status": 200,
+    "height": 21845,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-in-animation",
+    "width": 390,
+    "status": 200,
+    "height": 20235,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-in-influencer-marketing",
+    "width": 390,
+    "status": 200,
+    "height": 20738,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-video-generator-vs-real-time-digital-human",
+    "width": 390,
+    "status": 200,
+    "height": 25013,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-vs-traditional-animation",
+    "width": 390,
+    "status": 200,
+    "height": 24360,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/animation-cleanup-in-character-production",
+    "width": 390,
+    "status": 200,
+    "height": 23109,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/are-holograms-real",
+    "width": 390,
+    "status": 200,
+    "height": 17708,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/artificial-intelligence-for-animation",
+    "width": 390,
+    "status": 200,
+    "height": 35631,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/best-3d-animation-software-for-character-production-maya-vs-blender-vs-3ds-max",
+    "width": 390,
+    "status": 200,
+    "height": 45675,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/blend-shapes-explained",
+    "width": 390,
+    "status": 200,
+    "height": 19578,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/building-digital-athletes-how-sports-and-fitness-brands",
+    "width": 390,
+    "status": 200,
+    "height": 24481,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/can-ai-replace-actors-here-s-how-digital-double-tech-works",
+    "width": 390,
+    "status": 200,
+    "height": 27533,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+    "width": 390,
+    "status": 200,
+    "height": 38892,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/cgi-vs-vfx-vs-sfx",
+    "width": 390,
+    "status": 200,
+    "height": 20703,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/character-rigging",
+    "width": 390,
+    "status": 200,
+    "height": 17771,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/de-aging-in-film-and-television",
+    "width": 390,
+    "status": 200,
+    "height": 24538,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/deepfakes-vs-digital-humans-how-to-detect-the-difference",
+    "width": 390,
+    "status": 200,
+    "height": 25244,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/difference-between-mixed-reality-and-extended-reality",
+    "width": 390,
+    "status": 200,
+    "height": 23117,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-double-vs-digital-human",
+    "width": 390,
+    "status": 200,
+    "height": 19169,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-doubles-in-cinema",
+    "width": 390,
+    "status": 200,
+    "height": 14061,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-doubles-in-hollywood-the-future-of-acting",
+    "width": 390,
+    "status": 200,
+    "height": 27746,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-doubles-vs-digital-twins",
+    "width": 390,
+    "status": 200,
+    "height": 24662,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-human-could-change-life-for-patients",
+    "width": 390,
+    "status": 200,
+    "height": 21793,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-human-production-from-capture-to-a-real-time-character",
+    "width": 390,
+    "status": 200,
+    "height": 17430,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-humans-are-changing-sports",
+    "width": 390,
+    "status": 200,
+    "height": 17838,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-humans-in-customer-experience",
+    "width": 390,
+    "status": 200,
+    "height": 22002,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-humans-in-retail",
+    "width": 390,
+    "status": 200,
+    "height": 24466,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twin-technology",
+    "width": 390,
+    "status": 200,
+    "height": 12636,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twins-a-beginner-guide",
+    "width": 390,
+    "status": 200,
+    "height": 16699,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twins-in-events",
+    "width": 390,
+    "status": 200,
+    "height": 22514,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twins-in-fashion-industry",
+    "width": 390,
+    "status": 200,
+    "height": 23169,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/embodied-ai-for-digital-characters",
+    "width": 390,
+    "status": 200,
+    "height": 28037,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/embodied-ai-vs-physical-ai",
+    "width": 390,
+    "status": 200,
+    "height": 25433,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-action-coding-system-facs-explained",
+    "width": 390,
+    "status": 200,
+    "height": 17886,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-animation-explained",
+    "width": 390,
+    "status": 200,
+    "height": 34207,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-mocap-vs-face-tracking",
+    "width": 390,
+    "status": 200,
+    "height": 23763,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 20013,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-rigging-the-art-and-science-of-character-animation",
+    "width": 390,
+    "status": 200,
+    "height": 25966,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/from-concept-to-customer-interaction-how-mimic-studio-lets-you-build-human-like-avatars",
+    "width": 390,
+    "status": 200,
+    "height": 13728,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/from-hollywood-to-ai-avatars-the-evolution-of-digital-human",
+    "width": 390,
+    "status": 200,
+    "height": 7483,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/full-body-3d-scanning-for-fashion-virtual-try-on",
+    "width": 390,
+    "status": 200,
+    "height": 21008,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/holobox-is-changing-movie-promotions",
+    "width": 390,
+    "status": 200,
+    "height": 20306,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/hologram-technology",
+    "width": 390,
+    "status": 200,
+    "height": 26511,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/holograms-digital-humans-the-future-of-live-entertainment",
+    "width": 390,
+    "status": 200,
+    "height": 18179,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/holograms-vs-ar-vs-vr",
+    "width": 390,
+    "status": 200,
+    "height": 24074,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/how-3d-character-modeling-enhances-realism-in-ai-avatars",
+    "width": 390,
+    "status": 200,
+    "height": 17157,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/how-digital-humans-are-transforming-the-entertainment-industry",
+    "width": 390,
+    "status": 200,
+    "height": 11495,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/inverse-kinematics-explained",
+    "width": 390,
+    "status": 200,
+    "height": 18491,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/live-performances-with-digital-humans",
+    "width": 390,
+    "status": 200,
+    "height": 23585,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/markerless-vs-marker-based-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 20021,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/meet-mimic-studio",
+    "width": 390,
+    "status": 200,
+    "height": 12269,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/metahuman-explained",
+    "width": 390,
+    "status": 200,
+    "height": 21781,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/metahuman-vs-photogrammetry",
+    "width": 390,
+    "status": 200,
+    "height": 20778,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/mimic-productions-ai-digital-humans-ifa-kick-off-2026",
+    "width": 390,
+    "status": 200,
+    "height": 13886,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-for-sports",
+    "width": 390,
+    "status": 200,
+    "height": 24452,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-in-animation",
+    "width": 390,
+    "status": 200,
+    "height": 31112,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-in-game-development",
+    "width": 390,
+    "status": 200,
+    "height": 21841,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-myths-debunked",
+    "width": 390,
+    "status": 200,
+    "height": 20477,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-services-for-games-and-film",
+    "width": 390,
+    "status": 200,
+    "height": 23335,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-studio-guide-how-to-plan-a-professional-mocap-shoot",
+    "width": 390,
+    "status": 200,
+    "height": 16791,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-suits",
+    "width": 390,
+    "status": 200,
+    "height": 18842,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-technology-types-of-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 23394,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-vs-animation-a-detailed-comparison",
+    "width": 390,
+    "status": 200,
+    "height": 14214,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-vs-performance-capture",
+    "width": 390,
+    "status": 200,
+    "height": 22924,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/normal-map-explained",
+    "width": 390,
+    "status": 200,
+    "height": 17237,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/optical-vs-inertial-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 26338,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/pbr-textures-explained",
+    "width": 390,
+    "status": 200,
+    "height": 17489,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/performance-capture-explained",
+    "width": 390,
+    "status": 200,
+    "height": 25329,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/previs-explained",
+    "width": 390,
+    "status": 200,
+    "height": 18006,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/psychology-of-digital-humans",
+    "width": 390,
+    "status": 200,
+    "height": 16827,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/real-time-facial-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 18044,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/realtime-rendering-vs-pre-rendered",
+    "width": 390,
+    "status": 200,
+    "height": 18238,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/retopology-explained",
+    "width": 390,
+    "status": 200,
+    "height": 20083,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/rigging-for-real-time",
+    "width": 390,
+    "status": 200,
+    "height": 25319,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/rigging-in-animation",
+    "width": 390,
+    "status": 200,
+    "height": 16885,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/the-ethics-of-artificial-intelligence",
+    "width": 390,
+    "status": 200,
+    "height": 15629,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/the-future-of-3d-body-scanning",
+    "width": 390,
+    "status": 200,
+    "height": 17199,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/the-rise-of-virtual-influencers",
+    "width": 390,
+    "status": 200,
+    "height": 19031,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/top-industries-adopting-digital-humans",
+    "width": 390,
+    "status": 200,
+    "height": 22590,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/uncanny-valley-digital-humans",
+    "width": 390,
+    "status": 200,
+    "height": 18805,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/uv-mapping-explained",
+    "width": 390,
+    "status": 200,
+    "height": 21512,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/vfx-studios-use-ai-to-accelerate-digital-double-creation",
+    "width": 390,
+    "status": 200,
+    "height": 21269,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-influencer-how-they-re-made",
+    "width": 390,
+    "status": 200,
+    "height": 15508,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-influencers-for-fashion",
+    "width": 390,
+    "status": 200,
+    "height": 24640,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-production-vs-traditional-filmmaking",
+    "width": 390,
+    "status": 200,
+    "height": 13970,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-production-workflow",
+    "width": 390,
+    "status": 200,
+    "height": 26852,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/volumetric-video-explained",
+    "width": 390,
+    "status": 200,
+    "height": 22034,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/weight-painting-explained",
+    "width": 390,
+    "status": 200,
+    "height": 20798,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-3d-character-modeling",
+    "width": 390,
+    "status": 200,
+    "height": 19422,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-a-digital-human",
+    "width": 390,
+    "status": 200,
+    "height": 27173,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-hair-and-cloth-simulation-in-3d-characters",
+    "width": 390,
+    "status": 200,
+    "height": 25521,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-markerless-mocap",
+    "width": 390,
+    "status": 200,
+    "height": 21929,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-motion-capture-and-how-is-it-used-in-ai-character-creation",
+    "width": 390,
+    "status": 200,
+    "height": 22336,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-motion-capture-for-film",
+    "width": 390,
+    "status": 200,
+    "height": 18895,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-photogrammetry",
+    "width": 390,
+    "status": 200,
+    "height": 24992,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-subsurface-scattering-the-secret-behind-realistic-digital-human-skin",
+    "width": 390,
+    "status": 200,
+    "height": 38860,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/why-advertisers-are-choosing-ai-digital-humans-over-human-talent",
+    "width": 390,
+    "status": 200,
+    "height": 17658,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/will-3d-holograms-replace-traditional-tv",
+    "width": 390,
+    "status": 200,
+    "height": 21976,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "post/will-digital-humans-replace-customer-service-agents",
+    "width": 390,
+    "status": 200,
+    "height": 31068,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "privacy",
+    "width": 390,
+    "status": 200,
+    "height": 7970,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project",
+    "width": 390,
+    "status": 200,
+    "height": 7970,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/apache-bleibt-gleich-digital-double-3d-scanning",
+    "width": 390,
+    "status": 200,
+    "height": 8299,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/arca-prada-rakata-digital-double-3d-animation",
+    "width": 390,
+    "status": 200,
+    "height": 8012,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/balmain-digital-fashion-asset-creation",
+    "width": 390,
+    "status": 200,
+    "height": 7983,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/bejbyblue-facial-rigging-and-digital-character-development",
+    "width": 390,
+    "status": 200,
+    "height": 7910,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/beyoncé-tour-visuals-motion-capture-3d-animation",
+    "width": 390,
+    "status": 200,
+    "height": 7835,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/burberry-digital-double-and-character-creation",
+    "width": 390,
+    "status": 200,
+    "height": 8004,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/caliverse-character-creation-for-vr",
+    "width": 390,
+    "status": 200,
+    "height": 7941,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/coca-cola-brings-talk-santa-ai-driven-festive-campaign",
+    "width": 390,
+    "status": 200,
+    "height": 8672,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/d2cin-inclusive-conversational-ai-digital-avatar-development",
+    "width": 390,
+    "status": 200,
+    "height": 8341,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/dj-yellock-digital-double-live-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 7734,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/ed-atkins-pianowork-2",
+    "width": 390,
+    "status": 200,
+    "height": 8162,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/ed-atkins-the-worm-mimic-productions",
+    "width": 390,
+    "status": 200,
+    "height": 8637,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/etisalat-character-rigging-animation",
+    "width": 390,
+    "status": 200,
+    "height": 7606,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/euphoria-cate-blanchett-mimic-productions",
+    "width": 390,
+    "status": 200,
+    "height": 7790,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/galderma-saatchi-forensic-aging",
+    "width": 390,
+    "status": 200,
+    "height": 7826,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/golgotha-music-video-kojey-radical-good",
+    "width": 390,
+    "status": 200,
+    "height": 8026,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/griff-say-it-again",
+    "width": 390,
+    "status": 200,
+    "height": 8050,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/hugo-boss-digital-double-character-creation",
+    "width": 390,
+    "status": 200,
+    "height": 8147,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/itea-mosim-motion-capture-3d-avatar-modeling",
+    "width": 390,
+    "status": 200,
+    "height": 7894,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/j-balvin-digital-double-creation",
+    "width": 390,
+    "status": 200,
+    "height": 8428,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/kiki-virtual-human-sign-language-interpreter",
+    "width": 390,
+    "status": 200,
+    "height": 8032,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/leya-avatar-3d-scanning-digital-character",
+    "width": 390,
+    "status": 200,
+    "height": 7566,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/mcm-ss21-campaign-project",
+    "width": 390,
+    "status": 200,
+    "height": 7739,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/night-charades-ai-animation",
+    "width": 390,
+    "status": 200,
+    "height": 8321,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/nike-air-max-dn8-campaign-salma-paralluelo",
+    "width": 390,
+    "status": 200,
+    "height": 8387,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/nina-chuba-3d-scanning-for-glass-tour-2024",
+    "width": 390,
+    "status": 200,
+    "height": 7958,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/noonoori-x-siemens-realtime-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 7458,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/robin-schulz-rather-be-alone-project",
+    "width": 390,
+    "status": 200,
+    "height": 8514,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/samsung-willow-stylized-character-animation-3d-modeling",
+    "width": 390,
+    "status": 200,
+    "height": 8414,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/spark-health-fitness-app-by-luni",
+    "width": 390,
+    "status": 200,
+    "height": 7480,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/subglobal-travis-scott-utopia-digital-double",
+    "width": 390,
+    "status": 200,
+    "height": 7632,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/the-1975-the-birthday-party-digital-double-and-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 8366,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/the-hunger-games-the-ballad-of-songbirds-snakes",
+    "width": 390,
+    "status": 200,
+    "height": 7951,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/the-matrix-awakens-an-unreal-engine-5-experience-motion-capture-3d-scanning",
+    "width": 390,
+    "status": 200,
+    "height": 7851,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/the-matrix-resurrections-motion-capture-animation-clean-up",
+    "width": 390,
+    "status": 200,
+    "height": 7266,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/tom-wandrag-met24-digital-fashion-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 7699,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/transmoderna-dj-dixon-real-time-digital-double-unity-development",
+    "width": 390,
+    "status": 200,
+    "height": 7585,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/valentino-bag",
+    "width": 390,
+    "status": 200,
+    "height": 7932,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/vodafone-x-wimbledon-emma-raducanu-digital-double",
+    "width": 390,
+    "status": 200,
+    "height": 8319,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/wolford-mona-lisa-3d-character-creation-motion-capture",
+    "width": 390,
+    "status": 200,
+    "height": 8210,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "project/xatar-digital-double-character-creation",
+    "width": 390,
+    "status": 200,
+    "height": 7940,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "realtime-integration",
+    "width": 390,
+    "status": 200,
+    "height": 4408,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "robotics",
+    "width": 390,
+    "status": 200,
+    "height": 4614,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 13986,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14356,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14024,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/events",
+    "width": 390,
+    "status": 200,
+    "height": 13922,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14229,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 14102,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14199,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 14132,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14446,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14075,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14068,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/sports",
+    "width": 390,
+    "status": 200,
+    "height": 14038,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 13856,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/xr",
+    "width": 390,
+    "status": 200,
+    "height": 14207,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 14044,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14009,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14199,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/events",
+    "width": 390,
+    "status": 200,
+    "height": 14320,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14052,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14491,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 14221,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14519,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14321,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14064,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/sports",
+    "width": 390,
+    "status": 200,
+    "height": 14154,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 13931,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/xr",
+    "width": 390,
+    "status": 200,
+    "height": 13949,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 13742,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14240,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/events",
+    "width": 390,
+    "status": 200,
+    "height": 14350,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14401,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 14102,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14451,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 14428,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14484,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14344,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14211,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/sports",
+    "width": 390,
+    "status": 200,
+    "height": 14507,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 14247,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/xr",
+    "width": 390,
+    "status": 200,
+    "height": 14301,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 14467,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14485,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14368,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/events",
+    "width": 390,
+    "status": 200,
+    "height": 14380,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14361,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 14272,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14723,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 14184,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14769,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14091,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14304,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/sports",
+    "width": 390,
+    "status": 200,
+    "height": 14478,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 13991,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/xr",
+    "width": 390,
+    "status": 200,
+    "height": 14225,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 14038,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14051,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14144,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/events",
+    "width": 390,
+    "status": 200,
+    "height": 14296,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14410,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 13964,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14464,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 13956,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14732,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14266,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14432,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/sports",
+    "width": 390,
+    "status": 200,
+    "height": 13891,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 14128,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/xr",
+    "width": 390,
+    "status": 200,
+    "height": 14244,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 14439,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14118,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 13890,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "width": 390,
+    "status": 200,
+    "height": 14217,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14184,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 13856,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14398,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 14167,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14660,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14455,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14152,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/sports",
+    "width": 390,
+    "status": 200,
+    "height": 13957,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 13982,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/xr",
+    "width": 390,
+    "status": 200,
+    "height": 14072,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 13924,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14169,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14300,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/events",
+    "width": 390,
+    "status": 200,
+    "height": 13546,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14029,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 13997,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14478,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 13990,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14270,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14325,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 14308,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 14003,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14648,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14373,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/events",
+    "width": 390,
+    "status": 200,
+    "height": 14552,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14314,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 14470,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14357,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 13823,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14512,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14328,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14295,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/sports",
+    "width": 390,
+    "status": 200,
+    "height": 14354,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 14140,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/xr",
+    "width": 390,
+    "status": 200,
+    "height": 14052,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/advertising",
+    "width": 390,
+    "status": 200,
+    "height": 14144,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/conversational-ai",
+    "width": 390,
+    "status": 200,
+    "height": 14002,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/creatures",
+    "width": 390,
+    "status": 200,
+    "height": 14134,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/events",
+    "width": 390,
+    "status": 200,
+    "height": 14235,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/fashion",
+    "width": 390,
+    "status": 200,
+    "height": 14742,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/gaming",
+    "width": 390,
+    "status": 200,
+    "height": 14034,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/holograms",
+    "width": 390,
+    "status": 200,
+    "height": 14979,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/influencers",
+    "width": 390,
+    "status": 200,
+    "height": 14649,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/medical",
+    "width": 390,
+    "status": 200,
+    "height": 14775,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/music-videos",
+    "width": 390,
+    "status": 200,
+    "height": 14157,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/robotics",
+    "width": 390,
+    "status": 200,
+    "height": 14161,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/sports",
+    "width": 390,
+    "status": 200,
+    "height": 13927,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/vfx",
+    "width": 390,
+    "status": 200,
+    "height": 13697,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/xr",
+    "width": 390,
+    "status": 200,
+    "height": 14351,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "vfx",
+    "width": 390,
+    "status": 200,
+    "height": 6223,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "xr",
+    "width": 390,
+    "status": 200,
+    "height": 7032,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "services-by-industry",
+    "width": 390,
+    "status": 200,
+    "height": 7857,
+    "overflow": 0,
+    "headerWidth": 390,
+    "headings": []
+  },
+  {
+    "slug": "",
+    "width": 1440,
+    "status": 200,
+    "height": 13501,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 3631,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-body-scanning",
+    "width": 1440,
+    "status": 200,
+    "height": 4418,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-character-services",
+    "width": 1440,
+    "status": 200,
+    "height": 9523,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 1440,
+    "status": 200,
+    "height": 3117,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-industries",
+    "width": 1440,
+    "status": 200,
+    "height": 12364,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-modeling-for-games",
+    "width": 1440,
+    "status": 200,
+    "height": 7681,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-rendering-services",
+    "width": 1440,
+    "status": 200,
+    "height": 3706,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "3d-sports-fitness",
+    "width": 1440,
+    "status": 200,
+    "height": 4593,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "about-mimic-productions",
+    "width": 1440,
+    "status": 200,
+    "height": 7692,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "advertising-agencies",
+    "width": 1440,
+    "status": 200,
+    "height": 7622,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 1440,
+    "status": 200,
+    "height": 5273,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "ai-avatars-for-advertising-studios",
+    "width": 1440,
+    "status": 200,
+    "height": 8443,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog",
+    "width": 1440,
+    "status": 200,
+    "height": 3319,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/3d-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 3357,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/3d-scanning",
+    "width": 1440,
+    "status": 200,
+    "height": 3210,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/ai",
+    "width": 1440,
+    "status": 200,
+    "height": 3252,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/ai-in-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 1457,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/character-texturing",
+    "width": 1440,
+    "status": 200,
+    "height": 2069,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/digital-humans",
+    "width": 1440,
+    "status": 200,
+    "height": 3349,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/digital-twin",
+    "width": 1440,
+    "status": 200,
+    "height": 2598,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/events",
+    "width": 1440,
+    "status": 200,
+    "height": 1435,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/hologram",
+    "width": 1440,
+    "status": 200,
+    "height": 2069,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 3297,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/news",
+    "width": 1440,
+    "status": 200,
+    "height": 1435,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/performance-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 2606,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/rendering",
+    "width": 1440,
+    "status": 200,
+    "height": 1464,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/rigging",
+    "width": 1440,
+    "status": 200,
+    "height": 3210,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 2046,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/virtual-influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 1464,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "blog/categories/virtual-reality",
+    "width": 1440,
+    "status": 200,
+    "height": 1464,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 1440,
+    "status": 200,
+    "height": 3121,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "careers",
+    "width": 1440,
+    "status": 200,
+    "height": 2522,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "cartoon",
+    "width": 1440,
+    "status": 200,
+    "height": 3103,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "cn",
+    "width": 1440,
+    "status": 200,
+    "height": 14374,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "contact-mimic-productions",
+    "width": 1440,
+    "status": 200,
+    "height": 1966,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "conversationalai",
+    "width": 1440,
+    "status": 200,
+    "height": 4234,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 4280,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "digital-fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 5303,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "facial-motion-capture-studio",
+    "width": 1440,
+    "status": 200,
+    "height": 8119,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "freelance-photogrammetry-motion-capture-berlin",
+    "width": 1440,
+    "status": 200,
+    "height": 2398,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6486,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6255,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "immersive",
+    "width": 1440,
+    "status": 200,
+    "height": 6572,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 4855,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "medical",
+    "width": 1440,
+    "status": 200,
+    "height": 2141,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "mimicverse",
+    "width": 1440,
+    "status": 200,
+    "height": 10809,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 6002,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 7773,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-games",
+    "width": 1440,
+    "status": 200,
+    "height": 7702,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-music-videos-studios",
+    "width": 1440,
+    "status": 200,
+    "height": 8119,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-sports",
+    "width": 1440,
+    "status": 200,
+    "height": 7990,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "motion-capture-for-vr",
+    "width": 1440,
+    "status": 200,
+    "height": 8158,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 9115,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "photo-realistic-3d-character-models",
+    "width": 1440,
+    "status": 200,
+    "height": 4512,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-animation-pipeline",
+    "width": 1440,
+    "status": 200,
+    "height": 18269,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-body-scanning-vs-photogrammetry",
+    "width": 1440,
+    "status": 200,
+    "height": 14824,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-character-modeling-services-process-deliverables-and-studio-checklist",
+    "width": 1440,
+    "status": 200,
+    "height": 11778,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-character-texturing-skin-realism",
+    "width": 1440,
+    "status": 200,
+    "height": 13385,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-digital-fashion-is-replacing-traditional-photoshoots",
+    "width": 1440,
+    "status": 200,
+    "height": 12216,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-face-scanning",
+    "width": 1440,
+    "status": 200,
+    "height": 12951,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-gaussian-splatting-vs-photogrammetry-vs-nerf",
+    "width": 1440,
+    "status": 200,
+    "height": 34109,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-printing-vs-3d-scanning",
+    "width": 1440,
+    "status": 200,
+    "height": 10728,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-scanning-cost-what-changes-the-price-of-a-digital-double",
+    "width": 1440,
+    "status": 200,
+    "height": 11990,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-scanning-studio-checklist-for-full-body-digital-doubles",
+    "width": 1440,
+    "status": 200,
+    "height": 15656,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/3d-scanning-technologies",
+    "width": 1440,
+    "status": 200,
+    "height": 12583,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/4d-facial-capture-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 11387,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-3d-model-generator-vs-custom-3d-character-production",
+    "width": 1440,
+    "status": 200,
+    "height": 16561,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-avatar-vs-digital-human",
+    "width": 1440,
+    "status": 200,
+    "height": 13078,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-in-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 12877,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-in-influencer-marketing",
+    "width": 1440,
+    "status": 200,
+    "height": 11962,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-video-generator-vs-real-time-digital-human",
+    "width": 1440,
+    "status": 200,
+    "height": 15342,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/ai-vs-traditional-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 13830,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/animation-cleanup-in-character-production",
+    "width": 1440,
+    "status": 200,
+    "height": 14549,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/are-holograms-real",
+    "width": 1440,
+    "status": 200,
+    "height": 11567,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/artificial-intelligence-for-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 21941,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/best-3d-animation-software-for-character-production-maya-vs-blender-vs-3ds-max",
+    "width": 1440,
+    "status": 200,
+    "height": 29781,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/blend-shapes-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 13230,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/building-digital-athletes-how-sports-and-fitness-brands",
+    "width": 1440,
+    "status": 200,
+    "height": 13819,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/can-ai-replace-actors-here-s-how-digital-double-tech-works",
+    "width": 1440,
+    "status": 200,
+    "height": 18134,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+    "width": 1440,
+    "status": 200,
+    "height": 26221,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/cgi-vs-vfx-vs-sfx",
+    "width": 1440,
+    "status": 200,
+    "height": 12235,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/character-rigging",
+    "width": 1440,
+    "status": 200,
+    "height": 11894,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/de-aging-in-film-and-television",
+    "width": 1440,
+    "status": 200,
+    "height": 17297,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/deepfakes-vs-digital-humans-how-to-detect-the-difference",
+    "width": 1440,
+    "status": 200,
+    "height": 14179,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/difference-between-mixed-reality-and-extended-reality",
+    "width": 1440,
+    "status": 200,
+    "height": 14114,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-double-vs-digital-human",
+    "width": 1440,
+    "status": 200,
+    "height": 11126,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-doubles-in-cinema",
+    "width": 1440,
+    "status": 200,
+    "height": 8485,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-doubles-in-hollywood-the-future-of-acting",
+    "width": 1440,
+    "status": 200,
+    "height": 16724,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-doubles-vs-digital-twins",
+    "width": 1440,
+    "status": 200,
+    "height": 14579,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-human-could-change-life-for-patients",
+    "width": 1440,
+    "status": 200,
+    "height": 13205,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-human-production-from-capture-to-a-real-time-character",
+    "width": 1440,
+    "status": 200,
+    "height": 11944,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-humans-are-changing-sports",
+    "width": 1440,
+    "status": 200,
+    "height": 11274,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-humans-in-customer-experience",
+    "width": 1440,
+    "status": 200,
+    "height": 13000,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-humans-in-retail",
+    "width": 1440,
+    "status": 200,
+    "height": 14831,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twin-technology",
+    "width": 1440,
+    "status": 200,
+    "height": 6882,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twins-a-beginner-guide",
+    "width": 1440,
+    "status": 200,
+    "height": 11230,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twins-in-events",
+    "width": 1440,
+    "status": 200,
+    "height": 13850,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/digital-twins-in-fashion-industry",
+    "width": 1440,
+    "status": 200,
+    "height": 13182,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/embodied-ai-for-digital-characters",
+    "width": 1440,
+    "status": 200,
+    "height": 19354,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/embodied-ai-vs-physical-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 14197,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-action-coding-system-facs-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 11746,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-animation-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 26537,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-mocap-vs-face-tracking",
+    "width": 1440,
+    "status": 200,
+    "height": 14502,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 13335,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/facial-rigging-the-art-and-science-of-character-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 15885,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/from-concept-to-customer-interaction-how-mimic-studio-lets-you-build-human-like-avatars",
+    "width": 1440,
+    "status": 200,
+    "height": 8776,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/from-hollywood-to-ai-avatars-the-evolution-of-digital-human",
+    "width": 1440,
+    "status": 200,
+    "height": 4800,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/full-body-3d-scanning-for-fashion-virtual-try-on",
+    "width": 1440,
+    "status": 200,
+    "height": 12711,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/holobox-is-changing-movie-promotions",
+    "width": 1440,
+    "status": 200,
+    "height": 11963,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/hologram-technology",
+    "width": 1440,
+    "status": 200,
+    "height": 16656,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/holograms-digital-humans-the-future-of-live-entertainment",
+    "width": 1440,
+    "status": 200,
+    "height": 11455,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/holograms-vs-ar-vs-vr",
+    "width": 1440,
+    "status": 200,
+    "height": 14502,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/how-3d-character-modeling-enhances-realism-in-ai-avatars",
+    "width": 1440,
+    "status": 200,
+    "height": 10849,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/how-digital-humans-are-transforming-the-entertainment-industry",
+    "width": 1440,
+    "status": 200,
+    "height": 7164,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/inverse-kinematics-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 12163,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/live-performances-with-digital-humans",
+    "width": 1440,
+    "status": 200,
+    "height": 13454,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/markerless-vs-marker-based-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 11460,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/meet-mimic-studio",
+    "width": 1440,
+    "status": 200,
+    "height": 7754,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/metahuman-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 13805,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/metahuman-vs-photogrammetry",
+    "width": 1440,
+    "status": 200,
+    "height": 12275,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/mimic-productions-ai-digital-humans-ifa-kick-off-2026",
+    "width": 1440,
+    "status": 200,
+    "height": 7924,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-for-sports",
+    "width": 1440,
+    "status": 200,
+    "height": 14995,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-in-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 18601,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-in-game-development",
+    "width": 1440,
+    "status": 200,
+    "height": 12225,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-myths-debunked",
+    "width": 1440,
+    "status": 200,
+    "height": 14379,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-services-for-games-and-film",
+    "width": 1440,
+    "status": 200,
+    "height": 14296,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-studio-guide-how-to-plan-a-professional-mocap-shoot",
+    "width": 1440,
+    "status": 200,
+    "height": 11608,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-suits",
+    "width": 1440,
+    "status": 200,
+    "height": 12169,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-technology-types-of-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 15689,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-vs-animation-a-detailed-comparison",
+    "width": 1440,
+    "status": 200,
+    "height": 8394,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/motion-capture-vs-performance-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 15937,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/normal-map-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 11452,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/optical-vs-inertial-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 16423,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/pbr-textures-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 11480,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/performance-capture-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 14244,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/previs-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 11877,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/psychology-of-digital-humans",
+    "width": 1440,
+    "status": 200,
+    "height": 10729,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/real-time-facial-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 10500,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/realtime-rendering-vs-pre-rendered",
+    "width": 1440,
+    "status": 200,
+    "height": 11299,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/retopology-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 13128,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/rigging-for-real-time",
+    "width": 1440,
+    "status": 200,
+    "height": 14545,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/rigging-in-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 11278,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/the-ethics-of-artificial-intelligence",
+    "width": 1440,
+    "status": 200,
+    "height": 9952,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/the-future-of-3d-body-scanning",
+    "width": 1440,
+    "status": 200,
+    "height": 11098,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/the-rise-of-virtual-influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 12738,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/top-industries-adopting-digital-humans",
+    "width": 1440,
+    "status": 200,
+    "height": 15403,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/uncanny-valley-digital-humans",
+    "width": 1440,
+    "status": 200,
+    "height": 12106,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/uv-mapping-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 13858,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/vfx-studios-use-ai-to-accelerate-digital-double-creation",
+    "width": 1440,
+    "status": 200,
+    "height": 12122,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-influencer-how-they-re-made",
+    "width": 1440,
+    "status": 200,
+    "height": 9683,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-influencers-for-fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 14730,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-production-vs-traditional-filmmaking",
+    "width": 1440,
+    "status": 200,
+    "height": 8806,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/virtual-production-workflow",
+    "width": 1440,
+    "status": 200,
+    "height": 15079,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/volumetric-video-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 14368,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/weight-painting-explained",
+    "width": 1440,
+    "status": 200,
+    "height": 13227,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-3d-character-modeling",
+    "width": 1440,
+    "status": 200,
+    "height": 13042,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-a-digital-human",
+    "width": 1440,
+    "status": 200,
+    "height": 17016,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-hair-and-cloth-simulation-in-3d-characters",
+    "width": 1440,
+    "status": 200,
+    "height": 15525,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-markerless-mocap",
+    "width": 1440,
+    "status": 200,
+    "height": 12284,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-motion-capture-and-how-is-it-used-in-ai-character-creation",
+    "width": 1440,
+    "status": 200,
+    "height": 14032,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-motion-capture-for-film",
+    "width": 1440,
+    "status": 200,
+    "height": 12197,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-photogrammetry",
+    "width": 1440,
+    "status": 200,
+    "height": 16841,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/what-is-subsurface-scattering-the-secret-behind-realistic-digital-human-skin",
+    "width": 1440,
+    "status": 200,
+    "height": 25927,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/why-advertisers-are-choosing-ai-digital-humans-over-human-talent",
+    "width": 1440,
+    "status": 200,
+    "height": 11351,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/will-3d-holograms-replace-traditional-tv",
+    "width": 1440,
+    "status": 200,
+    "height": 14438,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "post/will-digital-humans-replace-customer-service-agents",
+    "width": 1440,
+    "status": 200,
+    "height": 19164,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "privacy",
+    "width": 1440,
+    "status": 200,
+    "height": 3765,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project",
+    "width": 1440,
+    "status": 200,
+    "height": 3078,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/apache-bleibt-gleich-digital-double-3d-scanning",
+    "width": 1440,
+    "status": 200,
+    "height": 5536,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/arca-prada-rakata-digital-double-3d-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 5549,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/balmain-digital-fashion-asset-creation",
+    "width": 1440,
+    "status": 200,
+    "height": 5419,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/bejbyblue-facial-rigging-and-digital-character-development",
+    "width": 1440,
+    "status": 200,
+    "height": 5442,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/beyoncé-tour-visuals-motion-capture-3d-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 5316,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/burberry-digital-double-and-character-creation",
+    "width": 1440,
+    "status": 200,
+    "height": 5350,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/caliverse-character-creation-for-vr",
+    "width": 1440,
+    "status": 200,
+    "height": 5484,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/coca-cola-brings-talk-santa-ai-driven-festive-campaign",
+    "width": 1440,
+    "status": 200,
+    "height": 5656,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/d2cin-inclusive-conversational-ai-digital-avatar-development",
+    "width": 1440,
+    "status": 200,
+    "height": 5448,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/dj-yellock-digital-double-live-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 5336,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/ed-atkins-pianowork-2",
+    "width": 1440,
+    "status": 200,
+    "height": 5477,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/ed-atkins-the-worm-mimic-productions",
+    "width": 1440,
+    "status": 200,
+    "height": 5723,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/etisalat-character-rigging-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 5319,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/euphoria-cate-blanchett-mimic-productions",
+    "width": 1440,
+    "status": 200,
+    "height": 5334,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/galderma-saatchi-forensic-aging",
+    "width": 1440,
+    "status": 200,
+    "height": 5484,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/golgotha-music-video-kojey-radical-good",
+    "width": 1440,
+    "status": 200,
+    "height": 5458,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/griff-say-it-again",
+    "width": 1440,
+    "status": 200,
+    "height": 5556,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/hugo-boss-digital-double-character-creation",
+    "width": 1440,
+    "status": 200,
+    "height": 5569,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/itea-mosim-motion-capture-3d-avatar-modeling",
+    "width": 1440,
+    "status": 200,
+    "height": 5464,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/j-balvin-digital-double-creation",
+    "width": 1440,
+    "status": 200,
+    "height": 5670,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/kiki-virtual-human-sign-language-interpreter",
+    "width": 1440,
+    "status": 200,
+    "height": 5688,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/leya-avatar-3d-scanning-digital-character",
+    "width": 1440,
+    "status": 200,
+    "height": 5172,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/mcm-ss21-campaign-project",
+    "width": 1440,
+    "status": 200,
+    "height": 5196,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/night-charades-ai-animation",
+    "width": 1440,
+    "status": 200,
+    "height": 5475,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/nike-air-max-dn8-campaign-salma-paralluelo",
+    "width": 1440,
+    "status": 200,
+    "height": 5433,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/nina-chuba-3d-scanning-for-glass-tour-2024",
+    "width": 1440,
+    "status": 200,
+    "height": 5469,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/noonoori-x-siemens-realtime-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 5346,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/robin-schulz-rather-be-alone-project",
+    "width": 1440,
+    "status": 200,
+    "height": 5712,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/samsung-willow-stylized-character-animation-3d-modeling",
+    "width": 1440,
+    "status": 200,
+    "height": 5593,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/spark-health-fitness-app-by-luni",
+    "width": 1440,
+    "status": 200,
+    "height": 5271,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/subglobal-travis-scott-utopia-digital-double",
+    "width": 1440,
+    "status": 200,
+    "height": 5415,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/the-1975-the-birthday-party-digital-double-and-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 5556,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/the-hunger-games-the-ballad-of-songbirds-snakes",
+    "width": 1440,
+    "status": 200,
+    "height": 5439,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/the-matrix-awakens-an-unreal-engine-5-experience-motion-capture-3d-scanning",
+    "width": 1440,
+    "status": 200,
+    "height": 5422,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/the-matrix-resurrections-motion-capture-animation-clean-up",
+    "width": 1440,
+    "status": 200,
+    "height": 5231,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/tom-wandrag-met24-digital-fashion-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 5238,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/transmoderna-dj-dixon-real-time-digital-double-unity-development",
+    "width": 1440,
+    "status": 200,
+    "height": 5288,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/valentino-bag",
+    "width": 1440,
+    "status": 200,
+    "height": 5333,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/vodafone-x-wimbledon-emma-raducanu-digital-double",
+    "width": 1440,
+    "status": 200,
+    "height": 5556,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/wolford-mona-lisa-3d-character-creation-motion-capture",
+    "width": 1440,
+    "status": 200,
+    "height": 5569,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "project/xatar-digital-double-character-creation",
+    "width": 1440,
+    "status": 200,
+    "height": 5518,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "realtime-integration",
+    "width": 1440,
+    "status": 200,
+    "height": 3371,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 4638,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6750,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6838,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6893,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6819,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6845,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6849,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6882,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6815,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 6927,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6796,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6790,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6814,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6797,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-body-scanning/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6852,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6830,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6758,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6849,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6932,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6806,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6948,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6940,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 6975,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6940,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6826,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6866,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6830,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/3d-modeling/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6824,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6658,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6862,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6926,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6940,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6915,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6943,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6901,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 6974,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6968,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6893,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6972,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6922,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/ai-avatars/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6814,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6866,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6838,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6968,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6839,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6945,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6870,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6998,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6879,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 7056,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6716,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6892,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6938,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6799,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/animation/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6815,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6838,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6776,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6815,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6870,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6915,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6839,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6958,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6784,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 6982,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6874,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 7040,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6801,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6808,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/character-rigging/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6898,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6940,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6857,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6692,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6890,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6855,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6771,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6911,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6817,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 7037,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6903,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6924,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6898,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6790,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/hair-cloth/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6790,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6788,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6924,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6889,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6680,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6882,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6746,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 7052,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6674,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 6907,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6901,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/motion-capture/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6974,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6850,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6965,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6917,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/events",
+    "width": 1440,
+    "status": 200,
+    "height": 7020,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 6940,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6942,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 6875,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 6763,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 6982,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6952,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6952,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6891,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6814,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/realtime-assets/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6815,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/advertising",
+    "width": 1440,
+    "status": 200,
+    "height": 6793,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/conversational-ai",
+    "width": 1440,
+    "status": 200,
+    "height": 6842,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/creatures",
+    "width": 1440,
+    "status": 200,
+    "height": 6865,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/events",
+    "width": 1440,
+    "status": 200,
+    "height": 6873,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/fashion",
+    "width": 1440,
+    "status": 200,
+    "height": 7012,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/gaming",
+    "width": 1440,
+    "status": 200,
+    "height": 6802,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/holograms",
+    "width": 1440,
+    "status": 200,
+    "height": 7078,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/influencers",
+    "width": 1440,
+    "status": 200,
+    "height": 7000,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/medical",
+    "width": 1440,
+    "status": 200,
+    "height": 7046,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/music-videos",
+    "width": 1440,
+    "status": 200,
+    "height": 6831,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/robotics",
+    "width": 1440,
+    "status": 200,
+    "height": 6833,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/sports",
+    "width": 1440,
+    "status": 200,
+    "height": 6769,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 6720,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services/rendering/xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6913,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "vfx",
+    "width": 1440,
+    "status": 200,
+    "height": 5622,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "xr",
+    "width": 1440,
+    "status": 200,
+    "height": 6470,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  },
+  {
+    "slug": "services-by-industry",
+    "width": 1440,
+    "status": 200,
+    "height": 3113,
+    "overflow": 0,
+    "headerWidth": 1440,
+    "headings": []
+  }
+]

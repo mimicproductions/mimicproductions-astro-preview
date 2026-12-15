@@ -1,0 +1,2750 @@
+[
+  {
+    "url": "http://127.0.0.1:4174/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_291c28b5e3844b83b65ffffbc96fa601f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_291c28b5e3844b83b65ffffbc96fa601f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_9cd214cf276643db8bfee1815f17ab38f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_9cd214cf276643db8bfee1815f17ab38f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_dad12510b64e4a2993c473289ed3ee91f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_dad12510b64e4a2993c473289ed3ee91f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_66c132cb2767437b8e4bbb8e044661aff000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_66c132cb2767437b8e4bbb8e044661aff000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8d0cacb08dce4f899568b8bb96e527e0f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_8d0cacb08dce4f899568b8bb96e527e0f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_0a2648e87f96436280b7956e58c3de81f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_0a2648e87f96436280b7956e58c3de81f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8d11ea6161994106a9f3c6863eebfc25f003.jpg/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/c0d39c_8d11ea6161994106a9f3c6863eebfc25f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_d64ce6bdfd2b4a88b556873dfbfd8a3df003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_d64ce6bdfd2b4a88b556873dfbfd8a3df003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_fb063d75232d4438baa9b0aab76102a6f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_fb063d75232d4438baa9b0aab76102a6f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8be7d8e506c94d3aa47d5a6e1a9115b9f003.jpg/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/c0d39c_8be7d8e506c94d3aa47d5a6e1a9115b9f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png/v1/fill/w_960,h_541,fp_0.47_0.25,q_90,enc_avif,quality_auto/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_45a7228de9104018ad14147ed2759316f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_45a7228de9104018ad14147ed2759316f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_b53190d593974e5c9dd46e7e2cf0cfc1f003.jpg/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/c0d39c_b53190d593974e5c9dd46e7e2cf0cfc1f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_761237b2e2a74f05b524d8fae79deaabf003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_761237b2e2a74f05b524d8fae79deaabf003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_da393663b1c04c54b4048fc60ed9d9bef003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_da393663b1c04c54b4048fc60ed9d9bef003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_9acbd1f9b2c843138254a7a74c1bfde8~mv2.jpg/v1/fill/w_960,h_540,fp_0.54_0.52,q_90,enc_avif,quality_auto/c0d39c_9acbd1f9b2c843138254a7a74c1bfde8~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_ec225d71a4064b0385d85470f6e33759f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_ec225d71a4064b0385d85470f6e33759f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_5628259ea12a42ebb043a63c378d392e~mv2.png/v1/fill/w_671,h_444,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Copy%20of%20influencer-verse%20(1900%20x%20690%20px)%20(4).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_1903,h_1920,q_85/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_9450d38ff51a404e891407a7c9da1c42~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_9450d38ff51a404e891407a7c9da1c42~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5c08a36d3bd0415380eadd4de38e8d52~mv2.jpg/v1/fill/w_165,h_92,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_5c08a36d3bd0415380eadd4de38e8d52~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_bb623b7c2c9a4bd69ad3d3932a9cffa2~mv2.png/v1/fill/w_168,h_94,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/sxsw-logo-vector.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_98f14d5055f54f9cb42383786d0712ac~mv2.png/v1/fill/w_179,h_65,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/TECH%20AWARDS%202023.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_eb3b476ad6e2460c9b7e50d2a56622a7~mv2.png/v1/fill/w_168,h_43,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AI%20Mag%20Logo%20Web.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_06677e967bf04199883fa5964f922ce9~mv2.png/v1/fill/w_168,h_94,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/augmented-world-expo-awe-vector-logo.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_4ab2477c7e0741cc860efc38c1576d01~mv2.png/v1/fill/w_168,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/medianet.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_a73bae7e1b7b4a9299fa643968ecf0d9~mv2.png/v1/fill/w_74,h_80,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4EUROPE.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5bcfd147baf94ced8c09dcdcb5213df5~mv2.png/v1/fill/w_144,h_47,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_5bcfd147baf94ced8c09dcdcb5213df5~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_644a8e8cebf94cb587a161d7edfc058f~mv2.jpg/v1/fill/w_187,h_43,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/stere_psia.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5c89a9c1d6224dce9269256c1d35fe52~mv2.png/v1/fill/w_127,h_65,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LogoVRDays2023_fullcollor-4-1-640x328.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_f04dd32577cc4d0eba751663ccc58032~mv2.png/v1/fill/w_181,h_40,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_f04dd32577cc4d0eba751663ccc58032~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_1c6aa64ac99d4fae862438210b318935~mv2.png/v1/fill/w_172,h_77,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/FMX.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5b09ea7d8de044348c4c364476c99292~mv2.png/v1/fill/w_168,h_94,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMMER%20TECH.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_52f48218f43340a9b397f9ebdb018ba2~mv2.png/v1/fill/w_176,h_99,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_52f48218f43340a9b397f9ebdb018ba2~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_d3010105dbfa484c89c5f82226054c53~mv2.jpg/v1/fill/w_171,h_171,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_d3010105dbfa484c89c5f82226054c53~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_48cfbd71109647cead8ae8cc5b0cf62a~mv2.jpg/v1/fit/w_1920,h_1920,q_85/fc08a3_48cfbd71109647cead8ae8cc5b0cf62a~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_b778546f8fc240d99e3571714af15161~mv2.jpg/v1/fit/w_1024,h_1920,q_85/2471da_b778546f8fc240d99e3571714af15161~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/3d-animation/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg/v1/fit/w_820,h_1920,q_85/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-4d28186a7174216632.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-142ba81b6966c825b4.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-12980a589bc0e47b0a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e3b0c44298fc1c149a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84be201fa9b06486b1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://video.wixstatic.com/video/c0d39c_b94623664cfc457c8707fa6dd3687b97/480p/mp4/file.mp4",
+    "allow": true,
+    "type": "media",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg/v1/fit/w_820,h_1920,q_85/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/services/ai-avatars/holograms/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-c99d97478b640c8afe.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-9ba00653e81f9413f1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-22ca0c839bd4839097.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0846a12f3051429010.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0c0889572d722782cc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-4be9ac7a2917331024.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-6668b8b1478c945e61.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-2af6a37eac666e5b34.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-4111c02a167dcefeb8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3917162716f73079d0.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-012586bbed78bb4ddc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-fb98adf98b1ca131c0.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-9ad94b6282efb10df2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-882efec502de203abf.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-02c36bcc496f5ad28f.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-2e37b48fbdfeef3786.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-423bb9df5d355b4ec2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_ea271fe6441142d3a07402871f9f752c~mv2.png/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_ea271fe6441142d3a07402871f9f752c~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_fc801b4cabbf407e910c460cd1d5608a~mv2.png/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_fc801b4cabbf407e910c460cd1d5608a~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/af36905f-3c92-4ef9-b0c1-f91432f16ac1/v1/avenir-lt-w01_35-light1475496.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5882cfd69d914bf1824882edd792f386f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_69bf8edda9e64b0390e8cdb48bc9f495~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_f0ea730252fb438ca552d4b031942680~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_60e0d2ea59164c8498d727e755732bc3~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_60e0d2ea59164c8498d727e755732bc3~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_927e43cb087c42bc8d500cab481bd10e~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_927e43cb087c42bc8d500cab481bd10e~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7e5f6b8801fe4541aec55cc9cd99cc77~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_7e5f6b8801fe4541aec55cc9cd99cc77~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_933f36fe638e4bc68a597789d9d668f3~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_933f36fe638e4bc68a597789d9d668f3~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_0df28474d5b440968cacc06a3652057d~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_0df28474d5b440968cacc06a3652057d~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_286dd13b3c194ab887b14881ca1e8067~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_286dd13b3c194ab887b14881ca1e8067~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_ab41a5dd9e7841cf88d66c689591f594~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_ab41a5dd9e7841cf88d66c689591f594~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_a1175aa73611486b80bddb6cddac2470~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_a1175aa73611486b80bddb6cddac2470~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_fd369751ac0a423ead5be7b4ac615e9e~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_fd369751ac0a423ead5be7b4ac615e9e~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_d39d3ca7449248c59174202975a8e4e0~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_d39d3ca7449248c59174202975a8e4e0~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/project/the-matrix-resurrections-motion-capture-animation-clean-up/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_49bddc976084494f82d206828adf9d9f~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_49bddc976084494f82d206828adf9d9f~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif/v1/fit/w_1152,h_1920,q_85/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_16524b3fe80c4f3c9de84546554db412~mv2.jpg/v1/fit/w_1280,h_1920,q_85/2471da_16524b3fe80c4f3c9de84546554db412~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_a810461775ce4171a5752eeacdc4f8a4~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_a810461775ce4171a5752eeacdc4f8a4~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg/v1/fill/w_980,h_543,q_90,enc_avif,quality_auto/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif/v1/fill/w_980,h_543,q_90,enc_avif,quality_auto/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/post/can-ai-video-generators-replace-a-vfx-studio/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_bad65d7572fc41b1ba3ead0a9d039599~mv2.png/v1/fit/w_1088,h_1920,q_85/2471da_bad65d7572fc41b1ba3ead0a9d039599~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_5309b19b776e4e268caf8ccbf7f1b8dc~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_5309b19b776e4e268caf8ccbf7f1b8dc~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_67484e544cf442909e4c6dea0ed5155b~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_67484e544cf442909e4c6dea0ed5155b~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7709e98669b844db975cc6969457351a~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_7709e98669b844db975cc6969457351a~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_815a6aaad6f34cc681be13d2172f06ef~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_815a6aaad6f34cc681be13d2172f06ef~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7738646be9ef40e1b32dd59293baa984~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_7738646be9ef40e1b32dd59293baa984~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_b112920ba88d4594befafd258313c24a~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_b112920ba88d4594befafd258313c24a~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7c3db121221b4aadb54ec45c12f6e401~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_7c3db121221b4aadb54ec45c12f6e401~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_b9164e4ca4b7463b83c369f8e974a8d8~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_b9164e4ca4b7463b83c369f8e974a8d8~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/contact-mimic-productions/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-5ff9987bd368a947dc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-7f3d2041c9c4a402ad.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-93263248ad0176c681.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-efaa164b127d3d68d3.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8d068bd6f94f7b71c8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-411d385ad078f3c2bf.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e29c31b144da36a1dc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-d5de243fab49593b75.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e3b0c44298fc1c149a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8dbc4a24fca40cf251.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/66ed32a6-d63b-4f2e-9895-91f58fc7bde6/v1/open%20sans.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/e59e6f5c-7ac5-47cf-8fe5-22ee5f11aa42/v1/open%20sans.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/mimicverse/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-5015bab31f7687bcb5.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-c7838fec7cd1d1d5a9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ceedc5774db5716580.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ab18af5607a7417e8c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_11333e8028c2470fb19fdda42313e8cb~mv2.jpg/v1/fit/w_1920,h_1920,q_85/31da38_11333e8028c2470fb19fdda42313e8cb~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/6d1aa3_ed74b6eb63734556b29fbb7a8aab3f4c~mv2.png/v1/fit/w_1232,h_1920,q_85/6d1aa3_ed74b6eb63734556b29fbb7a8aab3f4c~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_0a1176c0f3f14d9990071566b9917a43~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_0a1176c0f3f14d9990071566b9917a43~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_23a351113bc54b059b24a23d87adc1c2~mv2.png/v1/fit/w_1536,h_1920,q_85/31da38_23a351113bc54b059b24a23d87adc1c2~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_fa7c09315c6e4532a48fc2618d504d95~mv2.png/v1/fit/w_1920,h_1920,q_85/1a8f1f_fa7c09315c6e4532a48fc2618d504d95~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_71e781a522b94d1b9f3c5f541bd3c41d~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_71e781a522b94d1b9f3c5f541bd3c41d~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/6d1aa3_42eae71930054287bcdb53430637f2c1~mv2.png/v1/fit/w_1920,h_1920,q_85/6d1aa3_42eae71930054287bcdb53430637f2c1~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_9fb8fd0b9dad4c26876893f32548b10d~mv2.avif/v1/fit/w_952,h_1920,q_85/c0d39c_9fb8fd0b9dad4c26876893f32548b10d~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_df195ae7ab3e42db9ab02823f3adb686~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_df195ae7ab3e42db9ab02823f3adb686~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_e475b261ef404726858c13afa6fd3950~mv2.png/v1/fit/w_1426,h_1920,q_85/31da38_e475b261ef404726858c13afa6fd3950~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_efb3b2781780452092ca1701d9f072a5~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_efb3b2781780452092ca1701d9f072a5~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_385363dce4d04e54bb0b3757a46637c1~mv2.png/v1/fit/w_1280,h_1920,q_85/31da38_385363dce4d04e54bb0b3757a46637c1~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_4b56b8c03de74f67b28654e0fdab8a88~mv2.avif/v1/fit/w_739,h_1920,q_85/c0d39c_4b56b8c03de74f67b28654e0fdab8a88~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_a151a059d95a458994e7012596f0a22a~mv2.avif/v1/fit/w_952,h_1920,q_85/c0d39c_a151a059d95a458994e7012596f0a22a~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_df0b1b6855db4e8c851257a410efbcbd~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_df0b1b6855db4e8c851257a410efbcbd~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif/v1/fit/w_952,h_1920,q_85/c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_24f3cd50ed5a4d88bd586dfb74c12e4b~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_24f3cd50ed5a4d88bd586dfb74c12e4b~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_26869f9db3dc4cd2a6b84eaba11aca5d~mv2.avif/v1/fit/w_912,h_1920,q_85/c0d39c_26869f9db3dc4cd2a6b84eaba11aca5d~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_291c28b5e3844b83b65ffffbc96fa601f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_291c28b5e3844b83b65ffffbc96fa601f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_9cd214cf276643db8bfee1815f17ab38f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_9cd214cf276643db8bfee1815f17ab38f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_dad12510b64e4a2993c473289ed3ee91f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_dad12510b64e4a2993c473289ed3ee91f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_66c132cb2767437b8e4bbb8e044661aff000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_66c132cb2767437b8e4bbb8e044661aff000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8d0cacb08dce4f899568b8bb96e527e0f000.jpg/v1/fit/w_1280,h_1920,q_85/c0d39c_8d0cacb08dce4f899568b8bb96e527e0f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_0a2648e87f96436280b7956e58c3de81f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_0a2648e87f96436280b7956e58c3de81f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8d11ea6161994106a9f3c6863eebfc25f003.jpg/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/c0d39c_8d11ea6161994106a9f3c6863eebfc25f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_d64ce6bdfd2b4a88b556873dfbfd8a3df003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_d64ce6bdfd2b4a88b556873dfbfd8a3df003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_fb063d75232d4438baa9b0aab76102a6f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_fb063d75232d4438baa9b0aab76102a6f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8be7d8e506c94d3aa47d5a6e1a9115b9f003.jpg/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/c0d39c_8be7d8e506c94d3aa47d5a6e1a9115b9f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png/v1/fill/w_960,h_541,fp_0.47_0.25,q_90,enc_avif,quality_auto/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_45a7228de9104018ad14147ed2759316f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_45a7228de9104018ad14147ed2759316f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_b53190d593974e5c9dd46e7e2cf0cfc1f003.jpg/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/c0d39c_b53190d593974e5c9dd46e7e2cf0cfc1f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_761237b2e2a74f05b524d8fae79deaabf003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_761237b2e2a74f05b524d8fae79deaabf003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_da393663b1c04c54b4048fc60ed9d9bef003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_da393663b1c04c54b4048fc60ed9d9bef003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_9acbd1f9b2c843138254a7a74c1bfde8~mv2.jpg/v1/fill/w_960,h_540,fp_0.54_0.52,q_90,enc_avif,quality_auto/c0d39c_9acbd1f9b2c843138254a7a74c1bfde8~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_ec225d71a4064b0385d85470f6e33759f003.jpg/v1/fit/w_960,h_541,q_90,enc_avif,quality_auto/c0d39c_ec225d71a4064b0385d85470f6e33759f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_5628259ea12a42ebb043a63c378d392e~mv2.png/v1/fill/w_671,h_444,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Copy%20of%20influencer-verse%20(1900%20x%20690%20px)%20(4).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_1903,h_1920,q_85/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_9450d38ff51a404e891407a7c9da1c42~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_9450d38ff51a404e891407a7c9da1c42~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5c08a36d3bd0415380eadd4de38e8d52~mv2.jpg/v1/fill/w_165,h_92,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_5c08a36d3bd0415380eadd4de38e8d52~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_bb623b7c2c9a4bd69ad3d3932a9cffa2~mv2.png/v1/fill/w_168,h_94,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/sxsw-logo-vector.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_98f14d5055f54f9cb42383786d0712ac~mv2.png/v1/fill/w_179,h_65,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/TECH%20AWARDS%202023.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_eb3b476ad6e2460c9b7e50d2a56622a7~mv2.png/v1/fill/w_168,h_43,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AI%20Mag%20Logo%20Web.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_06677e967bf04199883fa5964f922ce9~mv2.png/v1/fill/w_168,h_94,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/augmented-world-expo-awe-vector-logo.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_4ab2477c7e0741cc860efc38c1576d01~mv2.png/v1/fill/w_168,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/medianet.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_a73bae7e1b7b4a9299fa643968ecf0d9~mv2.png/v1/fill/w_74,h_80,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4EUROPE.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5bcfd147baf94ced8c09dcdcb5213df5~mv2.png/v1/fill/w_144,h_47,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_5bcfd147baf94ced8c09dcdcb5213df5~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_644a8e8cebf94cb587a161d7edfc058f~mv2.jpg/v1/fill/w_187,h_43,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/stere_psia.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5c89a9c1d6224dce9269256c1d35fe52~mv2.png/v1/fill/w_127,h_65,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LogoVRDays2023_fullcollor-4-1-640x328.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_f04dd32577cc4d0eba751663ccc58032~mv2.png/v1/fill/w_181,h_40,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_f04dd32577cc4d0eba751663ccc58032~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_1c6aa64ac99d4fae862438210b318935~mv2.png/v1/fill/w_172,h_77,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/FMX.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5b09ea7d8de044348c4c364476c99292~mv2.png/v1/fill/w_168,h_94,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMMER%20TECH.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_52f48218f43340a9b397f9ebdb018ba2~mv2.png/v1/fill/w_176,h_99,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_52f48218f43340a9b397f9ebdb018ba2~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_d3010105dbfa484c89c5f82226054c53~mv2.jpg/v1/fill/w_171,h_171,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_d3010105dbfa484c89c5f82226054c53~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_48cfbd71109647cead8ae8cc5b0cf62a~mv2.jpg/v1/fit/w_1920,h_1920,q_85/fc08a3_48cfbd71109647cead8ae8cc5b0cf62a~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_b778546f8fc240d99e3571714af15161~mv2.jpg/v1/fit/w_1024,h_1920,q_85/2471da_b778546f8fc240d99e3571714af15161~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/3d-animation/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg/v1/fit/w_820,h_1920,q_85/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-4d28186a7174216632.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-142ba81b6966c825b4.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-12980a589bc0e47b0a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e3b0c44298fc1c149a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84be201fa9b06486b1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://video.wixstatic.com/video/c0d39c_b94623664cfc457c8707fa6dd3687b97/480p/mp4/file.mp4",
+    "allow": true,
+    "type": "media",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg/v1/fit/w_820,h_1920,q_85/c0d39c_b94623664cfc457c8707fa6dd3687b97f000.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/services/ai-avatars/holograms/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-c99d97478b640c8afe.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-9ba00653e81f9413f1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-22ca0c839bd4839097.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0846a12f3051429010.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0c0889572d722782cc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-4be9ac7a2917331024.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-6668b8b1478c945e61.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-2af6a37eac666e5b34.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-4111c02a167dcefeb8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3917162716f73079d0.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-012586bbed78bb4ddc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-fb98adf98b1ca131c0.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-9ad94b6282efb10df2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-882efec502de203abf.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-02c36bcc496f5ad28f.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-2e37b48fbdfeef3786.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-423bb9df5d355b4ec2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_ea271fe6441142d3a07402871f9f752c~mv2.png/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_ea271fe6441142d3a07402871f9f752c~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_fc801b4cabbf407e910c460cd1d5608a~mv2.png/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_fc801b4cabbf407e910c460cd1d5608a~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/af36905f-3c92-4ef9-b0c1-f91432f16ac1/v1/avenir-lt-w01_35-light1475496.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5882cfd69d914bf1824882edd792f386f003.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_69bf8edda9e64b0390e8cdb48bc9f495~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_60e0d2ea59164c8498d727e755732bc3~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_60e0d2ea59164c8498d727e755732bc3~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_927e43cb087c42bc8d500cab481bd10e~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_927e43cb087c42bc8d500cab481bd10e~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7e5f6b8801fe4541aec55cc9cd99cc77~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_7e5f6b8801fe4541aec55cc9cd99cc77~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_933f36fe638e4bc68a597789d9d668f3~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_933f36fe638e4bc68a597789d9d668f3~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_0df28474d5b440968cacc06a3652057d~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_0df28474d5b440968cacc06a3652057d~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_286dd13b3c194ab887b14881ca1e8067~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_286dd13b3c194ab887b14881ca1e8067~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_ab41a5dd9e7841cf88d66c689591f594~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_ab41a5dd9e7841cf88d66c689591f594~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_a1175aa73611486b80bddb6cddac2470~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_a1175aa73611486b80bddb6cddac2470~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_fd369751ac0a423ead5be7b4ac615e9e~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_fd369751ac0a423ead5be7b4ac615e9e~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_d39d3ca7449248c59174202975a8e4e0~mv2.png/v1/fit/w_480,h_480,q_75,enc_avif,quality_auto/2471da_d39d3ca7449248c59174202975a8e4e0~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_f0ea730252fb438ca552d4b031942680~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/project/the-matrix-resurrections-motion-capture-animation-clean-up/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_49bddc976084494f82d206828adf9d9f~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_49bddc976084494f82d206828adf9d9f~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif/v1/fit/w_1152,h_1920,q_85/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_16524b3fe80c4f3c9de84546554db412~mv2.jpg/v1/fit/w_1280,h_1920,q_85/2471da_16524b3fe80c4f3c9de84546554db412~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_a810461775ce4171a5752eeacdc4f8a4~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_a810461775ce4171a5752eeacdc4f8a4~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg/v1/fill/w_980,h_543,q_90,enc_avif,quality_auto/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif/v1/fill/w_980,h_543,q_90,enc_avif,quality_auto/2471da_cb9877ff463343999cc30fa814ad08ae~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/post/can-ai-video-generators-replace-a-vfx-studio/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_bad65d7572fc41b1ba3ead0a9d039599~mv2.png/v1/fit/w_1088,h_1920,q_85/2471da_bad65d7572fc41b1ba3ead0a9d039599~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_5309b19b776e4e268caf8ccbf7f1b8dc~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_5309b19b776e4e268caf8ccbf7f1b8dc~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_67484e544cf442909e4c6dea0ed5155b~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_67484e544cf442909e4c6dea0ed5155b~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7709e98669b844db975cc6969457351a~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_7709e98669b844db975cc6969457351a~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_815a6aaad6f34cc681be13d2172f06ef~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_815a6aaad6f34cc681be13d2172f06ef~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7738646be9ef40e1b32dd59293baa984~mv2.png/v1/fit/w_1024,h_1920,q_85/2471da_7738646be9ef40e1b32dd59293baa984~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_b112920ba88d4594befafd258313c24a~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_b112920ba88d4594befafd258313c24a~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7c3db121221b4aadb54ec45c12f6e401~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_7c3db121221b4aadb54ec45c12f6e401~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_b9164e4ca4b7463b83c369f8e974a8d8~mv2.jpg/v1/fill/w_1600,h_860,al_c,q_85/2471da_b9164e4ca4b7463b83c369f8e974a8d8~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/contact-mimic-productions/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-5ff9987bd368a947dc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-7f3d2041c9c4a402ad.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-93263248ad0176c681.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-efaa164b127d3d68d3.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8d068bd6f94f7b71c8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-411d385ad078f3c2bf.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e29c31b144da36a1dc.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-d5de243fab49593b75.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e3b0c44298fc1c149a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8dbc4a24fca40cf251.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/66ed32a6-d63b-4f2e-9895-91f58fc7bde6/v1/open%20sans.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/e59e6f5c-7ac5-47cf-8fe5-22ee5f11aa42/v1/open%20sans.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/mimicverse/",
+    "allow": true,
+    "type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-5015bab31f7687bcb5.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-c7838fec7cd1d1d5a9.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ceedc5774db5716580.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/style-ab18af5607a7417e8c.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.css",
+    "allow": true,
+    "type": "stylesheet",
+    "method": "GET"
+  },
+  {
+    "url": "http://127.0.0.1:4174/assets/headless.js",
+    "allow": true,
+    "type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "http://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "allow": true,
+    "type": "font",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_11333e8028c2470fb19fdda42313e8cb~mv2.jpg/v1/fit/w_1920,h_1920,q_85/31da38_11333e8028c2470fb19fdda42313e8cb~mv2.jpg",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_76662a970b0141a3808e96714e0d0e69~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/6d1aa3_ed74b6eb63734556b29fbb7a8aab3f4c~mv2.png/v1/fit/w_1232,h_1920,q_85/6d1aa3_ed74b6eb63734556b29fbb7a8aab3f4c~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_0a1176c0f3f14d9990071566b9917a43~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_0a1176c0f3f14d9990071566b9917a43~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_23a351113bc54b059b24a23d87adc1c2~mv2.png/v1/fit/w_1536,h_1920,q_85/31da38_23a351113bc54b059b24a23d87adc1c2~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_fa7c09315c6e4532a48fc2618d504d95~mv2.png/v1/fit/w_1920,h_1920,q_85/1a8f1f_fa7c09315c6e4532a48fc2618d504d95~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_71e781a522b94d1b9f3c5f541bd3c41d~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_71e781a522b94d1b9f3c5f541bd3c41d~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/6d1aa3_42eae71930054287bcdb53430637f2c1~mv2.png/v1/fit/w_1920,h_1920,q_85/6d1aa3_42eae71930054287bcdb53430637f2c1~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_9fb8fd0b9dad4c26876893f32548b10d~mv2.avif/v1/fit/w_952,h_1920,q_85/c0d39c_9fb8fd0b9dad4c26876893f32548b10d~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_df195ae7ab3e42db9ab02823f3adb686~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_df195ae7ab3e42db9ab02823f3adb686~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_e475b261ef404726858c13afa6fd3950~mv2.png/v1/fit/w_1426,h_1920,q_85/31da38_e475b261ef404726858c13afa6fd3950~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_efb3b2781780452092ca1701d9f072a5~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_efb3b2781780452092ca1701d9f072a5~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_385363dce4d04e54bb0b3757a46637c1~mv2.png/v1/fit/w_1280,h_1920,q_85/31da38_385363dce4d04e54bb0b3757a46637c1~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_4b56b8c03de74f67b28654e0fdab8a88~mv2.avif/v1/fit/w_739,h_1920,q_85/c0d39c_4b56b8c03de74f67b28654e0fdab8a88~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_a151a059d95a458994e7012596f0a22a~mv2.avif/v1/fit/w_952,h_1920,q_85/c0d39c_a151a059d95a458994e7012596f0a22a~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_df0b1b6855db4e8c851257a410efbcbd~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_df0b1b6855db4e8c851257a410efbcbd~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif/v1/fit/w_952,h_1920,q_85/c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_24f3cd50ed5a4d88bd586dfb74c12e4b~mv2.png/v1/fit/w_1920,h_1920,q_85/31da38_24f3cd50ed5a4d88bd586dfb74c12e4b~mv2.png",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_26869f9db3dc4cd2a6b84eaba11aca5d~mv2.avif/v1/fit/w_912,h_1920,q_85/c0d39c_26869f9db3dc4cd2a6b84eaba11aca5d~mv2.avif",
+    "allow": true,
+    "type": "image",
+    "method": "GET"
+  }
+]

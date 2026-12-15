@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "routes": 336,
+  "layoutChecks": 672,
+  "layoutIssues": 0,
+  "representativeVisualChecks": 14,
+  "representativeImageFailures": 0,
+  "interactionChecks": 12,
+  "interactionFailures": 0,
+  "seoPassed": true,
+  "serviceWorkers": "block",
+  "trackerPreflightRequests": 3,
+  "liveRequests": 300,
+  "blockedLiveRequests": 42,
+  "allowedTrackerRequests": 0,
+  "productionDomainChanged": false,
+  "forms": "Existing production contact form handoff; no preview submissions",
+  "limitations": [
+    "Static content snapshots require a source refresh to update.",
+    "Hosting/CDN logs and server-side analytics can record source requests.",
+    "No production cutover; direct forms, analytics and consent integration remain production migration work."
+  ]
+}

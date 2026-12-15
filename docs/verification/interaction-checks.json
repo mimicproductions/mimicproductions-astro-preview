@@ -1,0 +1,50 @@
+[
+  {
+    "test": "mobile menu opens",
+    "pass": true
+  },
+  {
+    "test": "Escape closes mobile menu",
+    "pass": true
+  },
+  {
+    "test": "reduced motion pauses videos",
+    "pass": true
+  },
+  {
+    "test": "video controls present",
+    "pass": true
+  },
+  {
+    "test": "service pagination first page",
+    "pass": true
+  },
+  {
+    "test": "service pagination second page",
+    "pass": true
+  },
+  {
+    "test": "service industry filter",
+    "pass": true
+  },
+  {
+    "test": "blog first page",
+    "pass": true
+  },
+  {
+    "test": "blog second page",
+    "pass": true
+  },
+  {
+    "test": "desktop dropdown",
+    "pass": true
+  },
+  {
+    "test": "sticky header",
+    "pass": true
+  },
+  {
+    "test": "contact handoff reaches original form",
+    "pass": true
+  }
+]

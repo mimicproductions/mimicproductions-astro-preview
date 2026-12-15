@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "slug": "",
+      "height": 14069,
+      "overflow": 0,
+      "images": 33,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "3d-animation",
+      "height": 3631,
+      "overflow": 0,
+      "images": 4,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "services/ai-avatars/holograms",
+      "height": 7240,
+      "overflow": 0,
+      "images": 8,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "project/the-matrix-resurrections-motion-capture-animation-clean-up",
+      "height": 5231,
+      "overflow": 0,
+      "images": 8,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+      "height": 29160,
+      "overflow": 0,
+      "images": 10,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "contact-mimic-productions",
+      "height": 1966,
+      "overflow": 0,
+      "images": 1,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "mimicverse",
+      "height": 10810,
+      "overflow": 0,
+      "images": 20,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "",
+      "height": 13411,
+      "overflow": 0,
+      "images": 33,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "3d-animation",
+      "height": 4950,
+      "overflow": 0,
+      "images": 4,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "services/ai-avatars/holograms",
+      "height": 14863,
+      "overflow": 0,
+      "images": 8,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "project/the-matrix-resurrections-motion-capture-animation-clean-up",
+      "height": 7394,
+      "overflow": 0,
+      "images": 8,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+      "height": 39830,
+      "overflow": 0,
+      "images": 10,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "contact-mimic-productions",
+      "height": 3114,
+      "overflow": 0,
+      "images": 1,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "mimicverse",
+      "height": 10477,
+      "overflow": 0,
+      "images": 20,
+      "failedImages": []
+    }
+  ],
+  "errors": []
+}

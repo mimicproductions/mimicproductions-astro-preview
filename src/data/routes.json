@@ -1,0 +1,1346 @@
+[
+  {
+    "slug": "",
+    "file": "e3b0c44298fc1c14.json"
+  },
+  {
+    "slug": "3d-animation",
+    "file": "0d51b4c38c1d9b6e.json"
+  },
+  {
+    "slug": "3d-body-scanning",
+    "file": "b601fd8da2261c69.json"
+  },
+  {
+    "slug": "3d-character-services",
+    "file": "794f418f6ce9f693.json"
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "file": "1fd73d8e6c1d00d4.json"
+  },
+  {
+    "slug": "3d-industries",
+    "file": "cf11cb472dfe7b0f.json"
+  },
+  {
+    "slug": "3d-modeling-for-games",
+    "file": "c2577040cdaed8e5.json"
+  },
+  {
+    "slug": "3d-rendering-services",
+    "file": "07480395494df26c.json"
+  },
+  {
+    "slug": "3d-sports-fitness",
+    "file": "7b0df10b8a78d15a.json"
+  },
+  {
+    "slug": "about-mimic-productions",
+    "file": "5b22a18145b5f24d.json"
+  },
+  {
+    "slug": "advertising-agencies",
+    "file": "17542128ac8ff7e8.json"
+  },
+  {
+    "slug": "ai-avatars",
+    "file": "b2b137e78565644b.json"
+  },
+  {
+    "slug": "ai-avatars-for-advertising-studios",
+    "file": "61f990038322c462.json"
+  },
+  {
+    "slug": "blog",
+    "file": "def53e95f1fc7a2a.json"
+  },
+  {
+    "slug": "blog/categories/3d-animation",
+    "file": "03ed0cee3535e78e.json"
+  },
+  {
+    "slug": "blog/categories/3d-scanning",
+    "file": "01fddc3de1907b78.json"
+  },
+  {
+    "slug": "blog/categories/ai",
+    "file": "202f8c03878b6a86.json"
+  },
+  {
+    "slug": "blog/categories/ai-in-animation",
+    "file": "b3b65be64579b263.json"
+  },
+  {
+    "slug": "blog/categories/character-texturing",
+    "file": "c230352ce4c5daf2.json"
+  },
+  {
+    "slug": "blog/categories/digital-humans",
+    "file": "04122b0f931e71e8.json"
+  },
+  {
+    "slug": "blog/categories/digital-twin",
+    "file": "c50df438869b2df3.json"
+  },
+  {
+    "slug": "blog/categories/events",
+    "file": "59b113f5a8d4f967.json"
+  },
+  {
+    "slug": "blog/categories/hologram",
+    "file": "840635f0ef212b32.json"
+  },
+  {
+    "slug": "blog/categories/motion-capture",
+    "file": "9d2396948fa27ced.json"
+  },
+  {
+    "slug": "blog/categories/news",
+    "file": "8257756d48228729.json"
+  },
+  {
+    "slug": "blog/categories/performance-capture",
+    "file": "51e7ff9a4f433bc4.json"
+  },
+  {
+    "slug": "blog/categories/rendering",
+    "file": "497b727d1b9447d9.json"
+  },
+  {
+    "slug": "blog/categories/rigging",
+    "file": "7d9acc9b3a7c3615.json"
+  },
+  {
+    "slug": "blog/categories/vfx",
+    "file": "285006a437f56d1c.json"
+  },
+  {
+    "slug": "blog/categories/virtual-influencers",
+    "file": "474167c3f0bc0c88.json"
+  },
+  {
+    "slug": "blog/categories/virtual-reality",
+    "file": "566b8fbf745b6e17.json"
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "file": "95103ac9d1271c78.json"
+  },
+  {
+    "slug": "careers",
+    "file": "8a91bb34721c6489.json"
+  },
+  {
+    "slug": "cartoon",
+    "file": "15830f493c714309.json"
+  },
+  {
+    "slug": "cn",
+    "file": "ff2082aa78aea80a.json"
+  },
+  {
+    "slug": "contact-mimic-productions",
+    "file": "b11d7a632a356ad8.json"
+  },
+  {
+    "slug": "conversationalai",
+    "file": "9059baf03a34ed1f.json"
+  },
+  {
+    "slug": "creatures",
+    "file": "2691c3debca03652.json"
+  },
+  {
+    "slug": "digital-fashion",
+    "file": "f33bab539b331d2d.json"
+  },
+  {
+    "slug": "facial-motion-capture-studio",
+    "file": "6a567d833c7dfd01.json"
+  },
+  {
+    "slug": "freelance-photogrammetry-motion-capture-berlin",
+    "file": "210a4d4c3497d3bb.json"
+  },
+  {
+    "slug": "gaming",
+    "file": "8517b64a7dfada98.json"
+  },
+  {
+    "slug": "holograms",
+    "file": "867f9a19d2331664.json"
+  },
+  {
+    "slug": "immersive",
+    "file": "8702ec47143085a3.json"
+  },
+  {
+    "slug": "influencers",
+    "file": "3876e60c98d1c729.json"
+  },
+  {
+    "slug": "medical",
+    "file": "948dbde67a8ef961.json"
+  },
+  {
+    "slug": "mimicverse",
+    "file": "d19ddc800a7c4653.json"
+  },
+  {
+    "slug": "motion-capture",
+    "file": "2009abd3d62f2d55.json"
+  },
+  {
+    "slug": "motion-capture-for-animation",
+    "file": "db6a416cbac45408.json"
+  },
+  {
+    "slug": "motion-capture-for-games",
+    "file": "6a1842edf1b0959b.json"
+  },
+  {
+    "slug": "motion-capture-for-music-videos-studios",
+    "file": "007a8e6e438b9b23.json"
+  },
+  {
+    "slug": "motion-capture-for-sports",
+    "file": "e05de2b0d0938d7d.json"
+  },
+  {
+    "slug": "motion-capture-for-vr",
+    "file": "fab4e759d2232d48.json"
+  },
+  {
+    "slug": "music-videos",
+    "file": "a9b3b115aedc4f86.json"
+  },
+  {
+    "slug": "photo-realistic-3d-character-models",
+    "file": "bac1701bbc027561.json"
+  },
+  {
+    "slug": "post/3d-animation-pipeline",
+    "file": "88d45da8bcfa295b.json"
+  },
+  {
+    "slug": "post/3d-body-scanning-vs-photogrammetry",
+    "file": "ba41b20b3cee6640.json"
+  },
+  {
+    "slug": "post/3d-character-modeling-services-process-deliverables-and-studio-checklist",
+    "file": "e9176539aa32e330.json"
+  },
+  {
+    "slug": "post/3d-character-texturing-skin-realism",
+    "file": "94842db45ae6527d.json"
+  },
+  {
+    "slug": "post/3d-digital-fashion-is-replacing-traditional-photoshoots",
+    "file": "b6e25967481c9749.json"
+  },
+  {
+    "slug": "post/3d-face-scanning",
+    "file": "2b4ceaa7f3807ce3.json"
+  },
+  {
+    "slug": "post/3d-gaussian-splatting-vs-photogrammetry-vs-nerf",
+    "file": "e1089500014bd7d5.json"
+  },
+  {
+    "slug": "post/3d-printing-vs-3d-scanning",
+    "file": "ae0583c65b0182c5.json"
+  },
+  {
+    "slug": "post/3d-scanning-cost-what-changes-the-price-of-a-digital-double",
+    "file": "afbe3c7f8820477f.json"
+  },
+  {
+    "slug": "post/3d-scanning-studio-checklist-for-full-body-digital-doubles",
+    "file": "44890f5a661a7802.json"
+  },
+  {
+    "slug": "post/3d-scanning-technologies",
+    "file": "4a7181cd25ab89ca.json"
+  },
+  {
+    "slug": "post/4d-facial-capture-explained",
+    "file": "88a34b5f1b06bc63.json"
+  },
+  {
+    "slug": "post/ai-3d-model-generator-vs-custom-3d-character-production",
+    "file": "7fa045262f5b4837.json"
+  },
+  {
+    "slug": "post/ai-avatar-vs-digital-human",
+    "file": "eece5a53627fbceb.json"
+  },
+  {
+    "slug": "post/ai-in-animation",
+    "file": "002b7c7a286c431b.json"
+  },
+  {
+    "slug": "post/ai-in-influencer-marketing",
+    "file": "56548e4fde6e9116.json"
+  },
+  {
+    "slug": "post/ai-video-generator-vs-real-time-digital-human",
+    "file": "85703be5f3183fab.json"
+  },
+  {
+    "slug": "post/ai-vs-traditional-animation",
+    "file": "71172862ba088b25.json"
+  },
+  {
+    "slug": "post/animation-cleanup-in-character-production",
+    "file": "070360ff9756cbb1.json"
+  },
+  {
+    "slug": "post/are-holograms-real",
+    "file": "385f30f3d195d757.json"
+  },
+  {
+    "slug": "post/artificial-intelligence-for-animation",
+    "file": "804567bde84f0867.json"
+  },
+  {
+    "slug": "post/best-3d-animation-software-for-character-production-maya-vs-blender-vs-3ds-max",
+    "file": "0af39a862f4a354c.json"
+  },
+  {
+    "slug": "post/blend-shapes-explained",
+    "file": "88ebc3108f3fbc84.json"
+  },
+  {
+    "slug": "post/building-digital-athletes-how-sports-and-fitness-brands",
+    "file": "74d0f7e962d84c04.json"
+  },
+  {
+    "slug": "post/can-ai-replace-actors-here-s-how-digital-double-tech-works",
+    "file": "634511f96f53172f.json"
+  },
+  {
+    "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+    "file": "01133424d50d1582.json"
+  },
+  {
+    "slug": "post/cgi-vs-vfx-vs-sfx",
+    "file": "4502a8ecc1dd8816.json"
+  },
+  {
+    "slug": "post/character-rigging",
+    "file": "4d2450a2a9f2478a.json"
+  },
+  {
+    "slug": "post/de-aging-in-film-and-television",
+    "file": "3e268b094ea9a8b6.json"
+  },
+  {
+    "slug": "post/deepfakes-vs-digital-humans-how-to-detect-the-difference",
+    "file": "8de7f4b3a0b47bb1.json"
+  },
+  {
+    "slug": "post/difference-between-mixed-reality-and-extended-reality",
+    "file": "37899c0b83f15eb9.json"
+  },
+  {
+    "slug": "post/digital-double-vs-digital-human",
+    "file": "dcf6331499603514.json"
+  },
+  {
+    "slug": "post/digital-doubles-in-cinema",
+    "file": "ee7647ea24f72e0c.json"
+  },
+  {
+    "slug": "post/digital-doubles-in-hollywood-the-future-of-acting",
+    "file": "1fbea9ed627643f3.json"
+  },
+  {
+    "slug": "post/digital-doubles-vs-digital-twins",
+    "file": "c452be94a4d423ce.json"
+  },
+  {
+    "slug": "post/digital-human-could-change-life-for-patients",
+    "file": "f08312e51b676714.json"
+  },
+  {
+    "slug": "post/digital-human-production-from-capture-to-a-real-time-character",
+    "file": "b1518d496763b0eb.json"
+  },
+  {
+    "slug": "post/digital-humans-are-changing-sports",
+    "file": "799b84d0cdaa70b8.json"
+  },
+  {
+    "slug": "post/digital-humans-in-customer-experience",
+    "file": "2c9677c73a7cfabc.json"
+  },
+  {
+    "slug": "post/digital-humans-in-retail",
+    "file": "0fab0ed6d2307b85.json"
+  },
+  {
+    "slug": "post/digital-twin-technology",
+    "file": "5c7a40ae575e56a2.json"
+  },
+  {
+    "slug": "post/digital-twins-a-beginner-guide",
+    "file": "2f604eb2178755b2.json"
+  },
+  {
+    "slug": "post/digital-twins-in-events",
+    "file": "110f0c29884a0e30.json"
+  },
+  {
+    "slug": "post/digital-twins-in-fashion-industry",
+    "file": "b966ff07791d98f3.json"
+  },
+  {
+    "slug": "post/embodied-ai-for-digital-characters",
+    "file": "60d598a6bc1d9dae.json"
+  },
+  {
+    "slug": "post/embodied-ai-vs-physical-ai",
+    "file": "c75eb531a1e19027.json"
+  },
+  {
+    "slug": "post/facial-action-coding-system-facs-explained",
+    "file": "03de970c4e6ae385.json"
+  },
+  {
+    "slug": "post/facial-animation-explained",
+    "file": "2c48868791add950.json"
+  },
+  {
+    "slug": "post/facial-mocap-vs-face-tracking",
+    "file": "3ac75184920b331b.json"
+  },
+  {
+    "slug": "post/facial-motion-capture",
+    "file": "8537b40a8c8d1e7b.json"
+  },
+  {
+    "slug": "post/facial-rigging-the-art-and-science-of-character-animation",
+    "file": "627979fa587ab3b7.json"
+  },
+  {
+    "slug": "post/from-concept-to-customer-interaction-how-mimic-studio-lets-you-build-human-like-avatars",
+    "file": "e37ba5ea67c41d0e.json"
+  },
+  {
+    "slug": "post/from-hollywood-to-ai-avatars-the-evolution-of-digital-human",
+    "file": "b3afe773be0294ac.json"
+  },
+  {
+    "slug": "post/full-body-3d-scanning-for-fashion-virtual-try-on",
+    "file": "beab9d4c37e4f623.json"
+  },
+  {
+    "slug": "post/holobox-is-changing-movie-promotions",
+    "file": "5fe0f5d24427d97f.json"
+  },
+  {
+    "slug": "post/hologram-technology",
+    "file": "33701e5dd1169409.json"
+  },
+  {
+    "slug": "post/holograms-digital-humans-the-future-of-live-entertainment",
+    "file": "12d6fa92e8704bc6.json"
+  },
+  {
+    "slug": "post/holograms-vs-ar-vs-vr",
+    "file": "cca7fd3a3b1a2e1e.json"
+  },
+  {
+    "slug": "post/how-3d-character-modeling-enhances-realism-in-ai-avatars",
+    "file": "71d54ebcf82b925d.json"
+  },
+  {
+    "slug": "post/how-digital-humans-are-transforming-the-entertainment-industry",
+    "file": "056a672794511554.json"
+  },
+  {
+    "slug": "post/inverse-kinematics-explained",
+    "file": "a7e644f2f58505d5.json"
+  },
+  {
+    "slug": "post/live-performances-with-digital-humans",
+    "file": "97b2d79031c934f6.json"
+  },
+  {
+    "slug": "post/markerless-vs-marker-based-motion-capture",
+    "file": "30bfc91be0b54279.json"
+  },
+  {
+    "slug": "post/meet-mimic-studio",
+    "file": "b5144f8f83050f44.json"
+  },
+  {
+    "slug": "post/metahuman-explained",
+    "file": "d4ec849fa991761e.json"
+  },
+  {
+    "slug": "post/metahuman-vs-photogrammetry",
+    "file": "6a134661fcd36bec.json"
+  },
+  {
+    "slug": "post/mimic-productions-ai-digital-humans-ifa-kick-off-2026",
+    "file": "6db7dcb1375dfdbe.json"
+  },
+  {
+    "slug": "post/motion-capture-for-sports",
+    "file": "5f03bd3284d0a521.json"
+  },
+  {
+    "slug": "post/motion-capture-in-animation",
+    "file": "290505ba3f8cd27d.json"
+  },
+  {
+    "slug": "post/motion-capture-in-game-development",
+    "file": "6327669c56cce357.json"
+  },
+  {
+    "slug": "post/motion-capture-myths-debunked",
+    "file": "9265dbc2e18199ec.json"
+  },
+  {
+    "slug": "post/motion-capture-services-for-games-and-film",
+    "file": "7541b7b9afebdf0a.json"
+  },
+  {
+    "slug": "post/motion-capture-studio-guide-how-to-plan-a-professional-mocap-shoot",
+    "file": "a23a0a4e86d9ba7a.json"
+  },
+  {
+    "slug": "post/motion-capture-suits",
+    "file": "49d0cdd462db4eae.json"
+  },
+  {
+    "slug": "post/motion-capture-technology-types-of-motion-capture",
+    "file": "c9775ad4a343c839.json"
+  },
+  {
+    "slug": "post/motion-capture-vs-animation-a-detailed-comparison",
+    "file": "e4e47dab8e388be6.json"
+  },
+  {
+    "slug": "post/motion-capture-vs-performance-capture",
+    "file": "6548423f7ae720ef.json"
+  },
+  {
+    "slug": "post/normal-map-explained",
+    "file": "5fb63b79dee20da3.json"
+  },
+  {
+    "slug": "post/optical-vs-inertial-motion-capture",
+    "file": "2706a3c7a090d5cb.json"
+  },
+  {
+    "slug": "post/pbr-textures-explained",
+    "file": "fe14794d6984a86b.json"
+  },
+  {
+    "slug": "post/performance-capture-explained",
+    "file": "03b841ecfc3781e4.json"
+  },
+  {
+    "slug": "post/previs-explained",
+    "file": "e17a3885670ffc7b.json"
+  },
+  {
+    "slug": "post/psychology-of-digital-humans",
+    "file": "deb06243043cadbe.json"
+  },
+  {
+    "slug": "post/real-time-facial-motion-capture",
+    "file": "9f6fcad9d515ae27.json"
+  },
+  {
+    "slug": "post/realtime-rendering-vs-pre-rendered",
+    "file": "63fe90d0bc783c1c.json"
+  },
+  {
+    "slug": "post/retopology-explained",
+    "file": "35b7b7d59795d486.json"
+  },
+  {
+    "slug": "post/rigging-for-real-time",
+    "file": "b7d1d67bb58df3c8.json"
+  },
+  {
+    "slug": "post/rigging-in-animation",
+    "file": "5af492c72ea67562.json"
+  },
+  {
+    "slug": "post/the-ethics-of-artificial-intelligence",
+    "file": "3c23344801ee34c1.json"
+  },
+  {
+    "slug": "post/the-future-of-3d-body-scanning",
+    "file": "b963122861342d72.json"
+  },
+  {
+    "slug": "post/the-rise-of-virtual-influencers",
+    "file": "6b3c419d7820af6e.json"
+  },
+  {
+    "slug": "post/top-industries-adopting-digital-humans",
+    "file": "2e5ce489ac5992dc.json"
+  },
+  {
+    "slug": "post/uncanny-valley-digital-humans",
+    "file": "273e6c17e3635105.json"
+  },
+  {
+    "slug": "post/uv-mapping-explained",
+    "file": "0ad332d2f8e522c3.json"
+  },
+  {
+    "slug": "post/vfx-studios-use-ai-to-accelerate-digital-double-creation",
+    "file": "dff8bbc6443d6268.json"
+  },
+  {
+    "slug": "post/virtual-influencer-how-they-re-made",
+    "file": "6abefa43c64acb94.json"
+  },
+  {
+    "slug": "post/virtual-influencers-for-fashion",
+    "file": "c4c13f93ffb51781.json"
+  },
+  {
+    "slug": "post/virtual-production-vs-traditional-filmmaking",
+    "file": "90cdae83514be12e.json"
+  },
+  {
+    "slug": "post/virtual-production-workflow",
+    "file": "0581df9cbf11274b.json"
+  },
+  {
+    "slug": "post/volumetric-video-explained",
+    "file": "b99396c20a2663e2.json"
+  },
+  {
+    "slug": "post/weight-painting-explained",
+    "file": "553513ed2179f72c.json"
+  },
+  {
+    "slug": "post/what-is-3d-character-modeling",
+    "file": "0d5dfb03274e17ff.json"
+  },
+  {
+    "slug": "post/what-is-a-digital-human",
+    "file": "e2d297ba5d2b4fb1.json"
+  },
+  {
+    "slug": "post/what-is-hair-and-cloth-simulation-in-3d-characters",
+    "file": "fc888fa0cf8f5932.json"
+  },
+  {
+    "slug": "post/what-is-markerless-mocap",
+    "file": "a04b02c194291621.json"
+  },
+  {
+    "slug": "post/what-is-motion-capture-and-how-is-it-used-in-ai-character-creation",
+    "file": "9be0a800e29b65f1.json"
+  },
+  {
+    "slug": "post/what-is-motion-capture-for-film",
+    "file": "5ab451ac983becf1.json"
+  },
+  {
+    "slug": "post/what-is-photogrammetry",
+    "file": "2b009f1f1a089c6b.json"
+  },
+  {
+    "slug": "post/what-is-subsurface-scattering-the-secret-behind-realistic-digital-human-skin",
+    "file": "59194f8e2c274746.json"
+  },
+  {
+    "slug": "post/why-advertisers-are-choosing-ai-digital-humans-over-human-talent",
+    "file": "647d0396f34d4d89.json"
+  },
+  {
+    "slug": "post/will-3d-holograms-replace-traditional-tv",
+    "file": "371399103b67179c.json"
+  },
+  {
+    "slug": "post/will-digital-humans-replace-customer-service-agents",
+    "file": "6de1e509e4e40b2e.json"
+  },
+  {
+    "slug": "privacy",
+    "file": "a4cc6bc01a927e2a.json"
+  },
+  {
+    "slug": "project",
+    "file": "244210e48437b655.json"
+  },
+  {
+    "slug": "project/apache-bleibt-gleich-digital-double-3d-scanning",
+    "file": "8fb751cbbfb8e6b6.json"
+  },
+  {
+    "slug": "project/arca-prada-rakata-digital-double-3d-animation",
+    "file": "b81abd664063e0ae.json"
+  },
+  {
+    "slug": "project/balmain-digital-fashion-asset-creation",
+    "file": "0259cd210ea4b458.json"
+  },
+  {
+    "slug": "project/bejbyblue-facial-rigging-and-digital-character-development",
+    "file": "028845a2f8c5cf98.json"
+  },
+  {
+    "slug": "project/beyonc\u00e9-tour-visuals-motion-capture-3d-animation",
+    "file": "b8132d7017608e99.json"
+  },
+  {
+    "slug": "project/burberry-digital-double-and-character-creation",
+    "file": "765a148a8074b995.json"
+  },
+  {
+    "slug": "project/caliverse-character-creation-for-vr",
+    "file": "e70134e8ebc91690.json"
+  },
+  {
+    "slug": "project/coca-cola-brings-talk-santa-ai-driven-festive-campaign",
+    "file": "b41518969b24d493.json"
+  },
+  {
+    "slug": "project/d2cin-inclusive-conversational-ai-digital-avatar-development",
+    "file": "5ddd2d55bb03f3d0.json"
+  },
+  {
+    "slug": "project/dj-yellock-digital-double-live-motion-capture",
+    "file": "891798368eb818a0.json"
+  },
+  {
+    "slug": "project/ed-atkins-pianowork-2",
+    "file": "cbcc416b83a545a4.json"
+  },
+  {
+    "slug": "project/ed-atkins-the-worm-mimic-productions",
+    "file": "07aeb1e6e6e2e451.json"
+  },
+  {
+    "slug": "project/etisalat-character-rigging-animation",
+    "file": "e90997a4bd34f73c.json"
+  },
+  {
+    "slug": "project/euphoria-cate-blanchett-mimic-productions",
+    "file": "1e4b14e51b8e7b8e.json"
+  },
+  {
+    "slug": "project/galderma-saatchi-forensic-aging",
+    "file": "b5da8bb0a2e17c22.json"
+  },
+  {
+    "slug": "project/golgotha-music-video-kojey-radical-good",
+    "file": "b45a5cd1708f4008.json"
+  },
+  {
+    "slug": "project/griff-say-it-again",
+    "file": "831f918703e0666f.json"
+  },
+  {
+    "slug": "project/hugo-boss-digital-double-character-creation",
+    "file": "09b48527053037f8.json"
+  },
+  {
+    "slug": "project/itea-mosim-motion-capture-3d-avatar-modeling",
+    "file": "db633fa49912cbee.json"
+  },
+  {
+    "slug": "project/j-balvin-digital-double-creation",
+    "file": "fed8796f21f62a69.json"
+  },
+  {
+    "slug": "project/kiki-virtual-human-sign-language-interpreter",
+    "file": "d659ecad0b84689a.json"
+  },
+  {
+    "slug": "project/leya-avatar-3d-scanning-digital-character",
+    "file": "70b65c54998b22dc.json"
+  },
+  {
+    "slug": "project/mcm-ss21-campaign-project",
+    "file": "7f17e376b8a7f039.json"
+  },
+  {
+    "slug": "project/night-charades-ai-animation",
+    "file": "88c695287f225199.json"
+  },
+  {
+    "slug": "project/nike-air-max-dn8-campaign-salma-paralluelo",
+    "file": "e3ffde820f988edc.json"
+  },
+  {
+    "slug": "project/nina-chuba-3d-scanning-for-glass-tour-2024",
+    "file": "d804a6969a8e1df9.json"
+  },
+  {
+    "slug": "project/noonoori-x-siemens-realtime-motion-capture",
+    "file": "75a3fa23305b3bb7.json"
+  },
+  {
+    "slug": "project/robin-schulz-rather-be-alone-project",
+    "file": "a0293c54705f0259.json"
+  },
+  {
+    "slug": "project/samsung-willow-stylized-character-animation-3d-modeling",
+    "file": "e75a6ca7e916c3ab.json"
+  },
+  {
+    "slug": "project/spark-health-fitness-app-by-luni",
+    "file": "07de10194ba4a4e1.json"
+  },
+  {
+    "slug": "project/subglobal-travis-scott-utopia-digital-double",
+    "file": "e51a06d99656ce03.json"
+  },
+  {
+    "slug": "project/the-1975-the-birthday-party-digital-double-and-motion-capture",
+    "file": "b77ae9016344e055.json"
+  },
+  {
+    "slug": "project/the-hunger-games-the-ballad-of-songbirds-snakes",
+    "file": "1e066de9f1c22420.json"
+  },
+  {
+    "slug": "project/the-matrix-awakens-an-unreal-engine-5-experience-motion-capture-3d-scanning",
+    "file": "ada377c9c155855b.json"
+  },
+  {
+    "slug": "project/the-matrix-resurrections-motion-capture-animation-clean-up",
+    "file": "d7158b2ecc4eff43.json"
+  },
+  {
+    "slug": "project/tom-wandrag-met24-digital-fashion-motion-capture",
+    "file": "703d50d59c1c52af.json"
+  },
+  {
+    "slug": "project/transmoderna-dj-dixon-real-time-digital-double-unity-development",
+    "file": "cb731a22e2839f77.json"
+  },
+  {
+    "slug": "project/valentino-bag",
+    "file": "fccdb66b52283a48.json"
+  },
+  {
+    "slug": "project/vodafone-x-wimbledon-emma-raducanu-digital-double",
+    "file": "9804452e37276dea.json"
+  },
+  {
+    "slug": "project/wolford-mona-lisa-3d-character-creation-motion-capture",
+    "file": "231c782c4ceffc3f.json"
+  },
+  {
+    "slug": "project/xatar-digital-double-character-creation",
+    "file": "7aa2ab8dd6bbdacc.json"
+  },
+  {
+    "slug": "realtime-integration",
+    "file": "3c7869f02b32d26c.json"
+  },
+  {
+    "slug": "robotics",
+    "file": "7793ba1ad02f2d82.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/advertising",
+    "file": "1182ea67dd7100e5.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/conversational-ai",
+    "file": "4cd623c02804488a.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/creatures",
+    "file": "41106155c6c93b31.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/events",
+    "file": "e4de646b8fb9e840.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/fashion",
+    "file": "c48369cf0d321f13.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/gaming",
+    "file": "aec0c5118524c0c6.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/holograms",
+    "file": "546f004abc961f2e.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/influencers",
+    "file": "c6d2710a8e69644a.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/medical",
+    "file": "6bfb1515644ff3e6.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/music-videos",
+    "file": "a63363d17927d8b8.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/robotics",
+    "file": "bbddaea1ec4d211b.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/sports",
+    "file": "b6f31eff22a54840.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/vfx",
+    "file": "e9eb4f55f27cf8c4.json"
+  },
+  {
+    "slug": "services/3d-body-scanning/xr",
+    "file": "398e6e89bcdb7f94.json"
+  },
+  {
+    "slug": "services/3d-modeling/advertising",
+    "file": "eb1ef9a12d56414e.json"
+  },
+  {
+    "slug": "services/3d-modeling/conversational-ai",
+    "file": "bb7a315b234eb308.json"
+  },
+  {
+    "slug": "services/3d-modeling/creatures",
+    "file": "00ab3bd72c9db380.json"
+  },
+  {
+    "slug": "services/3d-modeling/events",
+    "file": "1f33fb0e99cdfcd2.json"
+  },
+  {
+    "slug": "services/3d-modeling/fashion",
+    "file": "88bfdb009eda41dc.json"
+  },
+  {
+    "slug": "services/3d-modeling/holograms",
+    "file": "c2d844b7e32044eb.json"
+  },
+  {
+    "slug": "services/3d-modeling/influencers",
+    "file": "ca92076fe4fd6545.json"
+  },
+  {
+    "slug": "services/3d-modeling/medical",
+    "file": "7488484c052d2e80.json"
+  },
+  {
+    "slug": "services/3d-modeling/music-videos",
+    "file": "020fc0b788428fd4.json"
+  },
+  {
+    "slug": "services/3d-modeling/robotics",
+    "file": "4e93d3c957985dc4.json"
+  },
+  {
+    "slug": "services/3d-modeling/sports",
+    "file": "93f2676d1c4b282a.json"
+  },
+  {
+    "slug": "services/3d-modeling/vfx",
+    "file": "00f8a35d92a62a20.json"
+  },
+  {
+    "slug": "services/3d-modeling/xr",
+    "file": "9f21c7aeb0960a92.json"
+  },
+  {
+    "slug": "services/ai-avatars/conversational-ai",
+    "file": "be3390310da942b7.json"
+  },
+  {
+    "slug": "services/ai-avatars/creatures",
+    "file": "bd785130ca6ed9c6.json"
+  },
+  {
+    "slug": "services/ai-avatars/events",
+    "file": "33e27e3f1ee66ddd.json"
+  },
+  {
+    "slug": "services/ai-avatars/fashion",
+    "file": "d7c75b70a664841a.json"
+  },
+  {
+    "slug": "services/ai-avatars/gaming",
+    "file": "1ece2f2af3c330cf.json"
+  },
+  {
+    "slug": "services/ai-avatars/holograms",
+    "file": "b58e42dddde92862.json"
+  },
+  {
+    "slug": "services/ai-avatars/influencers",
+    "file": "a6c1ef8bdebf5cb7.json"
+  },
+  {
+    "slug": "services/ai-avatars/medical",
+    "file": "bc635878acc5985c.json"
+  },
+  {
+    "slug": "services/ai-avatars/music-videos",
+    "file": "b48255f37cac797d.json"
+  },
+  {
+    "slug": "services/ai-avatars/robotics",
+    "file": "ea45184226312e7c.json"
+  },
+  {
+    "slug": "services/ai-avatars/sports",
+    "file": "c750997e2d1a54e5.json"
+  },
+  {
+    "slug": "services/ai-avatars/vfx",
+    "file": "9b168259debcbfb4.json"
+  },
+  {
+    "slug": "services/ai-avatars/xr",
+    "file": "6f784cffc7b2b1cd.json"
+  },
+  {
+    "slug": "services/animation/advertising",
+    "file": "1380ab77f888e776.json"
+  },
+  {
+    "slug": "services/animation/conversational-ai",
+    "file": "eb2e6a82568066b9.json"
+  },
+  {
+    "slug": "services/animation/creatures",
+    "file": "47f34b22abedc34f.json"
+  },
+  {
+    "slug": "services/animation/events",
+    "file": "d989ffad2b381e26.json"
+  },
+  {
+    "slug": "services/animation/fashion",
+    "file": "0044258aca80ef63.json"
+  },
+  {
+    "slug": "services/animation/gaming",
+    "file": "a5c0583304446e50.json"
+  },
+  {
+    "slug": "services/animation/holograms",
+    "file": "20f5402b25a9febd.json"
+  },
+  {
+    "slug": "services/animation/influencers",
+    "file": "fa5fbfb546b1919e.json"
+  },
+  {
+    "slug": "services/animation/medical",
+    "file": "b283d3115d04c588.json"
+  },
+  {
+    "slug": "services/animation/music-videos",
+    "file": "9e830bf176a384b3.json"
+  },
+  {
+    "slug": "services/animation/robotics",
+    "file": "de63ef6dcd437ad7.json"
+  },
+  {
+    "slug": "services/animation/sports",
+    "file": "5f83989e8012ebbf.json"
+  },
+  {
+    "slug": "services/animation/vfx",
+    "file": "5334db5bb997b587.json"
+  },
+  {
+    "slug": "services/animation/xr",
+    "file": "881828b8052d11af.json"
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "file": "c87a7d4de4e1d46b.json"
+  },
+  {
+    "slug": "services/character-rigging/conversational-ai",
+    "file": "671b850befa6626d.json"
+  },
+  {
+    "slug": "services/character-rigging/creatures",
+    "file": "61a8ebda9d432926.json"
+  },
+  {
+    "slug": "services/character-rigging/events",
+    "file": "b9e03b33978408b6.json"
+  },
+  {
+    "slug": "services/character-rigging/fashion",
+    "file": "70f65346f27420fb.json"
+  },
+  {
+    "slug": "services/character-rigging/gaming",
+    "file": "2058663291ce65a9.json"
+  },
+  {
+    "slug": "services/character-rigging/holograms",
+    "file": "da6e361a76136c32.json"
+  },
+  {
+    "slug": "services/character-rigging/influencers",
+    "file": "ab93204d7789988c.json"
+  },
+  {
+    "slug": "services/character-rigging/medical",
+    "file": "f220f67362ef7a01.json"
+  },
+  {
+    "slug": "services/character-rigging/music-videos",
+    "file": "467be8927e283cf6.json"
+  },
+  {
+    "slug": "services/character-rigging/robotics",
+    "file": "55cc3d84d15c9348.json"
+  },
+  {
+    "slug": "services/character-rigging/sports",
+    "file": "f7b4a17dcdee1997.json"
+  },
+  {
+    "slug": "services/character-rigging/vfx",
+    "file": "1e6c67e71a84dce6.json"
+  },
+  {
+    "slug": "services/character-rigging/xr",
+    "file": "5b8cb7efb61bff72.json"
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "file": "9ea1b366783b10fb.json"
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "file": "c2679283bff0dbdc.json"
+  },
+  {
+    "slug": "services/hair-cloth/creatures",
+    "file": "caa2481bb813e394.json"
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "file": "ba6001150b489d01.json"
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "file": "e39a12c711fbe4e4.json"
+  },
+  {
+    "slug": "services/hair-cloth/gaming",
+    "file": "233bcfd5fd82d534.json"
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
+    "file": "83c2c41faf391470.json"
+  },
+  {
+    "slug": "services/hair-cloth/influencers",
+    "file": "3ad4075352b012dd.json"
+  },
+  {
+    "slug": "services/hair-cloth/medical",
+    "file": "a39e85e675819b97.json"
+  },
+  {
+    "slug": "services/hair-cloth/music-videos",
+    "file": "e09957ea7ea4db09.json"
+  },
+  {
+    "slug": "services/hair-cloth/robotics",
+    "file": "684051e0b1e31fc8.json"
+  },
+  {
+    "slug": "services/hair-cloth/sports",
+    "file": "c08e99d5eb381895.json"
+  },
+  {
+    "slug": "services/hair-cloth/vfx",
+    "file": "64920ffb10846cca.json"
+  },
+  {
+    "slug": "services/hair-cloth/xr",
+    "file": "3d8d47716f0e7cf6.json"
+  },
+  {
+    "slug": "services/motion-capture/advertising",
+    "file": "2c63605668753f28.json"
+  },
+  {
+    "slug": "services/motion-capture/conversational-ai",
+    "file": "567b6a91d3f3bb75.json"
+  },
+  {
+    "slug": "services/motion-capture/creatures",
+    "file": "d6ea52ecd6302ae5.json"
+  },
+  {
+    "slug": "services/motion-capture/events",
+    "file": "8ae764ac10e98ab5.json"
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "file": "35f902964d3ecded.json"
+  },
+  {
+    "slug": "services/motion-capture/gaming",
+    "file": "c5e3211362e35775.json"
+  },
+  {
+    "slug": "services/motion-capture/holograms",
+    "file": "0da9ee88b75270d1.json"
+  },
+  {
+    "slug": "services/motion-capture/influencers",
+    "file": "39dd0e518e29ed3a.json"
+  },
+  {
+    "slug": "services/motion-capture/medical",
+    "file": "f463eba8f98d5b4a.json"
+  },
+  {
+    "slug": "services/motion-capture/robotics",
+    "file": "d18a120793ef1cab.json"
+  },
+  {
+    "slug": "services/motion-capture/vfx",
+    "file": "daa52f8d844d7c2d.json"
+  },
+  {
+    "slug": "services/realtime-assets/advertising",
+    "file": "ec3e0fcaefe43b94.json"
+  },
+  {
+    "slug": "services/realtime-assets/conversational-ai",
+    "file": "b0bb27d5f471cfcd.json"
+  },
+  {
+    "slug": "services/realtime-assets/creatures",
+    "file": "f8e0a9bc37f6dfb0.json"
+  },
+  {
+    "slug": "services/realtime-assets/events",
+    "file": "430b9591776afb46.json"
+  },
+  {
+    "slug": "services/realtime-assets/fashion",
+    "file": "065196bf3f8cc1f4.json"
+  },
+  {
+    "slug": "services/realtime-assets/gaming",
+    "file": "0a99806301c7015f.json"
+  },
+  {
+    "slug": "services/realtime-assets/holograms",
+    "file": "f816feb20fccfd46.json"
+  },
+  {
+    "slug": "services/realtime-assets/influencers",
+    "file": "ec2ff085d826e7a0.json"
+  },
+  {
+    "slug": "services/realtime-assets/medical",
+    "file": "ad875a1bd719106c.json"
+  },
+  {
+    "slug": "services/realtime-assets/music-videos",
+    "file": "29871f7280d78f4f.json"
+  },
+  {
+    "slug": "services/realtime-assets/robotics",
+    "file": "99d18605731a51c0.json"
+  },
+  {
+    "slug": "services/realtime-assets/sports",
+    "file": "c1a92f93f577353e.json"
+  },
+  {
+    "slug": "services/realtime-assets/vfx",
+    "file": "06496526fa716ba7.json"
+  },
+  {
+    "slug": "services/realtime-assets/xr",
+    "file": "2981987991aa7981.json"
+  },
+  {
+    "slug": "services/rendering/advertising",
+    "file": "6cf7e258a9dfd147.json"
+  },
+  {
+    "slug": "services/rendering/conversational-ai",
+    "file": "cba29c284ab32428.json"
+  },
+  {
+    "slug": "services/rendering/creatures",
+    "file": "2a4b00ea500c1929.json"
+  },
+  {
+    "slug": "services/rendering/events",
+    "file": "ed8b8e8782608698.json"
+  },
+  {
+    "slug": "services/rendering/fashion",
+    "file": "84e1dfa65a70b0b4.json"
+  },
+  {
+    "slug": "services/rendering/gaming",
+    "file": "bd9da3e12675e656.json"
+  },
+  {
+    "slug": "services/rendering/holograms",
+    "file": "a1060a2c12d9af3c.json"
+  },
+  {
+    "slug": "services/rendering/influencers",
+    "file": "6844f001a8538c8a.json"
+  },
+  {
+    "slug": "services/rendering/medical",
+    "file": "272dccdc7379e805.json"
+  },
+  {
+    "slug": "services/rendering/music-videos",
+    "file": "34d61dfb7768184f.json"
+  },
+  {
+    "slug": "services/rendering/robotics",
+    "file": "7dace11c78beed0e.json"
+  },
+  {
+    "slug": "services/rendering/sports",
+    "file": "2ba7cdead9114144.json"
+  },
+  {
+    "slug": "services/rendering/vfx",
+    "file": "46b97558049bb4fe.json"
+  },
+  {
+    "slug": "services/rendering/xr",
+    "file": "4ab80a7322c67ba6.json"
+  },
+  {
+    "slug": "vfx",
+    "file": "aec74a7d314c761c.json"
+  },
+  {
+    "slug": "xr",
+    "file": "b9cc272cfc2456cf.json"
+  },
+  {
+    "slug": "services-by-industry",
+    "file": "5cb755a7ae36c34e.json"
+  }
+]

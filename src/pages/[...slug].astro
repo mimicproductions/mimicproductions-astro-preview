@@ -1,0 +1,11 @@
+---
+import routes from '../data/routes.json';
+import {readFileSync} from 'node:fs';
+export function getStaticPaths(){return routes.map(r=>({params:{slug:r.slug||undefined},props:{file:r.file}}));}
+const {file}=Astro.props;
+const page=JSON.parse(readFileSync(`src/data/pages/${file}`,'utf8'));
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const rewrite=(s:string)=>s.replaceAll('@@BASE@@',base);
+---
+<!DOCTYPE html>
+<html lang={page.lang||'en'}><head><Fragment set:html={rewrite(page.head)}/><link rel="stylesheet" href={`${base}/assets/headless.css`}/></head><body data-slug={page.slug} data-layout={page.native?'native':'legacy'}><Fragment set:html={rewrite(page.body)}/><script is:inline src={`${base}/assets/headless.js`}></script></body></html>

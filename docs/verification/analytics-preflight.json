@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.google-analytics.com/g/collect",
+    "type": "fetch",
+    "method": "GET",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bi",
+    "type": "fetch",
+    "method": "GET",
+    "allow": false
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "type": "fetch",
+    "method": "GET",
+    "allow": false
+  }
+]

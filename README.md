@@ -1,0 +1,38 @@
+# Mimic Productions headless preview
+
+Astro preview built from the Mimic Productions live website on 15 December 2026. Includes all 335 sitemap routes and the linked service directory: 121 service pages, 42 project pages, 112 articles, blog categories and company pages.
+
+The production domain, Wix backend, analytics configuration and DNS have not been changed. The preview uses `noindex, nofollow`, blocks indexing in robots.txt and retains production canonicals, social metadata and structured data.
+
+## Run locally
+
+```sh
+npm ci
+npm run dev
+```
+
+Build with `npm run build`, then `npm run preview`. For GitHub Pages, use `PREVIEW_BASE=/mimicproductions-astro-preview npm run build`.
+
+## Content and layout
+
+`src/data/pages/` contains the migrated content snapshots. The homepage, articles, blog directories, service directory and 41 project details use native layouts. Other pages retain their original section styles with responsive repairs. The remaining project uses its original layout. Shared navigation, dropdowns, video controls, service filters and service pagination run on a small local script. Images and videos remain on the original Wix CDN.
+
+Content does not update automatically. To refresh the source snapshots, create a Python environment, install `requirements.txt`, run `python scripts/sync_source.py --refresh`, then `python scripts/rebuild_content.py`. These scripts only read public HTML and sitemaps. Raw source captures are excluded from Git. Hosting/CDN logs and server-side analytics can still record these requests.
+
+Original text, headings, page titles, descriptions, canonicals, social tags and JSON-LD are checked against `src/data/seo-baseline.json`. This baseline is refreshed when the source is refreshed.
+
+```sh
+python scripts/check_seo.py
+```
+
+Use the Python environment where `requirements.txt` was installed. Run the build before this check. Set the same `PREVIEW_BASE` for both commands when building a subdirectory deployment.
+
+## Enquiries and other integrations
+
+Enquiry buttons open the existing production contact form. The retained contact-page fields are disabled in the preview, with a link to the working form. No preview submissions are sent to Wix. External video/project destinations remain linked. Wix applications and visitor analytics have not been reimplemented.
+
+This is a separate review deployment. A production switch still needs direct enquiry integration, consent and analytics configuration, redirect and integration checks, and a production indexing configuration. There is no production cutover or CNAME in this project.
+
+## Automated review
+
+Browser reviews use isolated contexts with service workers blocked and request interception installed before navigation. Tracker requests are blocked, including Wix BI, Visitor Analytics, Google Analytics/Tag Manager/Ads, Meta, Clarity and Hotjar. Network evidence is in `docs/verification/`. No real enquiries are submitted during review. Blocking browser analytics does not hide source requests from hosting or server logs.

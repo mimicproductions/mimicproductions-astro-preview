@@ -1,0 +1,5 @@
+from paths import ROOT,SOURCE
+import subprocess,sys
+if not (SOURCE/'urls.json').exists():raise SystemExit('Run scripts/sync_source.py first.')
+for name in ['convert','native_home','native_blog','native_projects','native_services','finalize']:
+ subprocess.run([sys.executable,str(ROOT/'scripts'/f'{name}.py')],cwd=ROOT,check=True)

@@ -1,0 +1,849 @@
+[
+  {
+    "slug": "services/3d-body-scanning/advertising",
+    "title": "3D Body and Face Scanning for Advertising",
+    "description": "High-resolution 3D body scanning for advertising, campaign characters and digital doubles, built for creative agencies working across studio, motion and post.",
+    "image": "https://static.wixstatic.com/media/31da38_f9c6c1fa83704483b32377704e80ab44~mv2.png/v1/fit/w_2500,h_1330,al_c/31da38_f9c6c1fa83704483b32377704e80ab44~mv2.png",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/3d-body-scanning/conversational-ai",
+    "title": "3D Body and Face Scanning for Conversational AI",
+    "description": "Photorealistic 3D scanning for conversational AI characters, with body, face and texture capture that supports avatar creation, rigging and real-time use.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/3d-body-scanning/creatures",
+    "title": "3D Scanning for Creature Reference",
+    "description": "3D Body and Face Scanning for creature characters and performances. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/3d-body-scanning/events",
+    "title": "3D Body and Face Scanning for Live Events",
+    "description": "3D Body and Face Scanning for virtual hosts and event performances. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/2471da_f188b694894c49efae9b7f2300197c6e~mv2.jpeg/v1/fit/w_2500,h_1330,al_c/2471da_f188b694894c49efae9b7f2300197c6e~mv2.jpeg",
+    "industry": "events"
+  },
+  {
+    "slug": "services/3d-body-scanning/fashion",
+    "title": "3D Body and Face Scanning for Digital Fashion",
+    "description": "Precise 3D body scanning for fashion teams creating digital doubles, avatar-based campaigns, garment workflows, and virtual product content in Berlin or on location.",
+    "image": "https://static.wixstatic.com/media/2471da_f188b694894c49efae9b7f2300197c6e~mv2.jpeg/v1/fit/w_2500,h_1330,al_c/2471da_f188b694894c49efae9b7f2300197c6e~mv2.jpeg",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/3d-body-scanning/gaming",
+    "title": "3D Body and Face Scanning for Games",
+    "description": "3D Body and Face Scanning for game characters and cinematic production. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/c0d39c_685bf633438b44fb95f8972ab0b98718f000.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_685bf633438b44fb95f8972ab0b98718f000.jpg",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/3d-body-scanning/holograms",
+    "title": "3D Body and Face Scanning for Holograms",
+    "description": "Photogrammetry-based 3D body scanning for holographic digital humans, face replacement and performance-ready character assets in Berlin and on location.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/3d-body-scanning/influencers",
+    "title": "3D Body and Face Scanning for Virtual Influencers",
+    "description": "High-detail 3D body and face scanning for virtual influencers, digital doubles and avatar-ready assets for campaigns, social content and live events.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/3d-body-scanning/medical",
+    "title": "3D Body and Face Scanning for Medical Visualisation",
+    "description": "3D Body and Face Scanning for medical education and training characters. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/3d-body-scanning/music-videos",
+    "title": "3D Body and Face Scanning for Music Videos",
+    "description": "3D Body and Face Scanning for artist avatars and music-video performances. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/3d-body-scanning/robotics",
+    "title": "3D Face and Body Scanning for Robotics",
+    "description": "3D Body and Face Scanning for digital robot characters and simulation visuals. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/3d-body-scanning/sports",
+    "title": "3D Body and Face Scanning for Sports",
+    "description": "3D Body and Face Scanning for athlete likenesses and sports content. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/3d-body-scanning/vfx",
+    "title": "3D Body and Face Scanning for Film and VFX",
+    "description": "High-fidelity 3D body scanning for digital doubles, facial rigs and production-ready character assets across VFX pipelines, on set or at Mimic’s Berlin studio.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_8d1db9cb5b284bbb8cca671c93f5c8e9~mv2.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/3d-body-scanning/xr",
+    "title": "3D Body and Face Scanning for VR and AR",
+    "description": "3D Body and Face Scanning for avatars for VR, AR and mixed reality. Capture geometry, skin detail and expression references.",
+    "image": "https://static.wixstatic.com/media/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png",
+    "industry": "xr"
+  },
+  {
+    "slug": "services/3d-modeling/advertising",
+    "title": "3D Character Modelling for Advertising",
+    "description": "Photorealistic character and object modelling for agencies planning commercials, social content and branded digital experiences in Berlin and beyond.",
+    "image": "https://static.wixstatic.com/media/31da38_2bad061f5aad47ccaee1e74b6c8bd0ce~mv2.png/v1/fit/w_2500,h_1330,al_c/31da38_2bad061f5aad47ccaee1e74b6c8bd0ce~mv2.png",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/3d-modeling/conversational-ai",
+    "title": "3D Character Modelling for Conversational AI",
+    "description": "3D Character Modelling for spoken digital-human interfaces. Build character geometry, textures and deformation-ready topology.",
+    "image": "https://static.wixstatic.com/media/1a8f1f_f0ea730252fb438ca552d4b031942680~mv2.png/v1/fit/w_2500,h_1330,al_c/1a8f1f_f0ea730252fb438ca552d4b031942680~mv2.png",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/3d-modeling/creatures",
+    "title": "3D Creature Modelling and Texturing",
+    "description": "Mimic Productions creates production-ready 3D creature models with realistic anatomy, textures and supporting maps for games, film and VFX pipelines.",
+    "image": "https://static.wixstatic.com/media/c0d39c_0c569d3bb87b4d2db5ae42ad70530e1d~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_0c569d3bb87b4d2db5ae42ad70530e1d~mv2.jpg",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/3d-modeling/events",
+    "title": "3D Character Modelling for Live Events",
+    "description": "Photoreal 3D modelling for event visuals, digital hosts and immersive installations, built to fit your creative brief, technical setup and delivery timeline.",
+    "image": "https://static.wixstatic.com/media/c0d39c_86a7468cd249497cba50317f6e512b4e~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_86a7468cd249497cba50317f6e512b4e~mv2.png",
+    "industry": "events"
+  },
+  {
+    "slug": "services/3d-modeling/fashion",
+    "title": "3D Character Modelling for Digital Fashion",
+    "description": "3D Character Modelling for digital models and fashion campaigns. Build character geometry, textures and deformation-ready topology.",
+    "image": "https://static.wixstatic.com/media/2471da_1941930db48e4b4892f0f47ec2ff9324~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_1941930db48e4b4892f0f47ec2ff9324~mv2.jpg",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/3d-modeling/holograms",
+    "title": "3D Character Modelling for Holograms",
+    "description": "Photoreal 3D character modeling for holograms, digital humans and live staged moments, built from scans, reference images or concept art.",
+    "image": "https://static.wixstatic.com/media/c0d39c_685bf633438b44fb95f8972ab0b98718f000.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_685bf633438b44fb95f8972ab0b98718f000.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/3d-modeling/influencers",
+    "title": "3D Character Modelling for Virtual Influencers",
+    "description": "3D Character Modelling for virtual creators and brand ambassadors. Build character geometry, textures and deformation-ready topology.",
+    "image": "https://static.wixstatic.com/media/2471da_75ab9b382a42443f974b370d502222a4~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_75ab9b382a42443f974b370d502222a4~mv2.jpg",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/3d-modeling/medical",
+    "title": "3D Character Modelling for Medical Visualisation",
+    "description": "Photorealistic 3D modelling for medical visualisation, training and XR. Built from scans, reference photos or concept art with realistic anatomy and textures.",
+    "image": "https://static.wixstatic.com/media/fc08a3_fbb36c6d1ee64ae8aaa60a71af0748b8~mv2_d_5000_1884_s_2.jpg/v1/fit/w_2500,h_1330,al_c/fc08a3_fbb36c6d1ee64ae8aaa60a71af0748b8~mv2_d_5000_1884_s_2.jpg",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/3d-modeling/music-videos",
+    "title": "3D Character Modelling for Music Videos",
+    "description": "3D Character Modelling for artist avatars and music-video performances. Build character geometry, textures and deformation-ready topology.",
+    "image": "https://static.wixstatic.com/media/2471da_ee98582874a045b0a69551abbea2c304~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_ee98582874a045b0a69551abbea2c304~mv2.png",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/3d-modeling/robotics",
+    "title": "3D Character Modelling for Robotics",
+    "description": "3D Character Modelling for digital robot characters and simulation visuals. Build character geometry, textures and deformation-ready topology.",
+    "image": "https://static.wixstatic.com/media/c0d39c_9d283cc3dce84fae9b7747cf4c8d712a~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_9d283cc3dce84fae9b7747cf4c8d712a~mv2.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/3d-modeling/sports",
+    "title": "3D Character Modelling for Sports",
+    "description": "Photo-realistic 3D modeling for sports content, athlete likenesses, digital doubles and virtual experiences, built for production needs and technical constraints.",
+    "image": "https://static.wixstatic.com/media/2471da_5e67f7641a3e4514b94e05ded0cb1b1c~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_5e67f7641a3e4514b94e05ded0cb1b1c~mv2.png",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/3d-modeling/vfx",
+    "title": "3D Character Modelling for Film and VFX",
+    "description": "3D Character Modelling for digital doubles and VFX shots. Build character geometry, textures and deformation-ready topology.",
+    "image": "https://static.wixstatic.com/media/c0d39c_0c569d3bb87b4d2db5ae42ad70530e1d~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_0c569d3bb87b4d2db5ae42ad70530e1d~mv2.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/3d-modeling/xr",
+    "title": "3D Character Modelling for VR and AR",
+    "description": "Photoreal 3D characters and assets for XR teams that need realism, performance control and clean handoff across VR, AR and mixed reality.",
+    "image": "https://static.wixstatic.com/media/2471da_e7727eb74b914372b9bdac6f78e56c5a~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_e7727eb74b914372b9bdac6f78e56c5a~mv2.png",
+    "industry": "xr"
+  },
+  {
+    "slug": "services/ai-avatars/conversational-ai",
+    "title": "Conversational AI Avatar Production",
+    "description": "Create a conversational AI avatar for web, apps or kiosks. Plan character design, facial animation, voice, runtime integration and knowledge boundaries.",
+    "image": "https://static.wixstatic.com/media/2471da_cef8384aad4a48efb4cfe9a5805e5ade~mv2.avif/v1/fit/w_2500,h_1330,al_c/2471da_cef8384aad4a48efb4cfe9a5805e5ade~mv2.avif",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/ai-avatars/creatures",
+    "title": "Custom AI Avatars for Creatures",
+    "description": "Custom AI Avatars for creature characters and performances. Define digital humans, character performance and interaction needs.",
+    "image": "https://static.wixstatic.com/media/2471da_33b89f94ba9a459685c7668c1761ae1b~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_33b89f94ba9a459685c7668c1761ae1b~mv2.png",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/ai-avatars/events",
+    "title": "Custom AI Avatars for Live Events",
+    "description": "Create an AI event host, virtual presenter or interactive digital guide for stage, kiosk and hybrid experiences. Plan your custom avatar with Mimic Productions.",
+    "image": "https://static.wixstatic.com/media/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg",
+    "industry": "events"
+  },
+  {
+    "slug": "services/ai-avatars/fashion",
+    "title": "Custom AI Avatars for Digital Fashion",
+    "description": "Create a custom fashion avatar for campaigns, virtual ambassadors, multilingual product guides and social content. Built for your brand and delivery channels.",
+    "image": "https://static.wixstatic.com/media/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/ai-avatars/gaming",
+    "title": "Custom AI Avatars for Games",
+    "description": "Create custom AI avatars for games, player experiences and launch campaigns. Character design, conversational interaction and real-time production support.",
+    "image": "https://static.wixstatic.com/media/c0d39c_e7bae040e9614092bcfbd0bde0b0494d~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_e7bae040e9614092bcfbd0bde0b0494d~mv2.png",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/ai-avatars/holograms",
+    "title": "Custom AI Avatars for Holograms",
+    "description": "Create a custom AI avatar for holographic shows, exhibitions and branded events. Built for prerecorded, interactive or real-time delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_5882cfd69d914bf1824882edd792f386f003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_5882cfd69d914bf1824882edd792f386f003.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/ai-avatars/influencers",
+    "title": "Custom AI Avatars for Virtual Influencers",
+    "description": "Build a distinctive virtual influencer for social content, branded activations and live fan interaction. Custom character, voice and production support.",
+    "image": "https://static.wixstatic.com/media/c0d39c_fad36708d63b450681b4c6fd2082e807~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_fad36708d63b450681b4c6fd2082e807~mv2.jpg",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/ai-avatars/medical",
+    "title": "Custom AI Avatars for Medical Visualisation",
+    "description": "Create AI avatars for patient guidance, medical education and healthcare training. Custom digital humans for video, web, apps and interactive experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_a63c505923ea4d5691c2c6d773753edd~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_a63c505923ea4d5691c2c6d773753edd~mv2.png",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/ai-avatars/music-videos",
+    "title": "Custom AI Avatars for Music Videos",
+    "description": "Custom AI Avatars for artist avatars and music-video performances. Define digital humans, character performance and interaction needs.",
+    "image": "https://static.wixstatic.com/media/2471da_3e3bd165354046c88edc732a665578c5~mv2.webp/v1/fit/w_2500,h_1330,al_c/2471da_3e3bd165354046c88edc732a665578c5~mv2.webp",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/ai-avatars/robotics",
+    "title": "Custom AI Avatars for Robotics",
+    "description": "Custom AI Avatars for digital robot characters and simulation visuals. Define digital humans, character performance and interaction needs.",
+    "image": "https://static.wixstatic.com/media/c0d39c_d0bce90419a54735856a7beb1c1e2088~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_d0bce90419a54735856a7beb1c1e2088~mv2.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/ai-avatars/sports",
+    "title": "Custom AI Avatars for Sports",
+    "description": "Create AI sports presenters and interactive digital humans for fan engagement, multilingual content, web, apps and live campaigns. Plan your custom avatar.",
+    "image": "https://static.wixstatic.com/media/2471da_2e0d750a47f1496194b81095961d0efd~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_2e0d750a47f1496194b81095961d0efd~mv2.png",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/ai-avatars/vfx",
+    "title": "Custom AI Avatars for Film and VFX",
+    "description": "Photoreal digital humans for VFX pipelines, from avatar capture and facial rigging to rendered delivery or interactive deployment.",
+    "image": "https://static.wixstatic.com/media/2471da_a810461775ce4171a5752eeacdc4f8a4~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_a810461775ce4171a5752eeacdc4f8a4~mv2.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/ai-avatars/xr",
+    "title": "Custom AI Avatars for VR and AR",
+    "description": "Photoreal AI avatars for XR campaigns, training and interactive digital humans. Built in Berlin for web, mobile and real-time deployment across immersive platforms.",
+    "image": "https://static.wixstatic.com/media/31da38_ac9cc392d822485e8f5dfca6fc346515f000.jpg/v1/fit/w_2500,h_1330,al_c/31da38_ac9cc392d822485e8f5dfca6fc346515f000.jpg",
+    "industry": "xr"
+  },
+  {
+    "slug": "services/animation/advertising",
+    "title": "3D Character Animation for Advertising",
+    "description": "3D body and facial animation for advertising teams creating branded characters, commercials and real-time digital content.",
+    "image": "https://static.wixstatic.com/media/2471da_4372a230851e4df2aff6c95f0a71b77d~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_4372a230851e4df2aff6c95f0a71b77d~mv2.png",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/animation/conversational-ai",
+    "title": "3D Character Animation for Conversational AI",
+    "description": "3D Character Animation for spoken digital-human interfaces. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/2471da_919d13f033f142d8b048dff782d72f72~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_919d13f033f142d8b048dff782d72f72~mv2.png",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/animation/creatures",
+    "title": "Creature Animation for Film and Games",
+    "description": "3D Character Animation for creature characters and performances. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/2471da_4372a230851e4df2aff6c95f0a71b77d~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_4372a230851e4df2aff6c95f0a71b77d~mv2.png",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/animation/events",
+    "title": "3D Character Animation for Live Events",
+    "description": "3D Character Animation for virtual hosts and event performances. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/2471da_49afa4f45e0242418646aec344f32ecd~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_49afa4f45e0242418646aec344f32ecd~mv2.jpg",
+    "industry": "events"
+  },
+  {
+    "slug": "services/animation/fashion",
+    "title": "3D Character Animation for Digital Fashion",
+    "description": "3D Character Animation for digital models and fashion campaigns. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/2471da_77634803ceef482390d735ce3d6de0d2~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_77634803ceef482390d735ce3d6de0d2~mv2.png",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/animation/gaming",
+    "title": "Game Character Animation Services",
+    "description": "3D Character Animation for game characters and cinematic production. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/c0d39c_263aafad5bfd40faa1a7681564b3b95af000.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_263aafad5bfd40faa1a7681564b3b95af000.jpg",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/animation/holograms",
+    "title": "3D Character Animation for Holograms",
+    "description": "3D Character Animation for digital performers for hologram-style displays. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/fc08a3_304c037f882c4ce2992a21d39d209595~mv2.jpg/v1/fit/w_2500,h_1330,al_c/fc08a3_304c037f882c4ce2992a21d39d209595~mv2.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/animation/influencers",
+    "title": "3D Character Animation for Virtual Influencers",
+    "description": "3D Character Animation for virtual creators and brand ambassadors. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/2471da_a85df458a86a4779b2e5a72dee51127a~mv2.webp/v1/fit/w_2500,h_1330,al_c/2471da_a85df458a86a4779b2e5a72dee51127a~mv2.webp",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/animation/medical",
+    "title": "3D Medical Character Animation",
+    "description": "3D medical animation services for healthcare training, patient communication and scientific visualization, including facial and body performance.",
+    "image": "https://static.wixstatic.com/media/2471da_4c47d57d448141e7b2dc79ccf3851a72~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_4c47d57d448141e7b2dc79ccf3851a72~mv2.png",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/animation/music-videos",
+    "title": "3D Character Animation for Music Videos",
+    "description": "3D Character Animation for artist avatars and music-video performances. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/2471da_74c768e5175d411f8b464cd758805423~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_74c768e5175d411f8b464cd758805423~mv2.jpg",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/animation/robotics",
+    "title": "3D Character Animation for Robotics",
+    "description": "3D Character Animation for digital robot characters and simulation visuals. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/c0d39c_92d39b1686c54a288a119668f922dc5ff003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_92d39b1686c54a288a119668f922dc5ff003.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/animation/sports",
+    "title": "3D Character Animation for Sports",
+    "description": "3D Character Animation for athlete likenesses and sports content. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/2471da_b1784bcc5945415e8342ad0d4473f8b1~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_b1784bcc5945415e8342ad0d4473f8b1~mv2.png",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/animation/vfx",
+    "title": "3D Character Animation for Film and VFX",
+    "description": "3D Character Animation for digital doubles and VFX shots. Develop body acting, facial animation and edited performances.",
+    "image": "https://static.wixstatic.com/media/c0d39c_ff851f5e8c9a4aae9cf5329b92bea905~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_ff851f5e8c9a4aae9cf5329b92bea905~mv2.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/animation/xr",
+    "title": "3D Character Animation for VR and AR",
+    "description": "Mimic Productions creates realistic 3D animation for XR experiences, from facial performance and body motion to real-time character work for immersive activations.",
+    "image": "https://static.wixstatic.com/media/31da38_3879a51356984817a4fc33b3c1013cccf000.jpg/v1/fit/w_2500,h_1330,al_c/31da38_3879a51356984817a4fc33b3c1013cccf000.jpg",
+    "industry": "xr"
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "title": "Character Rigging for Advertising",
+    "description": "Character Rigging for campaign characters and branded films. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/2471da_ee98582874a045b0a69551abbea2c304~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_ee98582874a045b0a69551abbea2c304~mv2.png",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/character-rigging/conversational-ai",
+    "title": "Character Rigging for Conversational AI",
+    "description": "Character Rigging for spoken digital-human interfaces. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_c401559f9e4744e2adaa1ccf8c7c04b3~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_c401559f9e4744e2adaa1ccf8c7c04b3~mv2.jpg",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/character-rigging/creatures",
+    "title": "Creature Rigging for Film and Games",
+    "description": "Character rigging for creatures with facial, body and custom corrective systems built for expressive animation, production needs and engine-ready delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_92d39b1686c54a288a119668f922dc5ff003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_92d39b1686c54a288a119668f922dc5ff003.jpg",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/character-rigging/events",
+    "title": "Character Rigging for Live Events",
+    "description": "Character Rigging for virtual hosts and event performances. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_ef2f00c9726e4531b39b9a67f2588d6c~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_ef2f00c9726e4531b39b9a67f2588d6c~mv2.jpg",
+    "industry": "events"
+  },
+  {
+    "slug": "services/character-rigging/fashion",
+    "title": "Character Rigging for Digital Fashion",
+    "description": "Character Rigging for digital models and fashion campaigns. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/31da38_2bad061f5aad47ccaee1e74b6c8bd0ce~mv2.png/v1/fit/w_2500,h_1330,al_c/31da38_2bad061f5aad47ccaee1e74b6c8bd0ce~mv2.png",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/character-rigging/gaming",
+    "title": "Character Rigging for Games",
+    "description": "Character Rigging for game characters and cinematic production. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_67ef682722d84bcd8973d1924ac6051e~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_67ef682722d84bcd8973d1924ac6051e~mv2.jpg",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/character-rigging/holograms",
+    "title": "Character Rigging for Holograms",
+    "description": "Character rigging for hologram productions, from expressive facial systems to production-ready body setups for digital humans, live shows and immersive installs.",
+    "image": "https://static.wixstatic.com/media/c0d39c_4dc1dc4425c24ed588bf4cb55abc756ff003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_4dc1dc4425c24ed588bf4cb55abc756ff003.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/character-rigging/influencers",
+    "title": "Character Rigging for Virtual Influencers",
+    "description": "Character Rigging for virtual creators and brand ambassadors. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/2471da_3e3bd165354046c88edc732a665578c5~mv2.webp/v1/fit/w_2500,h_1330,al_c/2471da_3e3bd165354046c88edc732a665578c5~mv2.webp",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/character-rigging/medical",
+    "title": "Character Rigging for Medical Visualisation",
+    "description": "Character Rigging for medical education and training characters. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_439dfc1dfee745ac9980fd553fb518bb~mv2.png",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/character-rigging/music-videos",
+    "title": "Character Rigging for Music Videos",
+    "description": "Production-ready character rigging for music videos, built for facial performance, body motion and real-time avatar work.",
+    "image": "https://static.wixstatic.com/media/2471da_75ab9b382a42443f974b370d502222a4~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_75ab9b382a42443f974b370d502222a4~mv2.jpg",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/character-rigging/robotics",
+    "title": "Character Rigging for Robotics",
+    "description": "Production-ready facial and body rigging for humanoid robotics, digital twins, and expressive real-time interaction pipelines.",
+    "image": "https://static.wixstatic.com/media/c0d39c_c401559f9e4744e2adaa1ccf8c7c04b3~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_c401559f9e4744e2adaa1ccf8c7c04b3~mv2.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/character-rigging/sports",
+    "title": "Character Rigging for Sports",
+    "description": "Character Rigging for athlete likenesses and sports content. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/2471da_a63c505923ea4d5691c2c6d773753edd~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_a63c505923ea4d5691c2c6d773753edd~mv2.png",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/character-rigging/vfx",
+    "title": "Character Rigging for Film and VFX",
+    "description": "Character Rigging for digital doubles and VFX shots. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_92d39b1686c54a288a119668f922dc5ff003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_92d39b1686c54a288a119668f922dc5ff003.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/character-rigging/xr",
+    "title": "Character Rigging for VR and AR",
+    "description": "Character Rigging for avatars for VR, AR and mixed reality. Prepare body controls, facial expressions and deformation tests.",
+    "image": "https://static.wixstatic.com/media/2471da_00a625c55c23411daac8fda549d469ff~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_00a625c55c23411daac8fda549d469ff~mv2.png",
+    "industry": "xr"
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "title": "3D Hair and Cloth Simulation for Advertising",
+    "description": "3D Hair and Cloth for campaign characters and branded films. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_f89066fb4ba74df4bdb9314de5342c52f003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_f89066fb4ba74df4bdb9314de5342c52f003.jpg",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "title": "3D Hair and Cloth Simulation for Conversational AI",
+    "description": "Realistic hair and cloth simulation for conversational AI avatars, designed for lifelike presence in interactive digital experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_977c3f834e3c4214817be9bb54fdc216~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_977c3f834e3c4214817be9bb54fdc216~mv2.png",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/hair-cloth/creatures",
+    "title": "Creature Grooming and Cloth Simulation",
+    "description": "Hair and cloth simulation for creature characters, with rigged and real-time options for film, games, XR and VFX.",
+    "image": "https://static.wixstatic.com/media/c0d39c_ef0e4cb839c84349978a5430d199633ff000.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_ef0e4cb839c84349978a5430d199633ff000.jpg",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "title": "3D Hair and Cloth Simulation for Live Events",
+    "description": "3D Hair and Cloth for virtual hosts and event performances. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/2471da_7e3884aed4a64c4ab5bd09c2ed01a344~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_7e3884aed4a64c4ab5bd09c2ed01a344~mv2.png",
+    "industry": "events"
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "title": "3D Hair and Cloth Simulation for Digital Fashion",
+    "description": "3D Hair and Cloth for digital models and fashion campaigns. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/2471da_3634473089ba47768c416e8b446c51c5~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_3634473089ba47768c416e8b446c51c5~mv2.jpg",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/hair-cloth/gaming",
+    "title": "3D Hair and Cloth Simulation for Games",
+    "description": "3D Hair and Cloth for game characters and cinematic production. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_7f8c0f3c2ac14926807ded330fc3756d~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_7f8c0f3c2ac14926807ded330fc3756d~mv2.jpg",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
+    "title": "3D Hair and Cloth Simulation for Holograms",
+    "description": "3D Hair and Cloth for digital performers for hologram-style displays. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_82f0beac6f2643a5aa83b465c69663eef000.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_82f0beac6f2643a5aa83b465c69663eef000.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/hair-cloth/influencers",
+    "title": "3D Hair and Cloth Simulation for Virtual Influencers",
+    "description": "3D Hair and Cloth for virtual creators and brand ambassadors. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/fc08a3_d371d0bfcc0e4714b16ddf9c4a14c14a~mv2.jpg/v1/fit/w_2500,h_1330,al_c/fc08a3_d371d0bfcc0e4714b16ddf9c4a14c14a~mv2.jpg",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/hair-cloth/medical",
+    "title": "3D Hair and Cloth Simulation for Medical Visualisation",
+    "description": "Realistic hair and cloth simulation for medical character work, training visuals and XR scenes, built to suit review, communication and real-time delivery.",
+    "image": "https://static.wixstatic.com/media/2471da_5e67f7641a3e4514b94e05ded0cb1b1c~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_5e67f7641a3e4514b94e05ded0cb1b1c~mv2.png",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/hair-cloth/music-videos",
+    "title": "3D Hair and Cloth Simulation for Music Videos",
+    "description": "3D Hair and Cloth for artist avatars and music-video performances. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/2471da_977c3f834e3c4214817be9bb54fdc216~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_977c3f834e3c4214817be9bb54fdc216~mv2.png",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/hair-cloth/robotics",
+    "title": "Digital Hair and Clothing for Robot Characters",
+    "description": "3D Hair and Cloth for digital robot characters and simulation visuals. Create character grooms, garments and movement tests.",
+    "image": "https://static.wixstatic.com/media/c0d39c_5ebdaecea5454c1fb76ca625238c1463~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_5ebdaecea5454c1fb76ca625238c1463~mv2.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/hair-cloth/sports",
+    "title": "3D Hair and Cloth Simulation for Sports",
+    "description": "Realistic hair and cloth simulation for sports avatars, digital doubles and motion-led characters, tuned for cinematic detail and real-time performance.",
+    "image": "https://static.wixstatic.com/media/c0d39c_6da579691e0b4339bb56185ed87ba089~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_6da579691e0b4339bb56185ed87ba089~mv2.jpg",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/hair-cloth/vfx",
+    "title": "3D Hair and Cloth Simulation for Film and VFX",
+    "description": "Production-ready 3D hair and cloth simulation for film, VFX, digital doubles and creatures, with Unreal and Unity optimisation. Discuss your character pipeline.",
+    "image": "https://static.wixstatic.com/media/c0d39c_ef0e4cb839c84349978a5430d199633ff000.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_ef0e4cb839c84349978a5430d199633ff000.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/hair-cloth/xr",
+    "title": "3D Hair and Cloth Simulation for VR and AR",
+    "description": "Real-time hair and cloth simulation for XR characters, avatars and digital doubles, tuned for immersive performance across AR, VR and mixed reality productions.",
+    "image": "https://static.wixstatic.com/media/31da38_d4261104cc4241f7b0d155e107253818f000.jpg/v1/fit/w_2500,h_1330,al_c/31da38_d4261104cc4241f7b0d155e107253818f000.jpg",
+    "industry": "xr"
+  },
+  {
+    "slug": "services/motion-capture/advertising",
+    "title": "Motion Capture for Advertising",
+    "description": "Motion Capture for campaign characters and branded films. Record body and facial performances with a defined animation handoff.",
+    "image": "https://static.wixstatic.com/media/c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif/v1/fit/w_2500,h_1330,al_c/c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/motion-capture/conversational-ai",
+    "title": "Motion Capture for Conversational AI",
+    "description": "Capture facial and body performance for conversational AI avatars, assistant characters and live digital presenters, with production support from setup to export.",
+    "image": "https://static.wixstatic.com/media/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/motion-capture/creatures",
+    "title": "Motion Capture for Creatures",
+    "description": "Motion Capture for creature characters and performances. Record body and facial performances with a defined animation handoff.",
+    "image": "https://static.wixstatic.com/media/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/motion-capture/events",
+    "title": "Motion Capture for Live Events",
+    "description": "Plan motion capture for live avatars, virtual hosts and event performances. Scope body and facial capture, venue setup, rehearsal and animation delivery.",
+    "image": "https://static.wixstatic.com/media/2471da_c2f36c7a7bbb43be85a03e58f5d2587ff000.jpg/v1/fit/w_2500,h_1330,al_c/2471da_c2f36c7a7bbb43be85a03e58f5d2587ff000.jpg",
+    "industry": "events"
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "title": "Motion Capture for Digital Fashion",
+    "description": "Motion capture for fashion campaigns, digital avatars and virtual runway content in Berlin, with support for body, facial and realtime performance capture.",
+    "image": "https://static.wixstatic.com/media/2471da_c2f36c7a7bbb43be85a03e58f5d2587ff000.jpg/v1/fit/w_2500,h_1330,al_c/2471da_c2f36c7a7bbb43be85a03e58f5d2587ff000.jpg",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/motion-capture/gaming",
+    "title": "Motion Capture for Game Cinematics",
+    "description": "Plan body and facial capture for game cinematics, dialogue scenes and cutscenes. Scope acting, shot continuity, retargeting and animation cleanup.",
+    "image": "https://static.wixstatic.com/media/c0d39c_c00eecd990f34a439464bc82a2849a5b~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_c00eecd990f34a439464bc82a2849a5b~mv2.jpg",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/motion-capture/holograms",
+    "title": "Motion Capture for Holograms",
+    "description": "Motion capture for holographic shows, digital humans, and live character experiences, with facial, body, and realtime support from capture through delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_0d06353fc41b440a971c3650e54ef1f8f003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_0d06353fc41b440a971c3650e54ef1f8f003.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/motion-capture/influencers",
+    "title": "Motion Capture for Virtual Influencers",
+    "description": "Performance capture for digital influencers, virtual brand ambassadors and live avatar experiences, from facial nuance to full body movement and real-time delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_4dc1dc4425c24ed588bf4cb55abc756ff003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_4dc1dc4425c24ed588bf4cb55abc756ff003.jpg",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/motion-capture/medical",
+    "title": "Motion Capture for Medical Visualisation",
+    "description": "Motion Capture for medical education and training characters. Record body and facial performances with a defined animation handoff.",
+    "image": "https://static.wixstatic.com/media/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/motion-capture/robotics",
+    "title": "Motion Capture for Robotics",
+    "description": "Motion Capture for digital robot characters and simulation visuals. Record body and facial performances with a defined animation handoff.",
+    "image": "https://static.wixstatic.com/media/2471da_d94e026954eb43d594798c4b2d7537c0f000.jpg/v1/fit/w_2500,h_1330,al_c/2471da_d94e026954eb43d594798c4b2d7537c0f000.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/motion-capture/vfx",
+    "title": "Motion Capture for Film and VFX",
+    "description": "Performance capture for VFX teams needing facial, body and realtime motion data, with studio and on-location options in Berlin.",
+    "image": "https://static.wixstatic.com/media/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_31cfd2f7786e4905a6003800dff48043~mv2.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/realtime-assets/advertising",
+    "title": "Real-Time Character Assets for Advertising",
+    "description": "Real-Time Character Assets for campaign characters and branded films. Prepare characters, materials and rigs for the target engine.",
+    "image": "https://static.wixstatic.com/media/2471da_ea0b53c160ed4398a0514a13457f47d4~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_ea0b53c160ed4398a0514a13457f47d4~mv2.png",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/realtime-assets/conversational-ai",
+    "title": "Real-Time Character Assets for Conversational AI",
+    "description": "Photoreal real-time characters for conversational AI, built for lifelike interaction, engine-ready deployment and production handoff across avatar-led experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_c344c791bb6343ae85354c821bf95114~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_c344c791bb6343ae85354c821bf95114~mv2.jpg",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/realtime-assets/creatures",
+    "title": "Real-Time Character Assets for Creatures",
+    "description": "Production-ready creature assets for real-time engines, built for believable performance in games, VFX, XR and interactive projects.",
+    "image": "https://static.wixstatic.com/media/2471da_389a471cdc6441c196f3be024495c12f~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_389a471cdc6441c196f3be024495c12f~mv2.png",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/realtime-assets/events",
+    "title": "Real-Time Character Assets for Live Events",
+    "description": "Real-time 3D assets for live events, virtual performances and interactive stages, built for Unreal Engine, Unity and live motion capture workflows.",
+    "image": "https://static.wixstatic.com/media/2471da_039ad74753934cf2bb77f28ce49d0977~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_039ad74753934cf2bb77f28ce49d0977~mv2.png",
+    "industry": "events"
+  },
+  {
+    "slug": "services/realtime-assets/fashion",
+    "title": "Real-Time Character Assets for Digital Fashion",
+    "description": "Real-Time Character Assets for digital models and fashion campaigns. Prepare characters, materials and rigs for the target engine.",
+    "image": "https://static.wixstatic.com/media/31da38_ac9cc392d822485e8f5dfca6fc346515f000.jpg/v1/fit/w_2500,h_1330,al_c/31da38_ac9cc392d822485e8f5dfca6fc346515f000.jpg",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/realtime-assets/gaming",
+    "title": "Game-Ready Character Assets for Unreal and Unity",
+    "description": "Real-Time Character Assets for game characters and cinematic production. Prepare characters, materials and rigs for the target engine.",
+    "image": "https://static.wixstatic.com/media/fc08a3_ecda73432f0448ed885ca2e545109665~mv2.jpg/v1/fit/w_2500,h_1330,al_c/fc08a3_ecda73432f0448ed885ca2e545109665~mv2.jpg",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/realtime-assets/holograms",
+    "title": "Real-Time Character Assets for Holograms",
+    "description": "Real-Time Character Assets for digital performers for hologram-style displays. Prepare characters, materials and rigs for the target engine.",
+    "image": "https://static.wixstatic.com/media/2471da_7829c45f78f3417a9ad009c6b4330857~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_7829c45f78f3417a9ad009c6b4330857~mv2.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/realtime-assets/influencers",
+    "title": "Real-Time Character Assets for Virtual Influencers",
+    "description": "Real-Time Character Assets for virtual creators and brand ambassadors. Prepare characters, materials and rigs for the target engine.",
+    "image": "https://static.wixstatic.com/media/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_d1c5d0a2f2124e1c8325bce1f2b88042~mv2.jpg",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/realtime-assets/medical",
+    "title": "Real-Time Character Assets for Medical Visualisation",
+    "description": "Real-Time Character Assets for medical education and training characters. Prepare characters, materials and rigs for the target engine.",
+    "image": "https://static.wixstatic.com/media/2471da_e6f8296d52744bbb8870ebabc62dfcd4~mv2.webp/v1/fit/w_2500,h_1330,al_c/2471da_e6f8296d52744bbb8870ebabc62dfcd4~mv2.webp",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/realtime-assets/music-videos",
+    "title": "Real-Time Character Assets for Music Videos",
+    "description": "Mimic Productions creates real-time characters and assets for music videos, from avatar build and motion capture to engine-ready integration in Unreal or Unity.",
+    "image": "https://static.wixstatic.com/media/2471da_039ad74753934cf2bb77f28ce49d0977~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_039ad74753934cf2bb77f28ce49d0977~mv2.png",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/realtime-assets/robotics",
+    "title": "Real-Time Character Assets for Robotics",
+    "description": "Real-time character assets for robotics programmes that need expressive faces, simulation-ready behaviour and engine-compatible delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_9d283cc3dce84fae9b7747cf4c8d712a~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_9d283cc3dce84fae9b7747cf4c8d712a~mv2.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/realtime-assets/sports",
+    "title": "Real-Time Character Assets for Sports",
+    "description": "High-fidelity real-time 3D assets for sports, fitness and immersive campaigns, built for Unreal, Unity and live performance workflows.",
+    "image": "https://static.wixstatic.com/media/2471da_e6f8296d52744bbb8870ebabc62dfcd4~mv2.webp/v1/fit/w_2500,h_1330,al_c/2471da_e6f8296d52744bbb8870ebabc62dfcd4~mv2.webp",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/realtime-assets/vfx",
+    "title": "Real-Time Character Assets for Film and VFX",
+    "description": "Real-Time Character Assets for digital doubles and VFX shots. Prepare characters, materials and rigs for the target engine.",
+    "image": "https://static.wixstatic.com/media/2471da_16524b3fe80c4f3c9de84546554db412~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_16524b3fe80c4f3c9de84546554db412~mv2.jpg",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/realtime-assets/xr",
+    "title": "Real-Time Character Assets for VR and AR",
+    "description": "3D character and asset production for XR teams needing real-time avatars, environment-ready models, and engine-tested delivery for VR, AR, and mixed reality.",
+    "image": "https://static.wixstatic.com/media/2471da_ea0b53c160ed4398a0514a13457f47d4~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_ea0b53c160ed4398a0514a13457f47d4~mv2.png",
+    "industry": "xr"
+  },
+  {
+    "slug": "services/rendering/advertising",
+    "title": "3D Character Rendering for Advertising",
+    "description": "Photoreal rendering for advertising teams, from camera planning and lighting through compositing and final frame delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_370c6bd9838143d9a8052d41b6853571~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_370c6bd9838143d9a8052d41b6853571~mv2.jpg",
+    "industry": "advertising"
+  },
+  {
+    "slug": "services/rendering/conversational-ai",
+    "title": "3D Character Rendering for Conversational AI",
+    "description": "Photorealistic rendering for conversational AI avatars, from lighting and camera animation to compositing for live-digital and character-led experiences.",
+    "image": "https://static.wixstatic.com/media/2471da_75ab9b382a42443f974b370d502222a4~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_75ab9b382a42443f974b370d502222a4~mv2.jpg",
+    "industry": "conversational-ai"
+  },
+  {
+    "slug": "services/rendering/creatures",
+    "title": "3D Character Rendering for Creatures",
+    "description": "Photoreal creature rendering for film, games and VFX, with lighting, camera animation, compositing and head tracking shaped for production-ready digital characters.",
+    "image": "https://static.wixstatic.com/media/c0d39c_430fa2c3d3c449d5ac2296f36bc32132~mv2.webp/v1/fit/w_2500,h_1330,al_c/c0d39c_430fa2c3d3c449d5ac2296f36bc32132~mv2.webp",
+    "industry": "creatures"
+  },
+  {
+    "slug": "services/rendering/events",
+    "title": "3D Character Rendering for Live Events",
+    "description": "Photoreal rendering for event visuals, hybrid content and immersive presentations, with lighting, camera animation and compositing shaped for live delivery.",
+    "image": "https://static.wixstatic.com/media/2471da_17ec6c25d24b44f9aac808842f06502a~mv2.png/v1/fit/w_2500,h_1330,al_c/2471da_17ec6c25d24b44f9aac808842f06502a~mv2.png",
+    "industry": "events"
+  },
+  {
+    "slug": "services/rendering/fashion",
+    "title": "3D Character Rendering for Digital Fashion",
+    "description": "High-end rendering for fashion visuals, from garment and accessory presentation to character-led campaign imagery, lighting, camera animation and final compositing.",
+    "image": "https://static.wixstatic.com/media/c0d39c_89c9edc649584459a882436a76ecebc0f003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_89c9edc649584459a882436a76ecebc0f003.jpg",
+    "industry": "fashion"
+  },
+  {
+    "slug": "services/rendering/gaming",
+    "title": "3D Character Rendering for Games",
+    "description": "3D Character Rendering for game characters and cinematic production. Plan lighting, cameras, materials and final frames.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8e38576880aa4767b794b12832e08ab9~mv2.png/v1/fit/w_2500,h_1330,al_c/c0d39c_8e38576880aa4767b794b12832e08ab9~mv2.png",
+    "industry": "gaming"
+  },
+  {
+    "slug": "services/rendering/holograms",
+    "title": "3D Character Rendering for Holograms",
+    "description": "Photoreal rendering, lighting, camera animation and compositing for holographic performances, digital humans and live visual storytelling.",
+    "image": "https://static.wixstatic.com/media/fc08a3_6215f2def1a74d1ebc82af0e800fd780f000.jpg/v1/fit/w_2500,h_1330,al_c/fc08a3_6215f2def1a74d1ebc82af0e800fd780f000.jpg",
+    "industry": "holograms"
+  },
+  {
+    "slug": "services/rendering/influencers",
+    "title": "3D Character Rendering for Virtual Influencers",
+    "description": "3D Character Rendering for virtual creators and brand ambassadors. Plan lighting, cameras, materials and final frames.",
+    "image": "https://static.wixstatic.com/media/c0d39c_de8c48c8c6124658ac06526226d78ef4~mv2.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_de8c48c8c6124658ac06526226d78ef4~mv2.jpg",
+    "industry": "influencers"
+  },
+  {
+    "slug": "services/rendering/medical",
+    "title": "3D Rendering for Medical Visualisation",
+    "description": "3D Character Rendering for medical education and training characters. Plan lighting, cameras, materials and final frames.",
+    "image": "https://static.wixstatic.com/media/fc08a3_8ced802ea66b4474a23f9a4756b3b456~mv2.jpg/v1/fit/w_2500,h_1330,al_c/fc08a3_8ced802ea66b4474a23f9a4756b3b456~mv2.jpg",
+    "industry": "medical"
+  },
+  {
+    "slug": "services/rendering/music-videos",
+    "title": "3D Character Rendering for Music Videos",
+    "description": "Photoreal rendering support for music videos with avatars, lighting, camera animation and compositing, built for artists, labels and creative studios.",
+    "image": "https://static.wixstatic.com/media/2471da_1215545ded3c425ba4601daf2b3b9a25~mv2.jpg/v1/fit/w_2500,h_1330,al_c/2471da_1215545ded3c425ba4601daf2b3b9a25~mv2.jpg",
+    "industry": "music-videos"
+  },
+  {
+    "slug": "services/rendering/robotics",
+    "title": "3D Character Rendering for Robotics",
+    "description": "3D Character Rendering for digital robot characters and simulation visuals. Plan lighting, cameras, materials and final frames.",
+    "image": "https://static.wixstatic.com/media/c0d39c_33d02b4c1ca54e33b37ed1a72eaec864f003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_33d02b4c1ca54e33b37ed1a72eaec864f003.jpg",
+    "industry": "robotics"
+  },
+  {
+    "slug": "services/rendering/sports",
+    "title": "3D Character Rendering for Sports",
+    "description": "3D Character Rendering for athlete likenesses and sports content. Plan lighting, cameras, materials and final frames.",
+    "image": "https://static.wixstatic.com/media/31da38_9f379aff98be44bdbed1b2a7853983ab~mv2.png/v1/fit/w_2500,h_1330,al_c/31da38_9f379aff98be44bdbed1b2a7853983ab~mv2.png",
+    "industry": "sports"
+  },
+  {
+    "slug": "services/rendering/vfx",
+    "title": "3D Character Rendering for Film and VFX",
+    "description": "Photoreal rendering, lighting, camera animation and compositing for VFX pipelines, from digital doubles and creatures to final-frame delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_430fa2c3d3c449d5ac2296f36bc32132~mv2.webp/v1/fit/w_2500,h_1330,al_c/c0d39c_430fa2c3d3c449d5ac2296f36bc32132~mv2.webp",
+    "industry": "vfx"
+  },
+  {
+    "slug": "services/rendering/xr",
+    "title": "3D Character Rendering for VR and AR",
+    "description": "Photoreal rendering support for XR, with lighting, camera animation, compositing and optimisation for real-time delivery.",
+    "image": "https://static.wixstatic.com/media/c0d39c_8f453fc3588a4484ad21f601c157931bf003.jpg/v1/fit/w_2500,h_1330,al_c/c0d39c_8f453fc3588a4484ad21f601c157931bf003.jpg",
+    "industry": "xr"
+  }
+]
