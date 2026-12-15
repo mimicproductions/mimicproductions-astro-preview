@@ -26,5 +26,25 @@
     390,
     1024,
     1440
-  ]
+  ],
+  "responsiveReview": {
+    "allRouteChecks": 2352,
+    "affectedPageRechecks": 732,
+    "widths": [
+      320,
+      600,
+      768,
+      820,
+      1024,
+      1280,
+      1920
+    ],
+    "overflowIssues": 0,
+    "clippedHeadings": 0,
+    "legacyTextOverlapChecks": 12,
+    "textOverlaps": 0,
+    "visualChecks": 12,
+    "imageFailures": 0,
+    "menuChecks": 27
+  }
 }

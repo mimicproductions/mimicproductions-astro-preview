@@ -27,6 +27,10 @@ python scripts/check_seo.py
 
 Use the Python environment where `requirements.txt` was installed. Run the build before this check. Set the same `PREVIEW_BASE` for both commands when building a subdirectory deployment.
 
+## Responsive layouts
+
+All 336 routes were checked from 320px phones through 1920px desktops. Original fixed-width sections use intrinsic layouts through 1100px, with tablet grids, readable intro columns and constrained project action buttons. Service logo strips render as native grids, and one-pixel media placeholders resolve to their original images. The 13px mega-menu text and arrow-free links are preserved.
+
 ## Typography and navigation
 
 The preview loads the original live-site Helvetica Light and Nimbus Sans font faces from the same Wix font CDN. The service templates retain their Arial text where used in production. Shared services, industries and company mega menus support keyboard navigation, Escape and outside-click dismissal, with an accordion layout on smaller screens. Mega menu text matches the 13px main navigation, without directional link arrows. Background videos have no visible pause buttons and respect reduced-motion preferences.

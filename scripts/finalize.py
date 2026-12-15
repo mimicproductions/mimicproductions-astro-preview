@@ -2,13 +2,17 @@ from paths import ROOT,SOURCE
 from pathlib import Path
 from bs4 import BeautifulSoup
 from urllib.parse import urlparse,unquote
-import json
+import json,re
 out=ROOT;routes=json.loads((out/'src/data/routes.json').read_text());slugs={r['slug'] for r in routes};footer=(out/'src/data/footer.html').read_text();fallbacks=[]
 for r in routes:
  p=out/'src/data/pages'/r['file'];d=json.loads(p.read_text());s=BeautifulSoup(d['body'],'lxml')
  if not d.get('native'):
   f=s.select_one('footer')
   if f:f.replace_with(BeautifulSoup(footer,'html.parser'))
+ for img in s.select('img[src]'):
+  src=img['src']
+  if re.search(r'/v1/(?:fill|fit)/w_1,h_1,',src):
+   base=src.split('/v1/')[0];uri=base.rsplit('/',1)[-1];img['src']=base+'/v1/fit/w_960,h_640,q_85/'+uri
  for a in s.select('a[href]'):
   href=a['href']
   if href.startswith('@@BASE@@/'):
