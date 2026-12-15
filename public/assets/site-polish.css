@@ -267,3 +267,8 @@ html.mp-modal-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.mp-live-footer-socials a,.mp-footer-actions .mp-live-footer-button,.mp-dialog-close{transition:none!important;transform:none!important}.mp-newsletter-button::after{display:none}.mp-community-dialog[open]{animation:none}}
 .mp-footer-action-copy{align-self:stretch}
 @media(max-width:1100px){.mp-live-footer .mp-footer-actions .mp-live-footer-button{margin-top:auto!important}}
+/* Keep the signup form compact without hiding validation messages. */
+.mp-community-dialog .mp-enquiry-form{margin-top:0}
+.mp-community-dialog .mp-field-error:empty,.mp-community-dialog .mp-form-status:empty{display:none}
+.mp-community-dialog .mp-form-field input:not([type=checkbox]){height:48px;padding:10px 14px;font-size:16px}
+.mp-community-dialog .mp-pill{margin-top:20px}
