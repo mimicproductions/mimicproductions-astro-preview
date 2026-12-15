@@ -1,0 +1,20 @@
+{
+  "routes": 336,
+  "widths": [
+    1440,
+    768,
+    390,
+    320
+  ],
+  "checks": 1344,
+  "issues": [],
+  "imageAssetsVerified": 1788,
+  "imageAssetErrors": 0,
+  "contentParity": {
+    "pages": 336,
+    "issues": []
+  },
+  "seoPreviewPassed": true,
+  "seoProductionPassed": true,
+  "heroChecks": 55
+}

@@ -1,6 +1,6 @@
 # Mimic Productions headless preview
 
-Astro preview built from the Mimic Productions live website on 15 December 2026. Includes all 335 sitemap routes and the linked service directory: 121 service pages, 42 project pages, 112 articles, blog categories and company pages.
+Astro preview built from the Mimic Productions live website on 15 December 2026. Includes all 335 sitemap routes and the linked service directory: 121 service pages, 41 project pages, 112 articles, blog categories and company pages.
 
 The production domain, Wix backend, analytics configuration and DNS have not been changed. The preview uses `noindex, nofollow`, blocks indexing in robots.txt and retains production canonicals, social metadata and structured data.
 
@@ -53,7 +53,7 @@ Background video scenes fit below the header using the available viewport height
 
 Preview builds remain noindex. `npm run build:production` writes `dist-production` with the original robots directives and sitemap files. Both build modes validate all 336 routes against the original metadata, meaningful H1/H2/H3 headings, canonical links, social tags, language, alternate links and structured data. The deployment workflow validates production parity before publishing the noindex preview.
 
-Fixed Wix content sections now use intrinsic text, media and card layouts. The shared font scale is 40/32/24px for H1/H2/H3 on desktop and 32/28/22px on phones; descriptions use 18px (17px on phones), 1.6 line height and 20px paragraph spacing. Section spacing is 72/56/44px across desktop/tablet/phone. Article sections retain clear heading separation; condensed journal fonts remain the original live font family. Dense video copy moves below the player on short screens. Hero titles use a smaller scale in short landscape windows.
+Fixed Wix content sections now use intrinsic text, media and card layouts. The shared font scale is 40/32/24px for H1/H2/H3 on desktop and 32/28/22px on phones; descriptions use 18px (17px on phones), 1.6 line height and 20px paragraph spacing. Section spacing is 64/48/36px across desktop/tablet/phone. Article sections retain clear heading separation; condensed journal fonts remain the original live font family. Dense video copy moves below the player on short screens. Hero titles use a smaller scale in short landscape windows.
 
 ## Latest page layouts
 
@@ -71,8 +71,17 @@ The footer includes the Mimic Productions logo and six social icons. Join Our Co
 
 All 301 media heroes fit within the available screen height below the sticky header. The title and visual stay in the first screen; supporting copy flows into a separate section when the screen is too short. Hero placement, visible titles, image bounds and horizontal overflow are checked at five desktop, phone and landscape sizes. Static pages use a consistent dark palette, with decorative raster arrows removed and legacy text colours corrected.
 
-All 42 project pages use artwork-led heroes, project facts, alternating story sections, contribution cards, credits and an accessible image gallery with close, previous/next and keyboard controls. Existing project copy and SEO headings are retained.
+All 41 project pages use artwork-led heroes, project facts, alternating story sections, contribution cards, credits and an accessible image gallery with close, previous/next and keyboard controls. Existing project copy and SEO headings are retained.
 
 ## Static body alignment
 
 Static page bodies use a native document flow with the obsolete Wix canvas dimensions removed. Long video sections pair readable copy with a visible, controllable player; video-only sections span the content grid. Text-only sections use heading/body columns or balanced prose columns on desktop and stack on phones. Recovered project images use a responsive gallery. All words and SEO headings are preserved. The 39 static bodies pass 117 desktop/tablet/phone checks for unused columns, empty sections, text bounds and horizontal overflow.
+
+
+## Site-wide typography and layout review
+
+Every route is reviewed at 1440, 768, 390 and 320px widths. Shared typography uses 40/32/24px headings on desktop, 32/28/22px on phones, 18/17px body copy and 16px secondary copy. Section spacing is 64/48/36px. Narrow or short heroes place supporting descriptions below the title and artwork. Compact heroes size to their content rather than reserving a full empty viewport.
+
+Service enquiry sections use heading/body columns. Client logos use compact strips. Article covers have native image frames, with long captions below the hero. Article tables become labelled rows on phones and small tablets. Single- and two-card listings rebalance after filtering and pagination. Empty rich-text wrappers and isolated dash paragraphs are removed or converted to semantic lists while preserving meaningful text and SEO headings.
+
+Review image assets are cached outside the repository after validating their public HTTP responses, so automated rendering checks are not affected by image network timing. No production tracking code or historical analytics is changed.
