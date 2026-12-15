@@ -69,7 +69,7 @@ The footer includes the Mimic Productions logo and six social icons. Join Our Co
 
 ## Viewport heroes and project case studies
 
-All 301 media heroes fit within the available screen height below the sticky header. The title and visual stay in the first screen; supporting copy flows into a separate section when the screen is too short. Hero placement, visible titles, image bounds and horizontal overflow are checked at five desktop, phone and landscape sizes. Static pages use a consistent dark palette, with decorative raster arrows removed and legacy text colours corrected.
+Service and project media heroes fit within the available screen height below the sticky header. The title and visual stay in the first screen; supporting copy flows into a separate section when the screen is too short. Hero placement, visible titles, image bounds and horizontal overflow are checked at five desktop, phone and landscape sizes. Static pages use a consistent dark palette, with decorative raster arrows removed and legacy text colours corrected.
 
 All 41 project pages use artwork-led heroes, project facts, alternating story sections, contribution cards, credits and an accessible image gallery with close, previous/next and keyboard controls. Existing project copy and SEO headings are retained.
 
@@ -85,3 +85,6 @@ Every route is reviewed at 1440, 768, 390 and 320px widths. Shared typography us
 Service enquiry sections use heading/body columns. Client logos use compact strips. Article covers have native image frames, with long captions below the hero. Article tables become labelled rows on phones and small tablets. Single- and two-card listings rebalance after filtering and pagination. Empty rich-text wrappers and isolated dash paragraphs are removed or converted to semantic lists while preserving meaningful text and SEO headings.
 
 Review image assets are cached outside the repository after validating their public HTTP responses, so automated rendering checks are not affected by image network timing. No production tracking code or historical analytics is changed.
+
+
+Blog cover images span the full title-container width and retain their natural aspect ratio. Blog headers use content height instead of shrinking the cover into a viewport-height frame. All 112 individual post pages were checked at five widths, including the 98 pages with cover images.

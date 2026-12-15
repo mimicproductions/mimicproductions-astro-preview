@@ -225,3 +225,9 @@ body#mp-site[data-slug] main .mp-content-inner.mp-content-split:has(>.mp-content
 body#mp-site[data-slug] main.mp-case-study .mp-project-links{margin:24px 0}
 body#mp-site[data-slug] main.mp-case-study .mp-project-links a{margin:0!important}
 body#mp-site[data-slug] main.mp-case-study .mp-project-cta{margin-top:24px}
+/* Blog covers follow the title's full content width and their original proportions. */
+body#mp-site[data-slug] main.mp-editorial-article .mp-editorial-hero.mp-viewport-hero{height:auto!important;max-height:none!important;overflow:visible}
+body#mp-site[data-slug] main.mp-editorial-article .mp-editorial-hero .mp-hero-inner{display:flex!important;flex-direction:column;align-items:stretch;height:auto!important;gap:24px!important;padding:28px 0!important}
+body#mp-site[data-slug] main.mp-editorial-article .mp-editorial-hero .mp-article-cover.mp-hero-visual{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;margin:0!important;overflow:hidden}
+body#mp-site[data-slug] main.mp-editorial-article .mp-editorial-hero .mp-article-cover.mp-hero-visual>img{position:static!important;display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}
+@media(max-width:767px){body#mp-site[data-slug] main.mp-editorial-article .mp-editorial-hero .mp-hero-inner{gap:20px!important;padding:20px 0!important}}
