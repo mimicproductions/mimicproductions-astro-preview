@@ -32,7 +32,7 @@ for b in baseline:
   if [str(x) for x in s.select('meta[name="robots"],meta[name="googlebot"],meta[name="bingbot"]')]!=policy['robots']:errors.append(f'{slug}: changed live indexing directives')
  elif not s.select_one('meta[name="robots"][content="noindex, nofollow"]'):errors.append(f'{slug}: missing preview noindex')
  for x in s.select('script'):
-  if x.get('type')!='application/ld+json' and (x.get('src') or '').split('?')[0]!=base+'/assets/headless.js':errors.append(f'{slug}: unexpected executable script')
+  if x.get('type')!='application/ld+json' and (x.get('src') or '').split('?')[0] not in {base+'/assets/headless.js',base+'/assets/enquiry.js'}:errors.append(f'{slug}: unexpected executable script')
  for x in s.select('[onclick],[onload],iframe,object,embed'):errors.append(f'{slug}: unexpected executable/embed element {x.name}')
  for a in s.select('a[href]'):
   href=a['href'].split('?')[0].split('#')[0]

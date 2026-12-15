@@ -1,0 +1,128 @@
+[
+  {
+    "test": "Homepage centered sections 390",
+    "pass": true,
+    "data": [
+      {
+        "text": "We tailor our services and technology to accommodate different industr",
+        "align": "center"
+      },
+      {
+        "text": "We Collaborated with A-List Celebrities Worldwide",
+        "align": "center"
+      },
+      {
+        "text": "Cate Blanchett, Keanu Reeves, Beyonce, Kanye West, Lady Gaga, Naomi Ca",
+        "align": "center"
+      },
+      {
+        "text": "Mimic Studio: Create and Launch Your AI Avatar",
+        "align": "center"
+      },
+      {
+        "text": "Create, customize, and launch lifelike AI avatars in minutes with Mimi",
+        "align": "center"
+      },
+      {
+        "text": "FEATURED IN",
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "test": "Homepage centered sections 820",
+    "pass": true,
+    "data": [
+      {
+        "text": "We tailor our services and technology to accommodate different industr",
+        "align": "center"
+      },
+      {
+        "text": "We Collaborated with A-List Celebrities Worldwide",
+        "align": "center"
+      },
+      {
+        "text": "Cate Blanchett, Keanu Reeves, Beyonce, Kanye West, Lady Gaga, Naomi Ca",
+        "align": "center"
+      },
+      {
+        "text": "Mimic Studio: Create and Launch Your AI Avatar",
+        "align": "center"
+      },
+      {
+        "text": "Create, customize, and launch lifelike AI avatars in minutes with Mimi",
+        "align": "center"
+      },
+      {
+        "text": "FEATURED IN",
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "test": "Homepage centered sections 1440",
+    "pass": true,
+    "data": [
+      {
+        "text": "We tailor our services and technology to accommodate different industr",
+        "align": "center"
+      },
+      {
+        "text": "We Collaborated with A-List Celebrities Worldwide",
+        "align": "center"
+      },
+      {
+        "text": "Cate Blanchett, Keanu Reeves, Beyonce, Kanye West, Lady Gaga, Naomi Ca",
+        "align": "center"
+      },
+      {
+        "text": "Mimic Studio: Create and Launch Your AI Avatar",
+        "align": "center"
+      },
+      {
+        "text": "Create, customize, and launch lifelike AI avatars in minutes with Mimi",
+        "align": "center"
+      },
+      {
+        "text": "FEATURED IN",
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "test": "Required field validation prevents submissions",
+    "pass": true
+  },
+  {
+    "test": "Invalid email stays local",
+    "pass": true
+  },
+  {
+    "test": "Server error preserves form",
+    "pass": true
+  },
+  {
+    "test": "Confirmed submission renders schema thank-you",
+    "pass": true
+  },
+  {
+    "test": "Projects first page",
+    "pass": true
+  },
+  {
+    "test": "Projects pagination",
+    "pass": true
+  },
+  {
+    "test": "Project search finds featured Matrix production",
+    "pass": true
+  },
+  {
+    "test": "Article table of contents targets real headings",
+    "pass": true
+  },
+  {
+    "test": "Mobile contents collapses",
+    "pass": true
+  }
+]

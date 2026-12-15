@@ -1,0 +1,562 @@
+[
+  {
+    "slug": "post/3d-animation-pipeline",
+    "textPreserved": true,
+    "tocLinks": 19
+  },
+  {
+    "slug": "post/3d-body-scanning-vs-photogrammetry",
+    "textPreserved": true,
+    "tocLinks": 15
+  },
+  {
+    "slug": "post/3d-character-modeling-services-process-deliverables-and-studio-checklist",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/3d-character-texturing-skin-realism",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/3d-digital-fashion-is-replacing-traditional-photoshoots",
+    "textPreserved": true,
+    "tocLinks": 14
+  },
+  {
+    "slug": "post/3d-face-scanning",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/3d-gaussian-splatting-vs-photogrammetry-vs-nerf",
+    "textPreserved": true,
+    "tocLinks": 17
+  },
+  {
+    "slug": "post/3d-printing-vs-3d-scanning",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/3d-scanning-cost-what-changes-the-price-of-a-digital-double",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/3d-scanning-studio-checklist-for-full-body-digital-doubles",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/3d-scanning-technologies",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/4d-facial-capture-explained",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/ai-3d-model-generator-vs-custom-3d-character-production",
+    "textPreserved": true,
+    "tocLinks": 15
+  },
+  {
+    "slug": "post/ai-avatar-vs-digital-human",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/ai-in-animation",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/ai-in-influencer-marketing",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/ai-video-generator-vs-real-time-digital-human",
+    "textPreserved": true,
+    "tocLinks": 15
+  },
+  {
+    "slug": "post/ai-vs-traditional-animation",
+    "textPreserved": true,
+    "tocLinks": 14
+  },
+  {
+    "slug": "post/animation-cleanup-in-character-production",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/are-holograms-real",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/artificial-intelligence-for-animation",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/best-3d-animation-software-for-character-production-maya-vs-blender-vs-3ds-max",
+    "textPreserved": true,
+    "tocLinks": 18
+  },
+  {
+    "slug": "post/blend-shapes-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/building-digital-athletes-how-sports-and-fitness-brands",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/can-ai-replace-actors-here-s-how-digital-double-tech-works",
+    "textPreserved": true,
+    "tocLinks": 15
+  },
+  {
+    "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+    "textPreserved": true,
+    "tocLinks": 18
+  },
+  {
+    "slug": "post/cgi-vs-vfx-vs-sfx",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/character-rigging",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/de-aging-in-film-and-television",
+    "textPreserved": true,
+    "tocLinks": 15
+  },
+  {
+    "slug": "post/deepfakes-vs-digital-humans-how-to-detect-the-difference",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/difference-between-mixed-reality-and-extended-reality",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/digital-double-vs-digital-human",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/digital-doubles-in-cinema",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/digital-doubles-in-hollywood-the-future-of-acting",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/digital-doubles-vs-digital-twins",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/digital-human-could-change-life-for-patients",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/digital-human-production-from-capture-to-a-real-time-character",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/digital-humans-are-changing-sports",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/digital-humans-in-customer-experience",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/digital-humans-in-retail",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/digital-twin-technology",
+    "textPreserved": true,
+    "tocLinks": 14
+  },
+  {
+    "slug": "post/digital-twins-a-beginner-guide",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/digital-twins-in-events",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/digital-twins-in-fashion-industry",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/embodied-ai-for-digital-characters",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/embodied-ai-vs-physical-ai",
+    "textPreserved": true,
+    "tocLinks": 15
+  },
+  {
+    "slug": "post/facial-action-coding-system-facs-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/facial-animation-explained",
+    "textPreserved": true,
+    "tocLinks": 17
+  },
+  {
+    "slug": "post/facial-mocap-vs-face-tracking",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/facial-motion-capture",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/facial-rigging-the-art-and-science-of-character-animation",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/from-concept-to-customer-interaction-how-mimic-studio-lets-you-build-human-like-avatars",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/from-hollywood-to-ai-avatars-the-evolution-of-digital-human",
+    "textPreserved": true,
+    "tocLinks": 6
+  },
+  {
+    "slug": "post/full-body-3d-scanning-for-fashion-virtual-try-on",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/holobox-is-changing-movie-promotions",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/hologram-technology",
+    "textPreserved": true,
+    "tocLinks": 18
+  },
+  {
+    "slug": "post/holograms-digital-humans-the-future-of-live-entertainment",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/holograms-vs-ar-vs-vr",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/how-3d-character-modeling-enhances-realism-in-ai-avatars",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/how-digital-humans-are-transforming-the-entertainment-industry",
+    "textPreserved": true,
+    "tocLinks": 8
+  },
+  {
+    "slug": "post/inverse-kinematics-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/live-performances-with-digital-humans",
+    "textPreserved": true,
+    "tocLinks": 14
+  },
+  {
+    "slug": "post/markerless-vs-marker-based-motion-capture",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/meet-mimic-studio",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/metahuman-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/metahuman-vs-photogrammetry",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/mimic-productions-ai-digital-humans-ifa-kick-off-2026",
+    "textPreserved": true,
+    "tocLinks": 7
+  },
+  {
+    "slug": "post/motion-capture-for-sports",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/motion-capture-in-animation",
+    "textPreserved": true,
+    "tocLinks": 16
+  },
+  {
+    "slug": "post/motion-capture-in-game-development",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/motion-capture-myths-debunked",
+    "textPreserved": true,
+    "tocLinks": 15
+  },
+  {
+    "slug": "post/motion-capture-services-for-games-and-film",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/motion-capture-studio-guide-how-to-plan-a-professional-mocap-shoot",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/motion-capture-suits",
+    "textPreserved": true,
+    "tocLinks": 14
+  },
+  {
+    "slug": "post/motion-capture-technology-types-of-motion-capture",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/motion-capture-vs-animation-a-detailed-comparison",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/motion-capture-vs-performance-capture",
+    "textPreserved": true,
+    "tocLinks": 17
+  },
+  {
+    "slug": "post/normal-map-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/optical-vs-inertial-motion-capture",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/pbr-textures-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/performance-capture-explained",
+    "textPreserved": true,
+    "tocLinks": 8
+  },
+  {
+    "slug": "post/previs-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/psychology-of-digital-humans",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/real-time-facial-motion-capture",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/realtime-rendering-vs-pre-rendered",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/retopology-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/rigging-for-real-time",
+    "textPreserved": true,
+    "tocLinks": 14
+  },
+  {
+    "slug": "post/rigging-in-animation",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/the-ethics-of-artificial-intelligence",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/the-future-of-3d-body-scanning",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/the-rise-of-virtual-influencers",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/top-industries-adopting-digital-humans",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/uncanny-valley-digital-humans",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/uv-mapping-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/vfx-studios-use-ai-to-accelerate-digital-double-creation",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/virtual-influencer-how-they-re-made",
+    "textPreserved": true,
+    "tocLinks": 7
+  },
+  {
+    "slug": "post/virtual-influencers-for-fashion",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/virtual-production-vs-traditional-filmmaking",
+    "textPreserved": true,
+    "tocLinks": 9
+  },
+  {
+    "slug": "post/virtual-production-workflow",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/volumetric-video-explained",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/weight-painting-explained",
+    "textPreserved": true,
+    "tocLinks": 12
+  },
+  {
+    "slug": "post/what-is-3d-character-modeling",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/what-is-a-digital-human",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/what-is-hair-and-cloth-simulation-in-3d-characters",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/what-is-markerless-mocap",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/what-is-motion-capture-and-how-is-it-used-in-ai-character-creation",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/what-is-motion-capture-for-film",
+    "textPreserved": true,
+    "tocLinks": 10
+  },
+  {
+    "slug": "post/what-is-photogrammetry",
+    "textPreserved": true,
+    "tocLinks": 14
+  },
+  {
+    "slug": "post/what-is-subsurface-scattering-the-secret-behind-realistic-digital-human-skin",
+    "textPreserved": true,
+    "tocLinks": 17
+  },
+  {
+    "slug": "post/why-advertisers-are-choosing-ai-digital-humans-over-human-talent",
+    "textPreserved": true,
+    "tocLinks": 13
+  },
+  {
+    "slug": "post/will-3d-holograms-replace-traditional-tv",
+    "textPreserved": true,
+    "tocLinks": 11
+  },
+  {
+    "slug": "post/will-digital-humans-replace-customer-service-agents",
+    "textPreserved": true,
+    "tocLinks": 16
+  }
+]

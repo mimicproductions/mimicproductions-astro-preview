@@ -37,9 +37,9 @@ The preview loads the original live-site Helvetica Light and Nimbus Sans font fa
 
 ## Enquiries and other integrations
 
-Enquiry buttons open the existing production contact form. The retained contact-page fields are disabled in the preview, with a link to the working form. No preview submissions are sent to Wix. External video/project destinations remain linked. Wix applications and visitor analytics have not been reimplemented.
+The homepage and contact page render a schema-driven Wix enquiry form. Its public visitor client reads the current schema and submits through the shipped Wix Forms store, with required-field validation and success/error states. The form is named `Headless Website Enquiry` in the original site’s Forms dashboard. No administrator credentials are exposed. External video/project destinations remain linked. Visitor analytics have not been reimplemented. Browser verification mocks submission transport and does not send real enquiries.
 
-This is a separate review deployment. A production switch still needs direct enquiry integration, consent and analytics configuration, redirect and integration checks, and a production cutover review. There is no production cutover or CNAME in this project.
+This is a separate review deployment. A production switch still needs consent and analytics configuration, redirect and integration checks, and a production cutover review. There is no production cutover or CNAME in this project.
 
 ## Automated review
 
@@ -54,3 +54,9 @@ Background video scenes fit below the header using the available viewport height
 Preview builds remain noindex. `npm run build:production` writes `dist-production` with the original robots directives and sitemap files. Both build modes validate all 336 routes against the original metadata, meaningful H1/H2/H3 headings, canonical links, social tags, language, alternate links and structured data. The deployment workflow validates production parity before publishing the noindex preview.
 
 Fixed Wix content sections now use intrinsic text, media and card layouts. The shared font scale is 40/32/24px for H1/H2/H3 on desktop and 32/28/22px on phones; descriptions use 18px (17px on phones), 1.6 line height and 20px paragraph spacing. Section spacing is 72/56/44px across desktop/tablet/phone. Article sections retain clear heading separation; condensed journal fonts remain the original live font family. Video copy uses this readable scale without shrinking type for short windows, with dense copy placed below the player.
+
+## Latest page layouts
+
+The homepage industry introduction, celebrity credits, Mimic Studio block and Featured In heading are centered. The studio group uses a transparent cutout asset. The About page follows the original live section sequence, including awards, values, founder history, studio, careers and contact. The Projects index features a Matrix production, search and pagination. All 112 individual articles use a cover, metadata, reading time, sticky contents navigation, readable content column and related posts, following the Mimic Minds editorial layout in the Productions theme. Article body text and existing headings are preserved.
+
+The form’s owner settings and schema remain in Wix: [Edit enquiry form](https://manage.wix.com/dashboard/20db1d0f-b8d3-49e6-8100-03577875df69/wix-forms/form/bee56ced-6b7a-489e-9c35-f7b473e516b0), [Submissions](https://manage.wix.com/dashboard/20db1d0f-b8d3-49e6-8100-03577875df69/wix-forms/form/bee56ced-6b7a-489e-9c35-f7b473e516b0/submissions).
