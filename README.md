@@ -47,8 +47,10 @@ Browser reviews use isolated contexts with service workers blocked and request i
 
 ## Layout and SEO parity
 
-Shared heading levels, body text, spacing and logo-aligned content gutters are applied across the preview. The journal has a featured article and responsive cards. The footer reproduces the current live footer content, links, partner logos and desktop layout, with responsive columns.
+Shared heading levels, body text, spacing and logo-aligned content gutters are applied across the preview. The journal has a featured article and responsive cards. The footer retains the live content, links and partner logos, with an 88% content grid aligned to the header, equal link spacing and responsive columns.
 
 Background video scenes fit below the header using the available viewport height. On compact screens, dense descriptions flow below a shorter player instead of being clipped. Inline article videos retain playback controls and stay within the available screen height. Video layouts were checked at nine desktop, tablet, phone and landscape sizes.
 
 Preview builds remain noindex. `npm run build:production` writes `dist-production` with the original robots directives and sitemap files. Both build modes validate all 336 routes against the original metadata, meaningful H1/H2/H3 headings, canonical links, social tags, language, alternate links and structured data. The deployment workflow validates production parity before publishing the noindex preview.
+
+Fixed Wix content sections now use intrinsic text, media and card layouts. The shared font scale is 40/32/24px for H1/H2/H3 on desktop and 32/28/22px on phones; descriptions use 18px (17px on phones), 1.6 line height and 20px paragraph spacing. Section spacing is 72/56/44px across desktop/tablet/phone. Article sections retain clear heading separation; condensed journal fonts remain the original live font family. Video copy uses this readable scale without shrinking type for short windows, with dense copy placed below the player.

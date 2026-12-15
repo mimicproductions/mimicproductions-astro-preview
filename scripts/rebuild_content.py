@@ -1,5 +1,5 @@
 from paths import ROOT,SOURCE
 import subprocess,sys
 if not (SOURCE/'urls.json').exists():raise SystemExit('Run scripts/sync_source.py first.')
-for name in ['convert','native_home','native_blog','native_projects','native_services','finalize','repair_responsive_content','update_navigation','remove_button_arrows','restore_live_footer','refine_page_layouts','reconcile_heading_structure']:
+for name in ['convert','native_home','native_blog','native_projects','native_services','finalize','repair_responsive_content','update_navigation','remove_button_arrows','restore_live_footer','refine_page_layouts','normalize_content_layouts','refine_content_groups','normalize_typography','reconcile_heading_structure']:
  subprocess.run([sys.executable,str(ROOT/'scripts'/f'{name}.py')],cwd=ROOT,check=True)
