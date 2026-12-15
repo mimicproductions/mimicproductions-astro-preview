@@ -1,0 +1,26 @@
+[
+  {
+    "test": "Project gallery opens image viewer",
+    "pass": true
+  },
+  {
+    "test": "Gallery next image",
+    "pass": true
+  },
+  {
+    "test": "Gallery previous image",
+    "pass": true
+  },
+  {
+    "test": "Gallery close button",
+    "pass": true
+  },
+  {
+    "test": "Gallery Escape",
+    "pass": true
+  },
+  {
+    "test": "Phone image viewer fits viewport",
+    "pass": true
+  }
+]

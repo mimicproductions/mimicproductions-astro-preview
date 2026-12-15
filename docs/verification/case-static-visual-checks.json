@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "slug": "ai-avatars",
+      "height": 5174,
+      "overflow": 0,
+      "images": 18,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "body-and-facial-rigging",
+      "height": 3979,
+      "overflow": 0,
+      "images": 13,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "project/ed-atkins-pianowork-2",
+      "height": 6643,
+      "overflow": 0,
+      "images": 20,
+      "failedImages": []
+    },
+    {
+      "width": 1440,
+      "slug": "post/weight-painting-explained",
+      "height": 14737,
+      "overflow": 0,
+      "images": 25,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "ai-avatars",
+      "height": 7692,
+      "overflow": 0,
+      "images": 18,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "body-and-facial-rigging",
+      "height": 5985,
+      "overflow": 0,
+      "images": 13,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "project/ed-atkins-pianowork-2",
+      "height": 9287,
+      "overflow": 0,
+      "images": 20,
+      "failedImages": []
+    },
+    {
+      "width": 390,
+      "slug": "post/weight-painting-explained",
+      "height": 17195,
+      "overflow": 0,
+      "images": 25,
+      "failedImages": []
+    }
+  ],
+  "errors": []
+}

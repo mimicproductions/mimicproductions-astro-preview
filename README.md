@@ -53,7 +53,7 @@ Background video scenes fit below the header using the available viewport height
 
 Preview builds remain noindex. `npm run build:production` writes `dist-production` with the original robots directives and sitemap files. Both build modes validate all 336 routes against the original metadata, meaningful H1/H2/H3 headings, canonical links, social tags, language, alternate links and structured data. The deployment workflow validates production parity before publishing the noindex preview.
 
-Fixed Wix content sections now use intrinsic text, media and card layouts. The shared font scale is 40/32/24px for H1/H2/H3 on desktop and 32/28/22px on phones; descriptions use 18px (17px on phones), 1.6 line height and 20px paragraph spacing. Section spacing is 72/56/44px across desktop/tablet/phone. Article sections retain clear heading separation; condensed journal fonts remain the original live font family. Video copy uses this readable scale without shrinking type for short windows, with dense copy placed below the player.
+Fixed Wix content sections now use intrinsic text, media and card layouts. The shared font scale is 40/32/24px for H1/H2/H3 on desktop and 32/28/22px on phones; descriptions use 18px (17px on phones), 1.6 line height and 20px paragraph spacing. Section spacing is 72/56/44px across desktop/tablet/phone. Article sections retain clear heading separation; condensed journal fonts remain the original live font family. Dense video copy moves below the player on short screens. Hero titles use a smaller scale in short landscape windows.
 
 ## Latest page layouts
 
@@ -66,3 +66,9 @@ The form’s owner settings and schema remain in Wix: [Edit enquiry form](https:
 The 121 industry-specific service pages use native hero, client-strip, content, card, FAQ and project sections. Main and specialist service pages use the shared content grid and place their existing H1 in the hero. English text uses left-to-right direction. Original headings and paragraphs are retained, including the legacy questions in a compact additional-questions disclosure.
 
 The footer includes the Mimic Productions logo and six social icons. Join Our Community opens a native dialog immediately, with a close button, Escape support and a schema-driven registration form. It submits to the existing Wix Join Our Community form, including required consent. Verification mocks registration writes so no test registrations reach Wix. [Community registrations](https://manage.wix.com/dashboard/20db1d0f-b8d3-49e6-8100-03577875df69/wix-forms/form/7e21fd1b-3428-4fcd-a259-0fdfed3e0fd8/submissions).
+
+## Viewport heroes and project case studies
+
+All 301 media heroes fit within the available screen height below the sticky header. The title and visual stay in the first screen; supporting copy flows into a separate section when the screen is too short. Hero placement, visible titles, image bounds and horizontal overflow are checked at five desktop, phone and landscape sizes. Static pages use a consistent dark palette, with decorative raster arrows removed and legacy text colours corrected.
+
+All 42 project pages use artwork-led heroes, project facts, alternating story sections, contribution cards, credits and an accessible image gallery with close, previous/next and keyboard controls. Existing project copy and SEO headings are retained.
