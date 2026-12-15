@@ -19,5 +19,12 @@
     "Static content snapshots require a source refresh to update.",
     "Hosting/CDN logs and server-side analytics can record source requests.",
     "No production cutover; direct forms, analytics and consent integration remain production migration work."
+  ],
+  "fonts": "Verified custom HelveticaW01-Light and NimbusSansCondDW05-Regular glyphs",
+  "videoPauseButtons": 0,
+  "megaMenuWidths": [
+    390,
+    1024,
+    1440
   ]
 }

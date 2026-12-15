@@ -1,0 +1,742 @@
+[
+  {
+    "slug": "",
+    "roles": [
+      {
+        "tag": "H1",
+        "text": "Founded in 2012,\nwe make the world's most realistic digital characters\nfor all industries ",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "40px",
+        "weight": "400",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Mona Lisa brought to life",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "Our film-quality motion capture is optimised for\ncutting-edge, realtime performance.",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "40px",
+        "weight": "400",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "The Matrix Awakens: An Unreal Engine 5 Experience\nProduced By: Epic Games\nCredit: Motion C",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "We tailor our services and technology to accommodate different industries",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "40px",
+        "weight": "400",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "We Collaborated with A-List Celebrities Worldwide",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "36px",
+        "weight": "400",
+        "lineHeight": "50.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Cate Blanchett, Keanu Reeves, Beyonce, Kanye West, Lady Gaga, Naomi Campbell, Bjork, Travi",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "22px",
+        "weight": "400",
+        "lineHeight": "30.8px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "H2",
+        "text": "Create Your Own AI Avatar: The Future of Digital Humans",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "32px",
+        "weight": "400",
+        "lineHeight": "44.8px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Mimic Productions specializes in digital human and AI avatar creation. Our services combin",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "28.8px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "With over + 500 projects world-wide, we are the premium global partner in character creati",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "40px",
+        "weight": "400",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Naomi Campbell digitised for Burberry by Frederick Heyman",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "CHARACTER\nSERVICES",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "39px",
+        "weight": "400",
+        "lineHeight": "54.6px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H3",
+        "text": "Motion Capture",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "26px",
+        "weight": "700",
+        "lineHeight": "36.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "3D character creation with Optitrack and Xsens body motion capture services, as well as fa",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, helvetica-w02-light, sans-serif"
+      },
+      {
+        "tag": "H3",
+        "text": "Rigging",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "26px",
+        "weight": "700",
+        "lineHeight": "36.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "High fidelity blend-shape facial rigging, body rigging and dynamic cloth/hair rigging.",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, helvetica-w02-light, sans-serif"
+      },
+      {
+        "tag": "H3",
+        "text": "Hair/Cloth",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "26px",
+        "weight": "700",
+        "lineHeight": "36.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Quality 3D cloth and hair production, including modelling, texturing and dynamic simulatio",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, helvetica-w02-light, sans-serif"
+      }
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/holograms",
+    "roles": [
+      {
+        "tag": "H1",
+        "text": "Custom AI Avatars for Holograms",
+        "family": "Arial, sans-serif",
+        "size": "40px",
+        "weight": "700",
+        "lineHeight": "46px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Photoreal AI avatars for holographic shows, exhibitions, and branded live experiences, pla",
+        "family": "Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "AI Avatars for holographic use",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "H2",
+        "text": "Build a digital character that can hold a stage",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "36px",
+        "weight": "400",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Mimic Productions creates digital humans and AI avatars for holographic experiences, live ",
+        "family": "Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Our AI avatar service can be used to create a presenter, ambassador, performer, or guided ",
+        "family": "Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Production challenges",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "H2",
+        "text": "What usually makes hologram projects difficult",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "36px",
+        "weight": "400",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "These are the issues teams most often need to solve before production can begin.",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "01",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "A character that looks convincing in a close preview may lose presence once it is projecte",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "15px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "03",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Some projects need rendered video assets, while others need interactive deployment. The pr",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "15px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "02",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "When a holographic character represents a person, brand, or recurring role, facial likenes",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "15px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "What your team gets",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "H2",
+        "text": "Why teams choose this approach",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "36px",
+        "weight": "400",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "01",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      }
+    ]
+  },
+  {
+    "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+    "roles": [
+      {
+        "tag": "H1",
+        "text": "AI Video Generators vs VFX Studios: What Each Does Best",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "40px",
+        "weight": "400",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Updated: Oct 16",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Can a prompt really replace an entire visual effects studio?",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "AI video generators can now produce cinematic imagery, synthetic performances, environment",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "But producing an impressive clip is different from delivering a controlled visual effects ",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "A VFX studio does not simply create attractive frames. It manages characters, performances",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "This distinction is central to the question of whether AI Video Replace a VFX studio workf",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "In 2026, generative systems are becoming substantially more useful inside production. Rece",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "The likely future is therefore not AI video on one side and visual effects studios on the ",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "It is a production pipeline in which generative models become another powerful image makin",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Table of Contents",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "What AI Video Generators Actually Do",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "What a Professional VFX Studio Actually Does",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Why Generating a Shot Is Not the Same as Building One",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Where AI Video Can Replace Traditional VFX Tasks",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Where AI Video Still Struggles",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "AI Video Generator vs VFX Studio Comparison",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "The Importance of Character and Performance Continuity",
+        "family": "nimbus-sans-tw01con, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "spanFamily": "nimbus-sans-tw01con, sans-serif"
+      }
+    ]
+  },
+  {
+    "slug": "project/the-matrix-resurrections-motion-capture-animation-clean-up",
+    "roles": [
+      {
+        "tag": "P",
+        "text": "Project Details",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "45px",
+        "weight": "400",
+        "lineHeight": "63px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "Project Details",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "18px",
+        "weight": "400",
+        "lineHeight": "25.2px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Release: December 2021",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Format: Feature Film",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Client: Warner Bros",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Artist/Performer: Stunt Team & Cast",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Services: Motion Capture, Animation Clean-up",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "P",
+        "text": "Film: The Matrix Resurrections",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      },
+      {
+        "tag": "H1",
+        "text": "The Matrix Resurrections - Motion Capture & Animation Clean-up",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "36px",
+        "weight": "400",
+        "lineHeight": "50.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "It was a profound honor to collaborate with Warner Bros. on the iconic franchise return, T",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "Overview",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "24px",
+        "weight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Welcoming the production team of The Matrix Resurrections offered a unique opportunity to ",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "Project Experience",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "24px",
+        "weight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "The project presented a fascinating technical challenge involving the Motion Capture of co",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Working alongside the incredible stunt professionals allowed us to focus on preserving the",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "By meticulously handling the animation clean-up for these complex aerial sequences, we hel",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "H2",
+        "text": "Mimic’s Contribution",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "24px",
+        "weight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "spanFamily": "helvetica-w01-light, sans-serif"
+      },
+      {
+        "tag": "P",
+        "text": "Motion Capture",
+        "family": "helvetica-w01-light, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "spanFamily": null
+      }
+    ]
+  }
+]

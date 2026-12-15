@@ -15,7 +15,7 @@ Build with `npm run build`, then `npm run preview`. For GitHub Pages, use `PREVI
 
 ## Content and layout
 
-`src/data/pages/` contains the migrated content snapshots. The homepage, articles, blog directories, service directory and 41 project details use native layouts. Other pages retain their original section styles with responsive repairs. The remaining project uses its original layout. Shared navigation, dropdowns, video controls, service filters and service pagination run on a small local script. Images and videos remain on the original Wix CDN.
+`src/data/pages/` contains the migrated content snapshots. The homepage, articles, blog directories, service directory and 41 project details use native layouts. Other pages retain their original section styles with responsive repairs. The remaining project uses its original layout. Shared navigation, mega menus, background video playback, service filters and service pagination run on a small local script. Images and videos remain on the original Wix CDN.
 
 Content does not update automatically. To refresh the source snapshots, create a Python environment, install `requirements.txt`, run `python scripts/sync_source.py --refresh`, then `python scripts/rebuild_content.py`. These scripts only read public HTML and sitemaps. Raw source captures are excluded from Git. Hosting/CDN logs and server-side analytics can still record these requests.
 
@@ -26,6 +26,10 @@ python scripts/check_seo.py
 ```
 
 Use the Python environment where `requirements.txt` was installed. Run the build before this check. Set the same `PREVIEW_BASE` for both commands when building a subdirectory deployment.
+
+## Typography and navigation
+
+The preview loads the original live-site Helvetica Light and Nimbus Sans font faces from the same Wix font CDN. The service templates retain their Arial text where used in production. Shared services, industries and company mega menus support keyboard navigation, Escape and outside-click dismissal, with an accordion layout on smaller screens. Background videos have no visible pause buttons and respect reduced-motion preferences.
 
 ## Enquiries and other integrations
 

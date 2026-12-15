@@ -23,7 +23,7 @@ for b in baseline:
  except Exception as e:errors.append(f'{slug}: invalid structured data {e}')
  if not s.select_one('meta[name="robots"][content="noindex, nofollow"]'):errors.append(f'{slug}: missing preview noindex')
  for x in s.select('script'):
-  if x.get('type')!='application/ld+json' and x.get('src')!=base+'/assets/headless.js':errors.append(f'{slug}: unexpected executable script')
+  if x.get('type')!='application/ld+json' and (x.get('src') or '').split('?')[0]!=base+'/assets/headless.js':errors.append(f'{slug}: unexpected executable script')
  for x in s.select('[onclick],[onload],iframe,object,embed'):errors.append(f'{slug}: unexpected executable/embed element {x.name}')
  for a in s.select('a[href]'):
   href=a['href'].split('?')[0].split('#')[0]

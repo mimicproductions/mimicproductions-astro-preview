@@ -1,0 +1,107 @@
+[
+  {
+    "test": "service mega menu",
+    "width": 1440,
+    "visible": true,
+    "links": 10,
+    "left": 0,
+    "right": 1440,
+    "overflow": 0
+  },
+  {
+    "test": "Escape closes menu",
+    "width": 1440,
+    "pass": true
+  },
+  {
+    "test": "no pause buttons",
+    "width": 1440,
+    "pass": true
+  },
+  {
+    "test": "service mega menu",
+    "width": 1024,
+    "visible": true,
+    "links": 10,
+    "left": 61.4375,
+    "right": 962.5625,
+    "overflow": 0
+  },
+  {
+    "test": "Escape closes menu",
+    "width": 1024,
+    "pass": true
+  },
+  {
+    "test": "no pause buttons",
+    "width": 1024,
+    "pass": true
+  },
+  {
+    "test": "service mega menu",
+    "width": 390,
+    "visible": true,
+    "links": 10,
+    "left": 23.390625,
+    "right": 366.609375,
+    "overflow": 0
+  },
+  {
+    "test": "Escape closes menu",
+    "width": 390,
+    "pass": true
+  },
+  {
+    "test": "no pause buttons",
+    "width": 390,
+    "pass": true
+  },
+  {
+    "test": "live font loaded",
+    "slug": "",
+    "family": "helvetica-w01-light, Helvetica, sans-serif",
+    "size": "28px",
+    "weight": "400",
+    "loaded": true,
+    "platformFonts": [
+      {
+        "familyName": "",
+        "postScriptName": "HelveticaW01-Light",
+        "isCustomFont": true,
+        "glyphCount": 103
+      }
+    ]
+  },
+  {
+    "test": "live font loaded",
+    "slug": "post/can-ai-video-generators-replace-a-vfx-studio",
+    "family": "nimbus-sans-tw01con, sans-serif",
+    "size": "34px",
+    "weight": "400",
+    "loaded": true,
+    "platformFonts": [
+      {
+        "familyName": "",
+        "postScriptName": "NimbusSansCondDW05-Regular",
+        "isCustomFont": true,
+        "glyphCount": 53
+      }
+    ]
+  },
+  {
+    "test": "live font loaded",
+    "slug": "project/the-matrix-resurrections-motion-capture-animation-clean-up",
+    "family": "helvetica-w01-light, Helvetica, sans-serif",
+    "size": "34px",
+    "weight": "400",
+    "loaded": true,
+    "platformFonts": [
+      {
+        "familyName": "",
+        "postScriptName": "HelveticaW01-Light",
+        "isCustomFont": true,
+        "glyphCount": 59
+      }
+    ]
+  }
+]

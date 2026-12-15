@@ -12,7 +12,7 @@
     "pass": true
   },
   {
-    "test": "video controls present",
+    "test": "no visible video pause buttons",
     "pass": true
   },
   {
