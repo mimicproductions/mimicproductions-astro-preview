@@ -1,0 +1,66 @@
+[
+  {
+    "test": "Signup is lazy and closed initially",
+    "pass": true
+  },
+  {
+    "test": "Footer opens an in-page popup without navigation",
+    "pass": true
+  },
+  {
+    "test": "Required signup fields block an empty registration",
+    "pass": true
+  },
+  {
+    "test": "Consent is required",
+    "pass": true
+  },
+  {
+    "test": "Registration uses the existing Wix community form",
+    "pass": true
+  },
+  {
+    "test": "Signup confirmation is shown only after a confirmed response",
+    "pass": true
+  },
+  {
+    "test": "Cross closes the popup",
+    "pass": true
+  },
+  {
+    "test": "Escape closes the popup",
+    "pass": true
+  },
+  {
+    "test": "Footer logo and all social icons fit 320",
+    "pass": true
+  },
+  {
+    "test": "Popup fits viewport 320",
+    "pass": true
+  },
+  {
+    "test": "Footer logo and all social icons fit 390",
+    "pass": true
+  },
+  {
+    "test": "Popup fits viewport 390",
+    "pass": true
+  },
+  {
+    "test": "Footer logo and all social icons fit 768",
+    "pass": true
+  },
+  {
+    "test": "Popup fits viewport 768",
+    "pass": true
+  },
+  {
+    "test": "Footer logo and all social icons fit 1440",
+    "pass": true
+  },
+  {
+    "test": "Popup fits viewport 1440",
+    "pass": true
+  }
+]

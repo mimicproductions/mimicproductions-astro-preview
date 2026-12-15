@@ -1,0 +1,190 @@
+{
+  "serviceWorkers": "block",
+  "realRegistrationsSent": 0,
+  "network": [
+    {
+      "url": "http://127.0.0.1:4174/project/",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/live-fonts.css",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/headless.css",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/responsive.css",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/site-polish.css",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/headless.js",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/enquiry.js",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_5fa7eb0ac76242f5ac5ffa8577ae3bdd~mv2.png/v1/fit/w_1841,h_1920,q_85/2471da_5fa7eb0ac76242f5ac5ffa8577ae3bdd~mv2.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_262d9ffb333642119c9b5567244e785b~mv2.jpg/v1/fit/w_1920,h_1920,q_85/2471da_262d9ffb333642119c9b5567244e785b~mv2.jpg",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_aab22212b3254a67b7c1dd1f9f096ef4~mv2.webp/v1/fit/w_1920,h_1920,q_85/2471da_aab22212b3254a67b7c1dd1f9f096ef4~mv2.webp",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_f8bef10f9ca54d46adaf74b75398a4cf~mv2.webp/v1/fit/w_1920,h_1920,q_85/2471da_f8bef10f9ca54d46adaf74b75398a4cf~mv2.webp",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_c53ce2f0cd4d45ca98e016c146ac358a~mv2.jpg/v1/fit/w_671,h_1920,q_85/2471da_c53ce2f0cd4d45ca98e016c146ac358a~mv2.jpg",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://www.wixapis.com/oauth2/token",
+      "method": "POST",
+      "allow": true
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_4db7be607813409f9e7beb7a6cfd4164~mv2.jpeg/v1/fit/w_1920,h_1920,q_85/2471da_4db7be607813409f9e7beb7a6cfd4164~mv2.jpeg",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_ea271fe6441142d3a07402871f9f752c~mv2.png/v1/fit/w_1920,h_1920,q_85/2471da_ea271fe6441142d3a07402871f9f752c~mv2.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/c0d39c_c492efddc2b64ebbb8c66143d88c3a3d~mv2.avif/v1/fit/w_1920,h_1920,q_85/c0d39c_c492efddc2b64ebbb8c66143d88c3a3d~mv2.avif",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/c0d39c_5c84d2127c1d4a85b8b159794cb7c21c~mv2.avif/v1/fit/w_1440,h_1920,q_85/c0d39c_5c84d2127c1d4a85b8b159794cb7c21c~mv2.avif",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ce6ec7c11b174c0581e20f42bb865ce3.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ce6ec7c11b174c0581e20f42bb865ce3.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/9c55dab76ec643c5a6fa4be643af2b90.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9c55dab76ec643c5a6fa4be643af2b90.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/71ac09a5a92848cc943bf2ca2a09a6d0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/71ac09a5a92848cc943bf2ca2a09a6d0.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/8efda6398c724b5ea342287bfe3f5ed0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8efda6398c724b5ea342287bfe3f5ed0.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/fdcfaba150fc427da298a00cb09d91c1.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdcfaba150fc427da298a00cb09d91c1.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/444f49eac2e348f89128293b0c6432fd.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/444f49eac2e348f89128293b0c6432fd.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/1a8f1f_eed6049ed5c341a68fba77467cc4344b~mv2.png/v1/fill/w_93,h_60,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1a8f1f_eed6049ed5c341a68fba77467cc4344b~mv2.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/1a8f1f_52b3ee03c6db45ad8f60169feed87691~mv2.png/v1/crop/x_0,y_56,w_360,h_104/fill/w_145,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/medianet_Logo_zugeschnitten_edited.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/1a8f1f_c4a4a5cecb9c4902bbe65d380418ad97~mv2.png/v1/crop/x_0,y_265,w_1280,h_288/fill/w_207,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1a8f1f_c4a4a5cecb9c4902bbe65d380418ad97~mv2.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/1a8f1f_f654a6e7402f4d9482c7bf7c5b40f1a7~mv2.png/v1/fill/w_174,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo-VR-Business-Club_2x_edited.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/1a8f1f_2fa242b94a8f4d4a86ccf07d8be3f2b8~mv2.png/v1/fill/w_174,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mthp-logo2_edited.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://www.wixapis.com/form-schema-service/v4/forms/7e21fd1b-3428-4fcd-a259-0fdfed3e0fd8",
+      "method": "GET",
+      "allow": true
+    },
+    {
+      "url": "https://www.wixapis.com/form-submission-service/v4/submissions",
+      "mocked": true
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_1941930db48e4b4892f0f47ec2ff9324~mv2.jpg/v1/fit/w_917,h_1920,q_85/2471da_1941930db48e4b4892f0f47ec2ff9324~mv2.jpg",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/2471da_da470b3946b5419f8bf4e82290693b1e~mv2.png/v1/fit/w_1920,h_1920,q_85/2471da_da470b3946b5419f8bf4e82290693b1e~mv2.png",
+      "method": "GET",
+      "allow": false
+    },
+    {
+      "url": "https://static.wixstatic.com/media/c0d39c_512914505df1471ca8d33ec46b587926~mv2.avif/v1/fit/w_1920,h_1920,q_85/c0d39c_512914505df1471ca8d33ec46b587926~mv2.avif",
+      "method": "GET",
+      "allow": false
+    }
+  ]
+}
