@@ -119,3 +119,5 @@ The latest design pass removes empty project metadata using the recorded `projec
 Mobile verification covers all 336 routes at 320, 360, 390 and 430 pixels. Content galleries stack in a single column, while award icons retain compact rows. Project listing summaries show their complete text on phones. Grid stacking, image widths and project-copy visibility pass all 1,344 checks.
 
 Text-only editorial grids span a sole child across both tracks. Long standalone desktop copy uses balanced text columns, and single-card contrast sections avoid nested panels. The empty-column audit covers all 336 routes at 1920, 1440, 768, 390 and 320 pixels, with 1,680 checks passing.
+
+The static-page review covers 42 pages at desktop, tablet and phone widths. Twelve pages replace oversized heading sidebars beside long content with headings above balanced prose or numbered card grids. Phone cards stack into one column. The privacy reading layout remains unchanged.
