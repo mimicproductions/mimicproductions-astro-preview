@@ -38,6 +38,7 @@ def figure(s,img=None,project=None):
   img=s.new_tag('img',src=project['image'],alt=project['displayTitle']);caption=project['displayTitle'];work=project['work']
  else:
   caption=re.sub(r'\s+',' ',re.sub(r'_v\d+|_UE|_JPG|\.png|\.jpg','',img.get('alt','')).replace('_',' ')).strip();work=''
+  caption={'Griff Hair':'Griff: hair detail','Kojay lid texture':'Hair and texture detail','Kendall wet hair longer':'Wet hair detail'}.get(caption,caption)
  img['loading']='lazy';img['decoding']='async'
  if max(int(img.get('width') or 1600),int(img.get('height') or 1600))<900 and 'static.wixstatic.com/media/' in img.get('src','') and '/v1/' in img['src']:
   original=img['src'];base=original.split('/v1/')[0];img['data-original-src']=original;img['src']=base+'/v1/fit/w_1600,h_1400,q_90/'+original.rsplit('/',1)[-1]
