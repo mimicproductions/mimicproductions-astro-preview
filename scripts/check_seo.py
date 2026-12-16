@@ -13,6 +13,11 @@ for b in baseline:
  for selector,attr,key in [('meta[name="description"]','content','description'),('link[rel="canonical"]','href','canonical')]:
   if [x.get(attr) for x in s.select(selector)]!=b[key]:errors.append(f'{slug}: changed {key}')
  actual=Counter((x.name,norm(x.get_text(' ',strip=True))) for x in s.select('h1,h2,h3') if norm(x.get_text(' ',strip=True)));expected=Counter((tag,norm(text)) for tag,text in b['headings'] if norm(text))
+ # User-requested removal of empty project metadata, recorded per route.
+ omissions_path=root/'src/data/project-placeholder-omissions.json'
+ omissions=json.loads(omissions_path.read_text()) if omissions_path.exists() else {}
+ if slug.startswith('project/'):
+  expected-=Counter((tag,norm(text)) for tag,text in omissions.get(slug,[]) if norm(text))
  missing=expected-actual
  if missing:errors.append(f'{slug}: missing source headings {dict(missing)}')
  extra=actual-expected

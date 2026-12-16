@@ -112,4 +112,6 @@ Long service copy is split at its original headings into feature, detail, demons
 
 The five Character Services films fill the content width, preserve the complete video frame and autoplay muted in a loop when visible. Native playback controls are removed. Reduced-motion preferences pause automatic playback.
 
-The sitewide alignment pass centres service copy above its media, gives recovered galleries equal image cells, and stacks contact details and narrow-screen project credits. Local responsive verification covers all 336 routes at 1440, 768, 390 and 320 pixels. Article reading layouts and existing page content are preserved.
+Static and service pages use left-aligned editorial grids, alternating image and text compositions, and responsive gallery cards. Local responsive verification covers all 336 routes at 1440, 768, 390 and 320 pixels. Article reading layouts and existing page content are preserved.
+
+The latest design pass removes empty project metadata using the recorded `project-placeholder-omissions.json`, restores 77 live gallery titles/descriptions, displays all 18 Mimicverse brands with Mimic Minds copy in its card, and redesigns the freelance role and contact pages. Standalone middle images fill the page content gutter at their natural aspect ratio.

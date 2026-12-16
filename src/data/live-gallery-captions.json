@@ -1,0 +1,985 @@
+{
+  "immersive": [
+    {
+      "image": "c0d39c_86a7468cd249497cba50317f6e512b4e~mv2.png",
+      "title": "ED ATKINS",
+      "description": "Full 3D production for Get Life/Love’s Work",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_7478cbb4509e43178138d2308d0840f7~mv2.png",
+      "title": "JEFF KOONS",
+      "description": "Animation for Jeff Koons' metallic ballerina VR performance",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_749c6f94dbae4c0f9406bd48ca593cad~mv2.jpg",
+      "title": "HO TZU NYEN",
+      "description": "Full production for No Man, 3D installation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_1d3b872c08cb4a368f3f1663c9b6e173~mv2.jpg",
+      "title": "BAUHAUS",
+      "description": "Motion capture for Bauhaus VR performance",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_0dc0a842383c493e960870d571f7a17a~mv2.jpg",
+      "title": "MARINA ABRAMOVIC",
+      "description": "Full avatar creation and animation for VR performance work - Rising",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_ef2f00c9726e4531b39b9a67f2588d6c~mv2.jpg",
+      "title": "OMER FAST",
+      "description": "Avatar and animation of holographic installation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_e7484032a8d842dc8a57a9b1f9336346~mv2.jpg",
+      "title": "HO TZU NYEN",
+      "description": "Full 3D production of art installation, 2 or 3 Tigers",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_58e1e1891d4144239202abd914027195~mv2.jpg",
+      "title": "CATHEDRAL OF THE BODY: YOU ARE ANOTHER ME",
+      "description": "3D scanning",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_29c82a76cd1a4d10b66a408dafdb2799~mv2.png",
+      "title": "FREDERIK HEYMAN'S - THE LAMENT",
+      "description": "3D visual creation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "advertising-agencies": [
+    {
+      "image": "c0d39c_68f1a07023694d19a2a61847e789bca5",
+      "title": "LINGERIE BRAND",
+      "description": "Avatar creation and animation of Mona Lisa",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_21d3ead4e7e743e2b1e752ce3b6c0e1c~mv2.jpg",
+      "title": "NIKE",
+      "description": "Avatar creation and animation of Mario Gotze",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_7f21626e500842d7a783924d1133d502",
+      "title": "AUDIBLE",
+      "description": "3D scanning for VFX",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_68e98301dee1485fa9c621f834b34ddd~mv2.jpg",
+      "title": "CARTIER",
+      "description": "Charcter rigging",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_3a761f1d05ed4330b26045734410a21b~mv2.png",
+      "title": "NIKE",
+      "description": "Avatar creation of Cristiano Ronaldo",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_8dad59eb378147cd88a0952de67d7300~mv2.png",
+      "title": "NIKE",
+      "description": "Rigging and animation of Kobe Bryant",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_d0bce90419a54735856a7beb1c1e2088~mv2.jpg",
+      "title": "ETISALAT",
+      "description": "Facial animation of 3D robot",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_9d283cc3dce84fae9b7747cf4c8d712a~mv2.jpg",
+      "title": "SWATCH",
+      "description": "Motion capture and animation of 3D robot",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_370c6bd9838143d9a8052d41b6853571~mv2.jpg",
+      "title": "VALENTINO",
+      "description": "Scanning, modeling and texturing of Valentino bags",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_2325545f08b3480698fea196a79bea7f",
+      "title": "HUGO BOSS",
+      "description": "Scanning, modeling and texturing of porcelain creatures",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "cartoon": [],
+  "gaming": [
+    {
+      "image": "c0d39c_0f7fe5595ac84fc5bc51d637ca804bc0~mv2.jpg",
+      "title": "BATMAN ARKHAM KNIGHT",
+      "description": "Facial animation of hero characters",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_7f8c0f3c2ac14926807ded330fc3756d~mv2.jpg",
+      "title": "TENNIS WORLD TOUR",
+      "description": "Scanning, modelling and texturing of 20+ characters",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_c00eecd990f34a439464bc82a2849a5b~mv2.jpg",
+      "title": "NBA 2K",
+      "description": "Facial animation for cut scenes",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_72e8c9f4a0e344aca27804cd6e3ff03d~mv2.jpg",
+      "title": "HITMAN",
+      "description": "Rigging consultation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_67ef682722d84bcd8973d1924ac6051e~mv2.jpg",
+      "title": "BORDERLANDS",
+      "description": "Facial animation for game trailer",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_8f8dc51a784c407d8840ec03359b9dde~mv2.jpg",
+      "title": "HEROES & GENERALS",
+      "description": "Modelling and texturing of hero character for promotional material",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_8e38576880aa4767b794b12832e08ab9~mv2.png",
+      "title": "BOUNDARY",
+      "description": "Scanning, modelling and testuring of hero character",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_e7bae040e9614092bcfbd0bde0b0494d~mv2.png",
+      "title": "HITCH HIKER",
+      "description": "Facial motion capture for full game play",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_93634107994f4080aaf6865579205429~mv2.png",
+      "title": "IMPOSSIBLE BOTTLES",
+      "description": "Body motion capture and animation for full game play",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_eeffea3a283e4b9dbbe4aeb5127e0736~mv2.jpg",
+      "title": "WITHOUT MEMORY",
+      "description": "Facial rigging of hero characters",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "holograms": [
+    {
+      "image": "c0d39c_5882cfd69d914bf1824882edd792f386",
+      "title": "ADITYA BIRLA",
+      "description": "Full avatar creation and animation for Aditya Birla hologram",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_0d06353fc41b440a971c3650e54ef1f8",
+      "title": "HIT PARADE - MIKE BRANT",
+      "description": "Facial motion capture and animation for Hit Parade hologram",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_4dc1dc4425c24ed588bf4cb55abc756f",
+      "title": "HIT PARADE - CLAUDE FRANCOIS",
+      "description": "Facial rigging, motion capture and animation for Claude Francois in Hit Parde hologram",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_69bf8edda9e64b0390e8cdb48bc9f495~mv2.jpg",
+      "title": "CHOI JONG HYUN",
+      "description": "3D modeling and rigging of Choi Jong Hyun hologram",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "influencers": [
+    {
+      "image": "c0d39c_2edb1b2344c843808bcd9f20cf289621",
+      "title": "NOONOOURI FOR SIEMENS",
+      "description": "Facial rigging and realtime motion capture and animation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_de8c48c8c6124658ac06526226d78ef4~mv2.jpg",
+      "title": "BEJBY BLU",
+      "description": "Facial rigging",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_fad36708d63b450681b4c6fd2082e807~mv2.jpg",
+      "title": "NOONOOURI FOR HARVARD UNIVERSITY",
+      "description": "Facial rigging and realtime motion capture and animation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_e2de628bdc9247a3b799b603cde3bb5b~mv2.jpg",
+      "title": "LEYA",
+      "description": "Full avatar creation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "music-videos": [
+    {
+      "image": "c0d39c_66bcdef033454e848044a4cbe65aa609",
+      "title": "KOJEY RADICAL - GOOD ",
+      "description": "Full avatar creation of Kojey Radical",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=1dSixY9CgHU",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=1dSixY9CgHU"
+      }
+    },
+    {
+      "image": "c0d39c_e2e6ca7a6d7949a78511237b642c5b24~mv2.jpg",
+      "title": "ARCA",
+      "description": "Full avatar creation & motion capture",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_a7b2e8be23b646a3ad072c7bae26c57b",
+      "title": "ROBIN SCHULZ - ONE MORE TIME",
+      "description": "Full avatar creation of Robin Schulz and Toni Garrn",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_ce8e598f0be24fc0868ffb883d454b9d",
+      "title": "GRIFF - SAY IT AGAIN",
+      "description": "Full avatar creation of Griff",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=BtvsQXaR5h8",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=BtvsQXaR5h8"
+      }
+    },
+    {
+      "image": "c0d39c_94665df4000f474b8f457e5a380d3799",
+      "title": "THE 1975 - BIRTHDAY PARTY",
+      "description": "Full avatar creation and animation of all four band members",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=Do7B74dyEVs&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=11",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=Do7B74dyEVs&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=11"
+      }
+    },
+    {
+      "image": "c0d39c_abd4241057b347a18ba81a041caf3ea2",
+      "title": "KANYE WEST - BLKKK SKKKN HEAD",
+      "description": "Facial rigging and animation for Kanye West",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=q604eed4ad0&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=2",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=q604eed4ad0&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=2"
+      }
+    },
+    {
+      "image": "c0d39c_5880fe75ce8541d1a4cbec4030a911c6~mv2.png",
+      "title": "ROBIN SCHULZ - RATHER BE ALONE",
+      "description": "Full music video creation including avatar build, animation, VFX, environments, rendering and edit",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=uxLs8l5JCNM&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=5",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=uxLs8l5JCNM&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=5"
+      }
+    },
+    {
+      "image": "c0d39c_a8b88bb2ad6b4db89273eb0fca417a4f~mv2.jpg",
+      "title": "FYNN KLEIMANN - EINE MINUTE",
+      "description": "3D scanning for Fynn Kleimann",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=aZa8Wd8Nc8o&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=8",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=aZa8Wd8Nc8o&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=8"
+      }
+    },
+    {
+      "image": "c0d39c_e6b6aa7c70b249ad9520f8c9f9e93b8d",
+      "title": "2LADE",
+      "description": "Scanning for music video",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_ab3a7532ab324f7bb91d91823c92b86b~mv2.jpg",
+      "title": "J.BALVIN - NEGRO",
+      "description": "Full avatar creation of J.Balvin",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=IcBmnstOR64&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=10",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=IcBmnstOR64&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=10"
+      }
+    },
+    {
+      "image": "c0d39c_b2141fd79ce6424bb5cb1b26f85c8b93~mv2.jpg",
+      "title": "DJ YELLOCK - LIVE PERFORMANCE",
+      "description": "Full avatar build and realtime live performance in Womb Club, Tokyo",
+      "link": {
+        "target": "_blank",
+        "type": "wix",
+        "data": {
+          "url": "https://www.youtube.com/watch?v=muXrJrC6EyA&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=9",
+          "target": "_blank",
+          "rel": [],
+          "type": "ExternalLink"
+        },
+        "text": "https://www.youtube.com/watch?v=muXrJrC6EyA&list=PLYASzD5nOP3I6Zp6KqI115srBZm06nuA4&index=9"
+      }
+    },
+    {
+      "image": "c0d39c_72aac40fd2684ea1ac404c8e27ec4122~mv2.jpg",
+      "title": "BEJBY BLU",
+      "description": "Facial rigging",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_7859c76e8b504b4485377a5af6b69e8b~mv2.jpg",
+      "title": "LENA MEYER-LANDRUT - ALBUM ART WORK",
+      "description": "3D scanning of Lena Meyer-Landrut",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_09545f17e36b49eb9229dc8f43b22052~mv2.jpg",
+      "title": "KONTRA K - ALBUM ARTWORK",
+      "description": "3D scanning of Kontra K",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_3b2e2ae9ff984bd684163ba3ecbba9be~mv2.jpg",
+      "title": "DJ DIXON- TRANSMODERNA",
+      "description": "Full avatar creation",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_bdcd9952a1664a1d96fe080d8ef545e3~mv2.jpeg",
+      "title": "TRAVIS SCOTT",
+      "description": "Avatar creation and music video collab",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "robotics": [
+    {
+      "image": "c0d39c_5ebdaecea5454c1fb76ca625238c1463~mv2.jpg",
+      "title": "ENGINEERED ARTS",
+      "description": "Facial rigging for Socibot",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_713687aaf5a142b8ac35b77c09a47525~mv2.jpg",
+      "title": "HANSON ROBOTICS",
+      "description": "3D scanning, modelling, texturing, rigging, motion capture and animation for Sophia robot",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "vfx": [
+    {
+      "image": "c0d39c_ff851f5e8c9a4aae9cf5329b92bea905~mv2.jpg",
+      "title": "CAPTAIN AMERICA CIVIL WAR",
+      "description": "Motion capture for background characters",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_d1ad5506baa145dbbf211ac9477ff9b6~mv2.jpg",
+      "title": "THE MATRIX 4",
+      "description": "Motion capture and animation for the movie scenes",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_52c146714d124791ad35fa64d2200e2c",
+      "title": "SPREEWALD KRIMI",
+      "description": "Creature rigging for dragon character",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_82cfb9a4544d42ee98d9fd2c84ff2092~mv2.jpg",
+      "title": "SPIDES",
+      "description": "3D scanning for TV series visual effects",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_92d39b1686c54a288a119668f922dc5f",
+      "title": "R'HA NUUN",
+      "description": "Motion capture for the film hero characters",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_5349a4a1e8d7454e910e753c1e993589~mv2.jpg",
+      "title": "THE LAST VOYAGE OF THE DEMETER",
+      "description": "Modeling and scanning services",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "c0d39c_d75ca936888744d7bdd7ea7e02001293~mv2.jpg",
+      "title": "1899",
+      "description": "Camera tracking using motion capture technology",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "cn": [
+    {
+      "image": "fc08a3_66c2f9a65dac430fb29052cbe7694fa9~mv2_d_3440_1440_s_2.png",
+      "title": "电影/电视",
+      "description": "R'ha - Motion Capture for the hero character",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_5d631081cf29431ba8b7f71b059997bc~mv2.jpg",
+      "title": "广告",
+      "description": "Audible - Facial Scanning for VFX",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_b24a9459525d42c99db077a667bdbf91~mv2.jpg",
+      "title": "游戏",
+      "description": "Batman Arkham Knight - Facial Animation for the hero characters",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_689f329c96a14bbd99c76b3835f039c3",
+      "title": "全息图",
+      "description": "Hit Parade - Facial Rigging, Animation and Face tracking",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_8ae7d31be189431ba83474377032a780~mv2.jpg",
+      "title": "音乐",
+      "description": "DJ Yellock - Full Avatar Production and Realtime Live Performance",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_96cdf3a8103145e5b1120af6f8382590~mv2.jpg",
+      "title": "社交媒体",
+      "description": "Leya - Full Avatar Production for social media influencer",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_4a1c9d3642fd4bc7ad441c20cdafdd93~mv2.jpg",
+      "title": "AR/VR",
+      "description": "Bauhaus - Motion Capture for VR dance performance",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_3c97ead7f7da4799a22654b83e67c168~mv2.jpg",
+      "title": "视觉艺术",
+      "description": "Marina Abramovic - Full Avatar Production and Animation for performance art work",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_22c8dbf4e7784056950b63420fe91e43~mv2.jpg",
+      "title": "机器人",
+      "description": "Hanson Robotics - Full Avatar Production for the Sophia robot",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_8cbf53d695194696b9732852a45e0b50~mv2.jpg",
+      "title": "AI / 聊天机器人",
+      "description": "Tweny Billion - Full Avatar Production of work-out chatbot",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_26d51bd8bc964426bc0ff9cbdfe22d8c~mv2.jpg",
+      "title": "科学",
+      "description": "Galderma - Medical Simulations of ageing process",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    },
+    {
+      "image": "fc08a3_bcd9edd14f9e438fb7d661f38f7d7ab0",
+      "title": "时尚/美容",
+      "description": "Valentino - 3D Scanning, Modelling and Texturing for Valentino bag",
+      "link": {
+        "type": "none",
+        "target": "_blank"
+      }
+    }
+  ],
+  "3d-body-scanning": [
+    {
+      "image": "c0d39c_33d02b4c1ca54e33b37ed1a72eaec864",
+      "title": "CUSTOM CLEANUP SERVICES",
+      "description": "Cleaned up retopology and diffuse / colour texture map customised to order",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#sjgy0",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Modelling + Texturing"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "c0d39c_73cc063757704e88b16e4910d87c1d2f",
+      "title": "ADVANCED CLEANUP OF 3D GARMENT",
+      "description": "3D scanning of puffer jacket",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#of0tx",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Digital Fashion"
+        },
+        "text": "Go to Page "
+      }
+    }
+  ],
+  "3d-industries": [
+    {
+      "image": "2471da_91f775dd1fec419c8baed6e57db3be18~mv2.jpg",
+      "title": "VFX",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#z6avj",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "VFX"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif",
+      "title": "Advertising",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#i8i82",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Advertising"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "c0d39c_68d337ce85b64eb589116b013e4fb3e0~mv2.png",
+      "title": "Gaming",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#qmczg",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Gaming"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "fc08a3_f621834e7fa14e6c849fb782a6d8ba2f~mv2.jpg",
+      "title": "Fashion",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#of0tx",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Digital Fashion"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "2471da_9eb060ead90a403e9953def1a768aff6~mv2.jpg",
+      "title": "Music Video",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#ehcyq",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Music Videos"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "2471da_95f469240eb442d7a4e515bf555eca62~mv2.png",
+      "title": "Influencer",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#ga9yx",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Influencers"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "c0d39c_d92530a569db48179a0e8c0a599369e7~mv2.png",
+      "title": "Immersive",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#qwtgt",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Immersive"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "c0d39c_d4f29f34c22748a0b0af63890dc4c7b3~mv2.png",
+      "title": "Cartoon",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#uob60",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Cartoon"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "31da38_53405bd6b60744d89c8853a0d7f0ce1d~mv2.png",
+      "title": "AI Avatars",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#l7h5v",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "AI Avatars"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "6d1aa3_ed74b6eb63734556b29fbb7a8aab3f4c~mv2.png",
+      "title": "Health XR",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#cjibc",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Medical"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "6d1aa3_0f46b437e2fc4f6098513d1d88195a33~mv2.png",
+      "title": "XR",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#lyfs3",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "XR"
+        },
+        "text": "Go to Page "
+      }
+    },
+    {
+      "image": "c0d39c_e812729b6afb43bd802593b99dd798dd~mv2.png",
+      "title": "Robotics",
+      "description": "",
+      "link": {
+        "target": "_self",
+        "type": "wix",
+        "data": {
+          "pageId": "#zhgnz",
+          "target": "_self",
+          "rel": [],
+          "type": "PageLink",
+          "pageName": "Robotics"
+        },
+        "text": "Go to Page "
+      }
+    }
+  ]
+}
