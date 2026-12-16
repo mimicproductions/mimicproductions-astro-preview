@@ -34,6 +34,9 @@ for route in routes:
    box.append(actions)
   for a in list(box.find_all('a',recursive=False)):
    if 'contact-mimic-productions' in a.get('href',''):a.decompose()
+ if route['slug']=='':
+  hero['class']=list(dict.fromkeys(hero.get('class',[])+['mp-home-face-hero']))
+  for actions in hero.select('.mp-solution-hero-actions'):actions.decompose()
  after=Counter((x.name,x.get_text(' ',strip=True)) for x in main.select('h1,h2,h3') if x.get_text(strip=True))
  if before!=after:raise RuntimeError('Heading parity: '+route['slug'])
  d['body']=str(s);p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')));report.append(route['slug'])
