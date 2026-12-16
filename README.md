@@ -104,7 +104,7 @@ The community card subtitle is “Be part of what’s next. Stay connected.”
 
 ## Full-width page heroes
 
-The 203 marketing and project page heroes use full-bleed background images or video, a dark contrast overlay, left-aligned text. Service, industry and project heroes include two CTA buttons. The homepage keeps its CTA at the end of the page, with the portrait beside the text on desktop and above it on portrait phones and tablets. Heroes fit below the header on desktop, mobile and short landscape screens. Longer supporting copy moves immediately below the hero when space is limited. Blog articles retain the wide cover-image layout.
+The 203 marketing and project page heroes use full-bleed background images or video, a dark contrast overlay, left-aligned text. Service, industry and project heroes include two CTA buttons. The homepage has no generic project CTA or hero action buttons. Its portrait sits beside the text on desktop and above it on portrait phones and tablets. Heroes fit below the header on desktop, mobile and short landscape screens. Longer supporting copy moves immediately below the hero when space is limited. Blog articles retain the wide cover-image layout.
 
 ## Editorial content and project credits
 

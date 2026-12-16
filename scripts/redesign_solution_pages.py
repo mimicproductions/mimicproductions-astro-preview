@@ -92,7 +92,7 @@ for route in json.loads((root/'routes.json').read_text()):
     if not empty.get_text(strip=True).replace('\u200b','') and not empty.select_one('img,video,iframe,a'):empty.decompose()
   report.append(route['slug'])
  # Use one consistent bottom CTA on every page, keeping existing copy and headings.
- if not main.select_one(':scope > .mp-bottom-cta'):
+ if route['slug'] and not main.select_one(':scope > .mp-bottom-cta'):
   existing=main.select_one('.mp-project-cta') or main.select_one('.mp-service-inquiry');project_links=main.select_one('.mp-project-links') if 'mp-case-study' in main.get('class',[]) else None
   if not existing:
    sections=main.find_all('section',recursive=False)
