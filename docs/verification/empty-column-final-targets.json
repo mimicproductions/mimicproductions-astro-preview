@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "ai-avatars",
+    "width": 1920,
+    "height": 1080,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 1920,
+    "height": 1080,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-animation",
+    "width": 1920,
+    "height": 1080,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 1920,
+    "height": 1080,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "3d-animation",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-animation",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-animation",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-animation",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  }
+]
