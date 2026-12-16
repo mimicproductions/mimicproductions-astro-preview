@@ -561,3 +561,11 @@ body#mp-site[data-slug] main.mp-grid-layout .mp-character-intro :is(.mp-content-
 body#mp-site[data-slug] main.mp-grid-layout .mp-character-intro .mp-content-media>img{display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}
 body#mp-site[data-slug] main.mp-grid-layout .mp-story-section[data-layout=gallery] .mp-story-media{width:100%!important;max-width:none!important}
 body#mp-site[data-slug] main.mp-refined-project .mp-case-story[data-story-scale=wide]>img{width:100%!important;max-height:none!important;height:auto!important}
+/* Mobile content cards and galleries use one full-width column. */
+@media(max-width:767px){
+ body#mp-site[data-slug] main :is(.mp-even-gallery,.mp-film-credits-grid,.mp-about-history-images,.mp-content-gallery,.mp-project-gallery,.mp-brand-grid,.mp-role-sections){grid-template-columns:minmax(0,1fr)!important}
+ body#mp-site[data-slug] main :is(.mp-even-gallery-item,.mp-film-credit,.mp-about-history-images figure,.mp-project-gallery a){width:100%;min-width:0;max-width:100%}
+ body#mp-site[data-slug] main.mp-project-index .mp-blog-grid p{display:block!important;-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important;max-height:none!important}
+ body#mp-site[data-slug] main :is(.mp-project-tile-title,.mp-project-tile-work,.mp-gallery-project-title,.mp-gallery-project-description){overflow:visible!important;white-space:normal!important;max-height:none!important;overflow-wrap:anywhere}
+}
+@media(max-width:767px){body#mp-site[data-slug] main .mp-content-gallery:has(>img[alt="award png"]){grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:center;justify-items:center;gap:20px}body#mp-site[data-slug] main .mp-content-gallery>img[alt="award png"]{width:68px!important;height:auto!important;object-fit:contain}}
