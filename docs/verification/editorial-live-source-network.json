@@ -1,0 +1,1297 @@
+[
+  {
+    "url": "https://www.google-analytics.com/g/collect",
+    "type": "fetch",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bi",
+    "type": "fetch",
+    "allow": false
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "type": "fetch",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/3d-hair-and-clothing",
+    "type": "document",
+    "allow": true
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.6239b4be.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.2ca85f32.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap.674e7dbc.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[SkipToContentButton].c9649c22.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-responsive.4e8a21db.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[HeaderContainer_DefaultWithFillLayers].ce8f195b.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StripColumnsContainer_Default].228b4bbf.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-classic.95bff5e0.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StylableButton_Default].a4db0646.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ClassicSection].698c66d5.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[VideoPlayer].2a85a20a.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ImageButton].5e5e34be.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_7.c472a333.chunk.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-BiQkA648.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/web-mcp-xvlfpkiR.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_465465c2929040dabe65f7e9ff8345bd~mv2.jpg/v1/crop/x_95,y_37,w_1281,h_930/fill/w_328,h_226,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/griff%20hair_JPG.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_20bc9b9b77f14924974a607d110e455c~mv2.png/v1/crop/x_431,y_0,w_2978,h_2080/fill/w_324,h_226,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/kojey_lid_texture_update.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_e586f8754dea417da46bd88f36303c8f~mv2.png/v1/crop/x_171,y_0,w_1507,h_1040/fill/w_328,h_226,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Kendall_UE_v056_wet_hair_longer.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_a9c21fff1f3c472bbad2e42de3839543f000.jpg/v1/fill/w_980,h_551,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c0d39c_a9c21fff1f3c472bbad2e42de3839543f000.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/ce6ec7c11b174c0581e20f42bb865ce3.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ce6ec7c11b174c0581e20f42bb865ce3.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/9c55dab76ec643c5a6fa4be643af2b90.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9c55dab76ec643c5a6fa4be643af2b90.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/71ac09a5a92848cc943bf2ca2a09a6d0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/71ac09a5a92848cc943bf2ca2a09a6d0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/8efda6398c724b5ea342287bfe3f5ed0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8efda6398c724b5ea342287bfe3f5ed0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fdcfaba150fc427da298a00cb09d91c1.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdcfaba150fc427da298a00cb09d91c1.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/444f49eac2e348f89128293b0c6432fd.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/444f49eac2e348f89128293b0c6432fd.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://panorama.wixapps.net/api/v1/bulklog",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/lodash@4.18.1/lodash.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.c1f07845.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.8ec3db6b.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.b325a058.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/tag-manager-client/1.1085.0/siteTags.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/_partials/wix-thunderbolt/dist/clientWorker.eee23eaf.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/body-and-facial-rigging",
+    "type": "document",
+    "allow": true
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_14324ec2fb8c47dea7746b78c008e81bf000.jpg/v1/fill/w_147,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c0d39c_14324ec2fb8c47dea7746b78c008e81bf000.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_c2ae26a3c5004bca9ea2b860a535f4ab~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png/v1/fill/w_50,h_14,al_c,lg_1,q_85,enc_avif,quality_auto/5bfb6f_ff73ca63250240b2a3c975834afa9356~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/ce6ec7c11b174c0581e20f42bb865ce3.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ce6ec7c11b174c0581e20f42bb865ce3.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/9c55dab76ec643c5a6fa4be643af2b90.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9c55dab76ec643c5a6fa4be643af2b90.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/71ac09a5a92848cc943bf2ca2a09a6d0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/71ac09a5a92848cc943bf2ca2a09a6d0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/8efda6398c724b5ea342287bfe3f5ed0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8efda6398c724b5ea342287bfe3f5ed0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fdcfaba150fc427da298a00cb09d91c1.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdcfaba150fc427da298a00cb09d91c1.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/444f49eac2e348f89128293b0c6432fd.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/444f49eac2e348f89128293b0c6432fd.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://panorama.wixapps.net/api/v1/bulklog",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/lodash@4.18.1/lodash.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.c1f07845.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.8ec3db6b.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.b325a058.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/browser-deprecation.bundle.es5.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/tag-manager-client/1.1085.0/siteTags.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/fonts/v2/2af1bf48-e783-4da8-9fa0-599dde29f2d5/v1/helvetica-w01-roman.woff2",
+    "type": "font",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+    "type": "font",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+    "type": "font",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_eed6049ed5c341a68fba77467cc4344b~mv2.png/v1/fill/w_93,h_60,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1a8f1f_eed6049ed5c341a68fba77467cc4344b~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_52b3ee03c6db45ad8f60169feed87691~mv2.png/v1/crop/x_0,y_56,w_360,h_104/fill/w_145,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/medianet_Logo_zugeschnitten_edited.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_c4a4a5cecb9c4902bbe65d380418ad97~mv2.png/v1/crop/x_0,y_265,w_1280,h_288/fill/w_207,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1a8f1f_c4a4a5cecb9c4902bbe65d380418ad97~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_f654a6e7402f4d9482c7bf7c5b40f1a7~mv2.png/v1/fill/w_174,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo-VR-Business-Club_2x_edited.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/1a8f1f_2fa242b94a8f4d4a86ccf07d8be3f2b8~mv2.png/v1/fill/w_174,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mthp-logo2_edited.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/_partials/wix-thunderbolt/dist/clientWorker.eee23eaf.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/fonts/v2/2af1bf48-e783-4da8-9fa0-599dde29f2d5/v1/helvetica-w02-roman.woff2",
+    "type": "font",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/fonts/v2/2af1bf48-e783-4da8-9fa0-599dde29f2d5/v1/helvetica-lt-w10-roman.woff2",
+    "type": "font",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_14324ec2fb8c47dea7746b78c008e81bf000.jpg/v1/fill/w_1280,h_720,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/c0d39c_14324ec2fb8c47dea7746b78c008e81bf000.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/services/hair-cloth/advertising",
+    "type": "document",
+    "allow": true
+  },
+  {
+    "url": "https://video.wixstatic.com/video/c0d39c_14324ec2fb8c47dea7746b78c008e81b/720p/mp4/file.mp4",
+    "type": "media",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.6239b4be.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.2ca85f32.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap.674e7dbc.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[SkipToContentButton].c9649c22.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-responsive.4e8a21db.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[HeaderContainer_DefaultWithFillLayers].ce8f195b.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StripColumnsContainer_Default].228b4bbf.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-classic.95bff5e0.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StylableButton_Default].a4db0646.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ClassicSection].698c66d5.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Column_DesignedColumn].3d428c56.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Container_DefaultAreaSkin].69073092.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[FiveGridLine_SolidLine].a3fea64c.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/Repeater_FixedColumns.17a84fdd.chunk.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_7.c472a333.chunk.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/faq-ooi/1.695.0/FaqOoiViewerWidget.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-BiQkA648.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/web-mcp-xvlfpkiR.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_f89066fb4ba74df4bdb9314de5342c52f003.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_60e0d2ea59164c8498d727e755732bc3~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_60e0d2ea59164c8498d727e755732bc3~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_927e43cb087c42bc8d500cab481bd10e~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_927e43cb087c42bc8d500cab481bd10e~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7e5f6b8801fe4541aec55cc9cd99cc77~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_7e5f6b8801fe4541aec55cc9cd99cc77~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_933f36fe638e4bc68a597789d9d668f3~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_933f36fe638e4bc68a597789d9d668f3~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_0df28474d5b440968cacc06a3652057d~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_0df28474d5b440968cacc06a3652057d~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_286dd13b3c194ab887b14881ca1e8067~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_286dd13b3c194ab887b14881ca1e8067~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_ab41a5dd9e7841cf88d66c689591f594~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_ab41a5dd9e7841cf88d66c689591f594~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_a1175aa73611486b80bddb6cddac2470~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_a1175aa73611486b80bddb6cddac2470~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_fd369751ac0a423ead5be7b4ac615e9e~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_fd369751ac0a423ead5be7b4ac615e9e~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_d39d3ca7449248c59174202975a8e4e0~mv2.png/v1/fill/w_81,h_81,q_75,enc_avif,quality_auto/2471da_d39d3ca7449248c59174202975a8e4e0~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f188b694894c49efae9b7f2300197c6e~mv2.jpeg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_715db7ee432e44d1a5ea4b9fe52f1d63f000.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_721676d428ab4e17bb2a5fd8022141b4f000.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_fbb36c6d1ee64ae8aaa60a71af0748b8~mv2_d_5000_1884_s_2.jpg/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/fc08a3_fbb36c6d1ee64ae8aaa60a71af0748b8~mv2_d_5000_1884_s_2.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_9cec5394456a456097734161f405f9a8~mv2.png/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_9cec5394456a456097734161f405f9a8~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/ce6ec7c11b174c0581e20f42bb865ce3.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ce6ec7c11b174c0581e20f42bb865ce3.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/9c55dab76ec643c5a6fa4be643af2b90.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9c55dab76ec643c5a6fa4be643af2b90.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/71ac09a5a92848cc943bf2ca2a09a6d0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/71ac09a5a92848cc943bf2ca2a09a6d0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/8efda6398c724b5ea342287bfe3f5ed0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8efda6398c724b5ea342287bfe3f5ed0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fdcfaba150fc427da298a00cb09d91c1.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdcfaba150fc427da298a00cb09d91c1.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/444f49eac2e348f89128293b0c6432fd.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/444f49eac2e348f89128293b0c6432fd.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://panorama.wixapps.net/api/v1/bulklog",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_721676d428ab4e17bb2a5fd8022141b4f000.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_fbb36c6d1ee64ae8aaa60a71af0748b8~mv2_d_5000_1884_s_2.jpg/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/fc08a3_fbb36c6d1ee64ae8aaa60a71af0748b8~mv2_d_5000_1884_s_2.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_9cec5394456a456097734161f405f9a8~mv2.png/v1/fill/w_1,h_1,q_75,enc_avif,quality_auto/2471da_9cec5394456a456097734161f405f9a8~mv2.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/ce6ec7c11b174c0581e20f42bb865ce3.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ce6ec7c11b174c0581e20f42bb865ce3.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/9c55dab76ec643c5a6fa4be643af2b90.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9c55dab76ec643c5a6fa4be643af2b90.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/71ac09a5a92848cc943bf2ca2a09a6d0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/71ac09a5a92848cc943bf2ca2a09a6d0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/8efda6398c724b5ea342287bfe3f5ed0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8efda6398c724b5ea342287bfe3f5ed0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fdcfaba150fc427da298a00cb09d91c1.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdcfaba150fc427da298a00cb09d91c1.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/444f49eac2e348f89128293b0c6432fd.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/444f49eac2e348f89128293b0c6432fd.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/lodash@4.18.1/lodash.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.c1f07845.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.8ec3db6b.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.b325a058.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/pro-gallery-tpa/1.1539.0/WixProGalleryViewerWidget.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/tag-manager-client/1.1085.0/siteTags.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/_partials/wix-thunderbolt/dist/clientWorker.eee23eaf.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/project",
+    "type": "document",
+    "allow": true
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.6239b4be.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.2ca85f32.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap.674e7dbc.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[SkipToContentButton].c9649c22.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-responsive.4e8a21db.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[HeaderContainer_DefaultWithFillLayers].ce8f195b.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StripColumnsContainer_Default].228b4bbf.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-classic.95bff5e0.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StylableButton_Default].a4db0646.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ClassicSection].698c66d5.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Container_DefaultAreaSkin].69073092.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/Repeater_FluidColumns.564dd9aa.chunk.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_7.c472a333.chunk.min.css",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "stylesheet",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-BiQkA648.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/web-mcp-xvlfpkiR.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/31da38_3b328fb88a8d4187b4ebd76a7df3e837~mv2.png/v1/crop/x_161,y_278,w_1675,h_515/fill/w_198,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mimic%20productions%20(2).png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_530994e9725a46b6b5b5e9dd93552773~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c05a1d_82ae1afff2d84dc8a1059f7cd4abc9a9~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f3ef7c0406bf4b5daf49c0373083c2c8~mv2.jpeg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpeg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_c53ce2f0cd4d45ca98e016c146ac358a~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_95665d02e5a64b0ca4ca4db0919132df~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_77634803ceef482390d735ce3d6de0d2~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_9cec5394456a456097734161f405f9a8~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_62874878a89f446299f22fb1475b321f~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_83371416b8784528ba02fb55813cac8b~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_4275bd1d32f746bca91ecc996ae4f200~mv2.avif/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.avif",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_aab22212b3254a67b7c1dd1f9f096ef4~mv2.webp/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.webp",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_da470b3946b5419f8bf4e82290693b1e~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f8bef10f9ca54d46adaf74b75398a4cf~mv2.webp/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.webp",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_10bbd3d00b2346d2a2f7d1585c57eeb1~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_fbb36c6d1ee64ae8aaa60a71af0748b8~mv2_d_5000_1884_s_2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_ff5498e9f42f4a64b189bb7e1255e8f1~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_9a709e220e02469ba26b64aacec0a944~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_4db7be607813409f9e7beb7a6cfd4164~mv2.jpeg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpeg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_8027998807b44d599a3a69009deda01a~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_04162f6484c64430818f16fb2a8cda76~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_7b8e30f0df424a7fb229634d06a9f75a~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_9f7374df6e6e40b095a01673d9de03e7~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_125d606ef2ff480cab03398c04870fbb~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_fad36708d63b450681b4c6fd2082e807~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f172daa73d934e4e834ba1b9dabfae71~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_262d9ffb333642119c9b5567244e785b~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_bfa74892612e4f60addab33b28d6a316~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_5fa7eb0ac76242f5ac5ffa8577ae3bdd~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_8add74e8df9d46ab940e68a1d4bca5bb~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_3ba7da9d42a048eeb8ea667e6fe3bf57~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f76627a9ebf4482893a6e7def5446f21~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_c46be420b4e346d5b1bfd57adc78276c~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_1941930db48e4b4892f0f47ec2ff9324~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_6c40117a44dd42e2bda7bb5e5e53d362~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_ea271fe6441142d3a07402871f9f752c~mv2.png/v1/fill/w_446,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_927ed143e218487fb49215ff4bffb619~mv2.webp/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.webp",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_430fa2c3d3c449d5ac2296f36bc32132~mv2.webp/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.webp",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_966cef51fac74b3e81fbaae42163173f~mv2.jpg/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_c492efddc2b64ebbb8c66143d88c3a3d~mv2.avif/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.avif",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_512914505df1471ca8d33ec46b587926~mv2.avif/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.avif",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c0d39c_5c84d2127c1d4a85b8b159794cb7c21c~mv2.avif/v1/fill/w_446,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.avif",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/ce6ec7c11b174c0581e20f42bb865ce3.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ce6ec7c11b174c0581e20f42bb865ce3.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/9c55dab76ec643c5a6fa4be643af2b90.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9c55dab76ec643c5a6fa4be643af2b90.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/71ac09a5a92848cc943bf2ca2a09a6d0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/71ac09a5a92848cc943bf2ca2a09a6d0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/8efda6398c724b5ea342287bfe3f5ed0.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8efda6398c724b5ea342287bfe3f5ed0.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fdcfaba150fc427da298a00cb09d91c1.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdcfaba150fc427da298a00cb09d91c1.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/444f49eac2e348f89128293b0c6432fd.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/444f49eac2e348f89128293b0c6432fd.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://panorama.wixapps.net/api/v1/bulklog",
+    "type": "ping",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt",
+    "type": "other",
+    "allow": false
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/fc08a3_530994e9725a46b6b5b5e9dd93552773~mv2.png/v1/fill/w_417,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/c05a1d_82ae1afff2d84dc8a1059f7cd4abc9a9~mv2.jpg/v1/fill/w_289,h_18,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_f3ef7c0406bf4b5daf49c0373083c2c8~mv2.jpeg/v1/fill/w_351,h_18,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpeg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_c53ce2f0cd4d45ca98e016c146ac358a~mv2.jpg/v1/fill/w_383,h_18,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_95665d02e5a64b0ca4ca4db0919132df~mv2.png/v1/fill/w_374,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_77634803ceef482390d735ce3d6de0d2~mv2.png/v1/fill/w_394,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.wixstatic.com/media/2471da_9cec5394456a456097734161f405f9a8~mv2.png/v1/fill/w_422,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.png",
+    "type": "image",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/unpkg/lodash@4.18.1/lodash.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.c1f07845.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.8ec3db6b.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.b325a058.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://static.parastorage.com/services/tag-manager-client/1.1085.0/siteTags.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://www.mimicproductions.com/_partials/wix-thunderbolt/dist/clientWorker.eee23eaf.bundle.min.js",
+    "type": "script",
+    "allow": false
+  },
+  {
+    "url": "https://frog.wix.com/bolt-performance",
+    "type": "ping",
+    "allow": false
+  }
+]
