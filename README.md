@@ -101,3 +101,7 @@ Community signup opens a centred native dialog with a blurred backdrop, a top-ri
 The 155 service and industry pages share viewport-aware heroes, image-and-text sections, clickable service cards and consistent spacing. Character Services has a dedicated character hero, studio overview, nine-service grid and pipeline sections. Every route ends with a shared responsive CTA panel. CTA buttons include a shine hover effect that respects reduced-motion preferences. Original URLs, metadata and meaningful headings are preserved and checked against the migration baseline.
 
 The community card subtitle is “Be part of what’s next. Stay connected.”
+
+## Full-width page heroes
+
+The 203 marketing and project page heroes use full-bleed background images or video, a dark contrast overlay, left-aligned text and two CTA buttons. Heroes fit below the header on desktop, mobile and short landscape screens. Longer supporting copy moves immediately below the hero when space is limited. Blog articles retain the wide cover-image layout.
