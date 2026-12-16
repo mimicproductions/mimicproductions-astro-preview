@@ -132,6 +132,10 @@ for route in json.loads((root/'routes.json').read_text()):
   cta_copy=main.select_one('.mp-bottom-cta .mp-cta-copy')
   if cta_copy and not cta_copy.select_one('p'):
    desc=s.new_tag('p');desc.string='Tell us about your character and production. We’ll help plan the next step.';cta_copy.append(desc)
+ if route['slug']=='3d-character-services':
+  studio=main.select_one('.mp-character-showreel video')
+  if studio:
+   studio.attrs.pop('controls',None);studio['autoplay']='';studio['muted']='';studio['loop']='';studio['playsinline']='';studio['preload']='metadata';studio['data-studio-autoplay']=''
  headings_after=Counter((x.name,x.get_text(' ',strip=True)) for x in main.select('h1,h2,h3') if x.get_text(strip=True))
  if headings_before!=headings_after:raise RuntimeError('Heading parity failed: '+route['slug'])
  data['body']=str(s);p.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))

@@ -104,8 +104,10 @@ The community card subtitle is “Be part of what’s next. Stay connected.”
 
 ## Full-width page heroes
 
-The 203 marketing and project page heroes use full-bleed background images or video, a dark contrast overlay, left-aligned text. Service, industry and project heroes include two CTA buttons. The homepage has no generic project CTA or hero action buttons. Its portrait sits beside the text on desktop and above it on portrait phones and tablets. Heroes fit below the header on desktop, mobile and short landscape screens. Longer supporting copy moves immediately below the hero when space is limited. Blog articles retain the wide cover-image layout.
+The 203 marketing and project page heroes use full-bleed background images or video, a dark contrast overlay, left-aligned text. Service, industry and project heroes include two CTA buttons. The homepage has no generic project CTA or hero action buttons. Its white text sits directly over the original full-frame video, without an added dark panel or overlay. Heroes fit below the header on desktop, mobile and short landscape screens. Longer supporting copy moves immediately below the hero when space is limited. Blog articles retain the wide cover-image layout.
 
 ## Editorial content and project credits
 
 Long service copy is split at its original headings into feature, detail, demonstration and compact navigation sections. Existing service content uses varied media proportions, full-width image sections and smaller detail views. Related production cards expose their project names and work descriptions beneath each image, rather than relying on nested Wix gallery overlays. The caption catalog preserves the original card copy and uses the current live project index and project service records. All original meaningful headings are retained.
+
+The five Character Services films fill the content width, preserve the complete video frame and autoplay muted in a loop when visible. Native playback controls are removed. Reduced-motion preferences pause automatic playback.

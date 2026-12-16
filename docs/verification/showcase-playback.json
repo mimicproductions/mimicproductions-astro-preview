@@ -1,0 +1,266 @@
+{
+  "results": [
+    {
+      "title": "Studio film",
+      "time": 0.821875,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "autoplay": true,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "width": 1440,
+      "height": 810,
+      "frameFits": true,
+      "containerFits": true,
+      "fit": "contain",
+      "advancing": true
+    },
+    {
+      "title": "3D SCANNING",
+      "time": 0.82841,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "autoplay": true,
+      "videoWidth": 1352,
+      "videoHeight": 988,
+      "width": 1267.1875,
+      "height": 926.015625,
+      "frameFits": true,
+      "containerFits": true,
+      "fit": "contain",
+      "advancing": true
+    },
+    {
+      "title": "FACE + BODY RIGGING",
+      "time": 0.814599,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "autoplay": true,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "width": 1267.1875,
+      "height": 712.78125,
+      "frameFits": true,
+      "containerFits": true,
+      "fit": "contain",
+      "advancing": true
+    },
+    {
+      "title": "FACE + BODY ANIMATION",
+      "time": 0.813821,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "autoplay": true,
+      "videoWidth": 1152,
+      "videoHeight": 1152,
+      "width": 1267.1875,
+      "height": 1267.1875,
+      "frameFits": true,
+      "containerFits": true,
+      "fit": "contain",
+      "advancing": true
+    },
+    {
+      "title": "RENDERING",
+      "time": 0.813628,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "autoplay": true,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "width": 1267.1875,
+      "height": 712.78125,
+      "frameFits": true,
+      "containerFits": true,
+      "fit": "contain",
+      "advancing": true
+    }
+  ],
+  "network": [
+    {
+      "url": "http://127.0.0.1:4174/3d-character-services/",
+      "allow": true,
+      "type": "document"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-f5133c331ef3257b46.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-86e564bb4081422269.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-cc3b71cba8a0bf473c.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-3a38b41e7eac5b3b2d.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-11634b72397a9d458a.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-ce6ced26ba7613148c.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-edaf5716080d5346f8.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-174f4812adcef8fdd9.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-b08df5f31a7e2293c2.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-84599c8af2b01f281b.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-0adf7148f7a3938765.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-e9778dfce709de2c5e.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-2121766abc1044b222.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-559c31c3c1eb7a728b.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-142ba81b6966c825b4.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-c99d97478b640c8afe.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-5015bab31f7687bcb5.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-0846a12f3051429010.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-8972227695bf52f8a1.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-678e85809e6d567894.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-ae6e556cb9afe4059e.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-c4b120db95f1f88aae.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/style-59273260693f347542.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/live-fonts.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/headless.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/responsive.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/site-polish.css",
+      "allow": true,
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/headless.js",
+      "allow": true,
+      "type": "script"
+    },
+    {
+      "url": "https://video.wixstatic.com/video/fc08a3_163123b8bcc24db6b7fe96e42fa80ca0/720p/mp4/file.mp4",
+      "allow": true,
+      "type": "media"
+    },
+    {
+      "url": "https://video.wixstatic.com/video/c0d39c_76076074be9e46a5b8ad4d70d67d5261/720p/mp4/file.mp4",
+      "allow": true,
+      "type": "media"
+    },
+    {
+      "url": "https://video.wixstatic.com/video/c0d39c_ea197e1528b5409e838a72ce1c9326bf/720p/mp4/file.mp4",
+      "allow": true,
+      "type": "media"
+    },
+    {
+      "url": "https://video.wixstatic.com/video/c0d39c_be92f17ff7294effa30b07ad40c92715/720p/mp4/file.mp4",
+      "allow": true,
+      "type": "media"
+    },
+    {
+      "url": "https://video.wixstatic.com/video/fc08a3_06a5e6e0b94a4865a1be9787903f901a/720p/mp4/file.mp4",
+      "allow": true,
+      "type": "media"
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+      "allow": true,
+      "type": "font"
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+      "allow": true,
+      "type": "font"
+    }
+  ]
+}

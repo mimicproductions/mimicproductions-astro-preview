@@ -1,0 +1,146 @@
+{
+  "results": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "heroHeight": 1000,
+      "available": 1000,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 615.1875,
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "heroHeight": 820,
+      "available": 820,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 586.390625,
+      "overflow": 0
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "heroHeight": 688,
+      "available": 688,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 573.703125,
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "heroHeight": 692,
+      "available": 692,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 471.03125,
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "heroHeight": 948,
+      "available": 948,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 353.265625,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "heroHeight": 768,
+      "available": 768,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 191.078125,
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "heroHeight": 492,
+      "available": 492,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 156.78125,
+      "overflow": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "heroHeight": 314,
+      "available": 314,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 421.984375,
+      "overflow": 0
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "heroHeight": 244,
+      "available": 244,
+      "heroButtons": 0,
+      "bottomCTA": 0,
+      "copyInside": true,
+      "copyRight": 283.984375,
+      "overflow": 0
+    }
+  ],
+  "issues": [],
+  "network": [
+    {
+      "url": "http://127.0.0.1:4174/",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/live-fonts.css",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/headless.css",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/responsive.css",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/site-polish.css",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/enquiry.js",
+      "allow": true
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/headless.js",
+      "allow": true
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2",
+      "allow": true
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2",
+      "allow": true
+    },
+    {
+      "url": "https://www.wixapis.com/oauth2/token",
+      "allow": false
+    }
+  ]
+}
