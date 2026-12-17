@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "ai-avatars",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "holograms",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "width": 1440,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "holograms",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "width": 768,
+    "height": 900,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "holograms",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "ai-avatars",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "holograms",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  }
+]

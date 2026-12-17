@@ -1,0 +1,777 @@
+[
+  {
+    "slug": "3d-animation",
+    "next": "3d-hair-and-clothing",
+    "label": "Hair & Clothing"
+  },
+  {
+    "slug": "3d-body-scanning",
+    "next": "photo-realistic-3d-character-models",
+    "label": "Character Modeling"
+  },
+  {
+    "slug": "3d-character-services",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "next": "realtime-integration",
+    "label": "Realtime Integration"
+  },
+  {
+    "slug": "3d-industries",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "3d-modeling-for-games",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "3d-rendering-services",
+    "next": "ai-avatars",
+    "label": "AI Avatars"
+  },
+  {
+    "slug": "3d-sports-fitness",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "advertising-agencies",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "ai-avatars",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "ai-avatars-for-advertising-studios",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "next": "motion-capture",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "cartoon",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "conversationalai",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "creatures",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "digital-fashion",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "facial-motion-capture-studio",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "gaming",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "holograms",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "immersive",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "influencers",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "medical",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "motion-capture",
+    "next": "3d-animation",
+    "label": "Animation"
+  },
+  {
+    "slug": "motion-capture-for-animation",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "motion-capture-for-games",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "motion-capture-for-music-videos-studios",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "motion-capture-for-sports",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "motion-capture-for-vr",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "music-videos",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "photo-realistic-3d-character-models",
+    "next": "body-and-facial-rigging",
+    "label": "Face & Body Rigging"
+  },
+  {
+    "slug": "realtime-integration",
+    "next": "3d-rendering-services",
+    "label": "Rendering"
+  },
+  {
+    "slug": "robotics",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "services/3d-body-scanning/advertising",
+    "next": "services/3d-modeling/advertising",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/conversational-ai",
+    "next": "services/3d-modeling/conversational-ai",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/creatures",
+    "next": "services/3d-modeling/creatures",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/events",
+    "next": "services/3d-modeling/events",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/fashion",
+    "next": "services/3d-modeling/fashion",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/gaming",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "services/3d-body-scanning/holograms",
+    "next": "services/3d-modeling/holograms",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/influencers",
+    "next": "services/3d-modeling/influencers",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/medical",
+    "next": "services/3d-modeling/medical",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/music-videos",
+    "next": "services/3d-modeling/music-videos",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/robotics",
+    "next": "services/3d-modeling/robotics",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/sports",
+    "next": "services/3d-modeling/sports",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/vfx",
+    "next": "services/3d-modeling/vfx",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-body-scanning/xr",
+    "next": "services/3d-modeling/xr",
+    "label": "3D Modeling"
+  },
+  {
+    "slug": "services/3d-modeling/advertising",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "services/3d-modeling/conversational-ai",
+    "next": "services/ai-avatars/conversational-ai",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/creatures",
+    "next": "services/ai-avatars/creatures",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/events",
+    "next": "services/ai-avatars/events",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/fashion",
+    "next": "services/ai-avatars/fashion",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/holograms",
+    "next": "services/ai-avatars/holograms",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/influencers",
+    "next": "services/ai-avatars/influencers",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/medical",
+    "next": "services/ai-avatars/medical",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/music-videos",
+    "next": "services/ai-avatars/music-videos",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/robotics",
+    "next": "services/ai-avatars/robotics",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/sports",
+    "next": "services/ai-avatars/sports",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/vfx",
+    "next": "services/ai-avatars/vfx",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/3d-modeling/xr",
+    "next": "services/ai-avatars/xr",
+    "label": "Ai Avatars"
+  },
+  {
+    "slug": "services/ai-avatars/conversational-ai",
+    "next": "services/animation/conversational-ai",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/creatures",
+    "next": "services/animation/creatures",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/events",
+    "next": "services/animation/events",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/fashion",
+    "next": "services/animation/fashion",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/gaming",
+    "next": "services/animation/gaming",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/holograms",
+    "next": "services/animation/holograms",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/influencers",
+    "next": "services/animation/influencers",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/medical",
+    "next": "services/animation/medical",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/music-videos",
+    "next": "services/animation/music-videos",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/robotics",
+    "next": "services/animation/robotics",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/sports",
+    "next": "services/animation/sports",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/vfx",
+    "next": "services/animation/vfx",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/ai-avatars/xr",
+    "next": "services/animation/xr",
+    "label": "Animation"
+  },
+  {
+    "slug": "services/animation/advertising",
+    "next": "services/character-rigging/advertising",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/conversational-ai",
+    "next": "services/character-rigging/conversational-ai",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/creatures",
+    "next": "services/character-rigging/creatures",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/events",
+    "next": "services/character-rigging/events",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/fashion",
+    "next": "services/character-rigging/fashion",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/gaming",
+    "next": "services/character-rigging/gaming",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/holograms",
+    "next": "services/character-rigging/holograms",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/influencers",
+    "next": "services/character-rigging/influencers",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/medical",
+    "next": "services/character-rigging/medical",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/music-videos",
+    "next": "services/character-rigging/music-videos",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/robotics",
+    "next": "services/character-rigging/robotics",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/sports",
+    "next": "services/character-rigging/sports",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/vfx",
+    "next": "services/character-rigging/vfx",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/animation/xr",
+    "next": "services/character-rigging/xr",
+    "label": "Character Rigging"
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "next": "services/hair-cloth/advertising",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/conversational-ai",
+    "next": "services/hair-cloth/conversational-ai",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/creatures",
+    "next": "services/hair-cloth/creatures",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/events",
+    "next": "services/hair-cloth/events",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/fashion",
+    "next": "services/hair-cloth/fashion",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/gaming",
+    "next": "services/hair-cloth/gaming",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/holograms",
+    "next": "services/hair-cloth/holograms",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/influencers",
+    "next": "services/hair-cloth/influencers",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/medical",
+    "next": "services/hair-cloth/medical",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/music-videos",
+    "next": "services/hair-cloth/music-videos",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/robotics",
+    "next": "services/hair-cloth/robotics",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/sports",
+    "next": "services/hair-cloth/sports",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/vfx",
+    "next": "services/hair-cloth/vfx",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/character-rigging/xr",
+    "next": "services/hair-cloth/xr",
+    "label": "Hair Cloth"
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "next": "services/motion-capture/advertising",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "next": "services/motion-capture/conversational-ai",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/creatures",
+    "next": "services/motion-capture/creatures",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "next": "services/motion-capture/events",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "next": "services/motion-capture/fashion",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/gaming",
+    "next": "services/motion-capture/gaming",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
+    "next": "services/motion-capture/holograms",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/influencers",
+    "next": "services/motion-capture/influencers",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/medical",
+    "next": "services/motion-capture/medical",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/music-videos",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "services/hair-cloth/robotics",
+    "next": "services/motion-capture/robotics",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/sports",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "services/hair-cloth/vfx",
+    "next": "services/motion-capture/vfx",
+    "label": "Motion Capture"
+  },
+  {
+    "slug": "services/hair-cloth/xr",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "services/motion-capture/advertising",
+    "next": "services/realtime-assets/advertising",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/conversational-ai",
+    "next": "services/realtime-assets/conversational-ai",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/creatures",
+    "next": "services/realtime-assets/creatures",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/events",
+    "next": "services/realtime-assets/events",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "next": "services/realtime-assets/fashion",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/gaming",
+    "next": "services/realtime-assets/gaming",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/holograms",
+    "next": "services/realtime-assets/holograms",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/influencers",
+    "next": "services/realtime-assets/influencers",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/medical",
+    "next": "services/realtime-assets/medical",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/robotics",
+    "next": "services/realtime-assets/robotics",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/motion-capture/vfx",
+    "next": "services/realtime-assets/vfx",
+    "label": "Realtime Assets"
+  },
+  {
+    "slug": "services/realtime-assets/advertising",
+    "next": "services/rendering/advertising",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/conversational-ai",
+    "next": "services/rendering/conversational-ai",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/creatures",
+    "next": "services/rendering/creatures",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/events",
+    "next": "services/rendering/events",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/fashion",
+    "next": "services/rendering/fashion",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/gaming",
+    "next": "services/rendering/gaming",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/holograms",
+    "next": "services/rendering/holograms",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/influencers",
+    "next": "services/rendering/influencers",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/medical",
+    "next": "services/rendering/medical",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/music-videos",
+    "next": "services/rendering/music-videos",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/robotics",
+    "next": "services/rendering/robotics",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/sports",
+    "next": "services/rendering/sports",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/vfx",
+    "next": "services/rendering/vfx",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/realtime-assets/xr",
+    "next": "services/rendering/xr",
+    "label": "Rendering"
+  },
+  {
+    "slug": "services/rendering/advertising",
+    "next": "services/3d-body-scanning/advertising",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/conversational-ai",
+    "next": "services/3d-body-scanning/conversational-ai",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/creatures",
+    "next": "services/3d-body-scanning/creatures",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/events",
+    "next": "services/3d-body-scanning/events",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/fashion",
+    "next": "services/3d-body-scanning/fashion",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/gaming",
+    "next": "services/3d-body-scanning/gaming",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/holograms",
+    "next": "services/3d-body-scanning/holograms",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/influencers",
+    "next": "services/3d-body-scanning/influencers",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/medical",
+    "next": "services/3d-body-scanning/medical",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/music-videos",
+    "next": "services/3d-body-scanning/music-videos",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/robotics",
+    "next": "services/3d-body-scanning/robotics",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/sports",
+    "next": "services/3d-body-scanning/sports",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/vfx",
+    "next": "services/3d-body-scanning/vfx",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "services/rendering/xr",
+    "next": "services/3d-body-scanning/xr",
+    "label": "3D Body Scanning"
+  },
+  {
+    "slug": "vfx",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  },
+  {
+    "slug": "xr",
+    "next": "3d-body-scanning",
+    "label": "Scanning"
+  }
+]
