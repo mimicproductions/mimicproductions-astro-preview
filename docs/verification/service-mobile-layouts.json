@@ -1,5 +1,15 @@
 [
   {
+    "slug": "3d-animation",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 5,
+    "sectionPatterns": []
+  },
+  {
     "slug": "3d-hair-and-clothing",
     "width": 320,
     "height": 568,
@@ -8,18 +18,6 @@
     "projectCards": 3,
     "storySections": 6,
     "sectionPatterns": []
-  },
-  {
-    "slug": "3d-body-scanning",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 3,
-    "sectionPatterns": [
-      "feature"
-    ]
   },
   {
     "slug": "3d-character-services",
@@ -45,29 +43,9 @@
     ]
   },
   {
-    "slug": "3d-animation",
+    "slug": "3d-body-scanning",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 5,
-    "sectionPatterns": []
-  },
-  {
-    "slug": "3d-animation",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 5,
-    "sectionPatterns": []
-  },
-  {
-    "slug": "3d-body-scanning",
-    "width": 360,
-    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -75,6 +53,16 @@
     "sectionPatterns": [
       "feature"
     ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
   },
   {
     "slug": "3d-character-services",
@@ -100,19 +88,19 @@
     ]
   },
   {
-    "slug": "3d-hair-and-clothing",
+    "slug": "3d-animation",
     "width": 360,
     "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
-    "storySections": 6,
+    "storySections": 5,
     "sectionPatterns": []
   },
   {
     "slug": "3d-body-scanning",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -120,6 +108,16 @@
     "sectionPatterns": [
       "feature"
     ]
+  },
+  {
+    "slug": "3d-hair-and-clothing",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
   },
   {
     "slug": "3d-character-services",
@@ -145,6 +143,18 @@
     ]
   },
   {
+    "slug": "3d-body-scanning",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 3,
+    "sectionPatterns": [
+      "feature"
+    ]
+  },
+  {
     "slug": "3d-animation",
     "width": 390,
     "height": 844,
@@ -155,13 +165,13 @@
     "sectionPatterns": []
   },
   {
-    "slug": "3d-hair-and-clothing",
-    "width": 390,
-    "height": 844,
+    "slug": "3d-animation",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
-    "storySections": 6,
+    "storySections": 5,
     "sectionPatterns": []
   },
   {
@@ -175,16 +185,6 @@
     "sectionPatterns": [
       "feature"
     ]
-  },
-  {
-    "slug": "3d-animation",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 5,
-    "sectionPatterns": []
   },
   {
     "slug": "3d-character-services",
@@ -218,59 +218,6 @@
     "projectCards": 3,
     "storySections": 6,
     "sectionPatterns": []
-  },
-  {
-    "slug": "3d-industries",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset",
-      "gallery",
-      "compact"
-    ]
-  },
-  {
-    "slug": "3d-rendering-services",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 6,
-    "sectionPatterns": []
-  },
-  {
-    "slug": "3d-modeling-for-games",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
   },
   {
     "slug": "3d-sports-fitness",
@@ -290,8 +237,8 @@
   },
   {
     "slug": "3d-rendering-services",
-    "width": 360,
-    "height": 800,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -300,8 +247,8 @@
   },
   {
     "slug": "3d-industries",
-    "width": 360,
-    "height": 800,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -326,6 +273,22 @@
     ]
   },
   {
+    "slug": "3d-modeling-for-games",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
     "slug": "3d-sports-fitness",
     "width": 360,
     "height": 800,
@@ -342,25 +305,9 @@
     ]
   },
   {
-    "slug": "3d-modeling-for-games",
+    "slug": "3d-rendering-services",
     "width": 360,
     "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "3d-rendering-services",
-    "width": 390,
-    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -369,8 +316,8 @@
   },
   {
     "slug": "3d-industries",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -411,19 +358,9 @@
     ]
   },
   {
-    "slug": "3d-rendering-services",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 6,
-    "sectionPatterns": []
-  },
-  {
     "slug": "3d-modeling-for-games",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -437,9 +374,19 @@
     ]
   },
   {
+    "slug": "3d-rendering-services",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
     "slug": "3d-industries",
-    "width": 430,
-    "height": 932,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -481,6 +428,59 @@
   },
   {
     "slug": "3d-modeling-for-games",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "3d-rendering-services",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "3d-industries",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact"
+    ]
+  },
+  {
+    "slug": "3d-modeling-for-games",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -513,6 +513,23 @@
     ]
   },
   {
+    "slug": "advertising-agencies",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "ai-avatars",
     "width": 320,
     "height": 568,
@@ -527,16 +544,6 @@
       "compact",
       "feature"
     ]
-  },
-  {
-    "slug": "body-and-facial-rigging",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 6,
-    "sectionPatterns": []
   },
   {
     "slug": "ai-avatars-for-advertising-studios",
@@ -572,8 +579,8 @@
   },
   {
     "slug": "advertising-agencies",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -589,30 +596,13 @@
   },
   {
     "slug": "body-and-facial-rigging",
-    "width": 360,
-    "height": 800,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
     "storySections": 6,
     "sectionPatterns": []
-  },
-  {
-    "slug": "advertising-agencies",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
   },
   {
     "slug": "ai-avatars-for-advertising-studios",
@@ -631,25 +621,9 @@
     ]
   },
   {
-    "slug": "ai-avatars",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
     "slug": "body-and-facial-rigging",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -658,22 +632,6 @@
   },
   {
     "slug": "ai-avatars",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "ai-avatars-for-advertising-studios",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -706,9 +664,41 @@
     ]
   },
   {
-    "slug": "body-and-facial-rigging",
+    "slug": "ai-avatars-for-advertising-studios",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "ai-avatars",
     "width": 430,
     "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -730,11 +720,35 @@
       "compact",
       "feature"
     ]
+  },
+  {
+    "slug": "body-and-facial-rigging",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
   },
   {
     "slug": "cartoon",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery"
+    ]
+  },
+  {
+    "slug": "cartoon",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -779,6 +793,36 @@
     ]
   },
   {
+    "slug": "cartoon",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery"
+    ]
+  },
+  {
+    "slug": "conversationalai",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
     "slug": "digital-fashion",
     "width": 320,
     "height": 568,
@@ -797,8 +841,8 @@
   },
   {
     "slug": "cartoon",
-    "width": 360,
-    "height": 800,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -810,26 +854,9 @@
     ]
   },
   {
-    "slug": "digital-fashion",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "conversationalai",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -860,9 +887,9 @@
     ]
   },
   {
-    "slug": "cartoon",
-    "width": 390,
-    "height": 844,
+    "slug": "digital-fashion",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -870,13 +897,16 @@
     "sectionPatterns": [
       "feature",
       "offset",
-      "gallery"
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
     ]
   },
   {
     "slug": "conversationalai",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -924,21 +954,7 @@
     ]
   },
   {
-    "slug": "cartoon",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery"
-    ]
-  },
-  {
-    "slug": "conversationalai",
+    "slug": "creatures",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -950,7 +966,23 @@
       "offset",
       "gallery",
       "compact",
-      "feature"
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "facial-motion-capture-studio",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 3,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact"
     ]
   },
   {
@@ -971,9 +1003,9 @@
     ]
   },
   {
-    "slug": "creatures",
-    "width": 430,
-    "height": 932,
+    "slug": "gaming",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -982,9 +1014,37 @@
       "feature",
       "offset",
       "gallery",
-      "compact",
+      "compact"
+    ]
+  },
+  {
+    "slug": "facial-motion-capture-studio",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 3,
+    "sectionPatterns": [
       "feature",
-      "offset"
+      "offset",
+      "gallery",
+      "compact"
+    ]
+  },
+  {
+    "slug": "gaming",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact"
     ]
   },
   {
@@ -1009,8 +1069,8 @@
   },
   {
     "slug": "gaming",
-    "width": 320,
-    "height": 568,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1023,18 +1083,23 @@
     ]
   },
   {
-    "slug": "facial-motion-capture-studio",
-    "width": 320,
-    "height": 568,
+    "slug": "holograms",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
-    "storySections": 3,
+    "storySections": 0,
     "sectionPatterns": [
       "feature",
       "offset",
       "gallery",
-      "compact"
+      "compact",
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
     ]
   },
   {
@@ -1055,44 +1120,9 @@
     ]
   },
   {
-    "slug": "gaming",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact"
-    ]
-  },
-  {
-    "slug": "holograms",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
     "slug": "facial-motion-capture-studio",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1122,21 +1152,6 @@
     ]
   },
   {
-    "slug": "gaming",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact"
-    ]
-  },
-  {
     "slug": "holograms",
     "width": 390,
     "height": 844,
@@ -1157,9 +1172,24 @@
     ]
   },
   {
+    "slug": "gaming",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact"
+    ]
+  },
+  {
     "slug": "facial-motion-capture-studio",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1189,21 +1219,6 @@
     ]
   },
   {
-    "slug": "gaming",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact"
-    ]
-  },
-  {
     "slug": "holograms",
     "width": 430,
     "height": 932,
@@ -1221,21 +1236,6 @@
       "gallery",
       "compact",
       "feature"
-    ]
-  },
-  {
-    "slug": "facial-motion-capture-studio",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 3,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact"
     ]
   },
   {
@@ -1295,18 +1295,6 @@
     ]
   },
   {
-    "slug": "motion-capture",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 7,
-    "sectionPatterns": [
-      "feature"
-    ]
-  },
-  {
     "slug": "medical",
     "width": 390,
     "height": 844,
@@ -1336,8 +1324,8 @@
   },
   {
     "slug": "motion-capture",
-    "width": 360,
-    "height": 800,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1354,6 +1342,58 @@
     "issues": [],
     "projectCards": 3,
     "storySections": 0,
+    "sectionPatterns": [
+      "feature"
+    ]
+  },
+  {
+    "slug": "motion-capture",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 7,
+    "sectionPatterns": [
+      "feature"
+    ]
+  },
+  {
+    "slug": "influencers",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "motion-capture",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 7,
+    "sectionPatterns": [
+      "feature"
+    ]
+  },
+  {
+    "slug": "motion-capture",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 7,
     "sectionPatterns": [
       "feature"
     ]
@@ -1376,9 +1416,9 @@
     ]
   },
   {
-    "slug": "influencers",
-    "width": 430,
-    "height": 932,
+    "slug": "motion-capture-for-games",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1392,97 +1432,57 @@
     ]
   },
   {
-    "slug": "motion-capture",
+    "slug": "motion-capture-for-animation",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "motion-capture-for-animation",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "motion-capture-for-games",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "motion-capture-for-animation",
     "width": 390,
     "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 7,
-    "sectionPatterns": [
-      "feature"
-    ]
-  },
-  {
-    "slug": "motion-capture",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 7,
-    "sectionPatterns": [
-      "feature"
-    ]
-  },
-  {
-    "slug": "motion-capture-for-animation",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "motion-capture-for-games",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "motion-capture-for-animation",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "motion-capture-for-music-videos-studios",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "motion-capture-for-games",
-    "width": 360,
-    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1512,38 +1512,6 @@
     ]
   },
   {
-    "slug": "motion-capture-for-animation",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "motion-capture-for-music-videos-studios",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
     "slug": "motion-capture-for-games",
     "width": 390,
     "height": 844,
@@ -1560,9 +1528,9 @@
     ]
   },
   {
-    "slug": "motion-capture-for-sports",
-    "width": 360,
-    "height": 800,
+    "slug": "motion-capture-for-music-videos-studios",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1592,9 +1560,25 @@
     ]
   },
   {
+    "slug": "motion-capture-for-sports",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
     "slug": "motion-capture-for-music-videos-studios",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1641,8 +1625,8 @@
   },
   {
     "slug": "motion-capture-for-music-videos-studios",
-    "width": 430,
-    "height": 932,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1672,9 +1656,9 @@
     ]
   },
   {
-    "slug": "motion-capture-for-vr",
-    "width": 320,
-    "height": 568,
+    "slug": "motion-capture-for-music-videos-studios",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1685,21 +1669,6 @@
       "gallery",
       "compact",
       "feature"
-    ]
-  },
-  {
-    "slug": "photo-realistic-3d-character-models",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 2,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact"
     ]
   },
   {
@@ -1722,6 +1691,65 @@
   },
   {
     "slug": "motion-capture-for-vr",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "music-videos",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset",
+      "gallery"
+    ]
+  },
+  {
+    "slug": "photo-realistic-3d-character-models",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 2,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact"
+    ]
+  },
+  {
+    "slug": "realtime-integration",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 6,
+    "sectionPatterns": []
+  },
+  {
+    "slug": "motion-capture-for-vr",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -1738,8 +1766,8 @@
   },
   {
     "slug": "realtime-integration",
-    "width": 320,
-    "height": 568,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1763,8 +1791,8 @@
   },
   {
     "slug": "music-videos",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1797,8 +1825,8 @@
   },
   {
     "slug": "realtime-integration",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1822,8 +1850,8 @@
   },
   {
     "slug": "music-videos",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1856,8 +1884,8 @@
   },
   {
     "slug": "realtime-integration",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -1878,34 +1906,6 @@
       "gallery",
       "compact"
     ]
-  },
-  {
-    "slug": "music-videos",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset",
-      "gallery"
-    ]
-  },
-  {
-    "slug": "realtime-integration",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 6,
-    "sectionPatterns": []
   },
   {
     "slug": "robotics",
@@ -1925,7 +1925,24 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/advertising",
+    "slug": "robotics",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-body-scanning/creatures",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -1942,7 +1959,7 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/creatures",
+    "slug": "services/3d-body-scanning/advertising",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -1977,25 +1994,8 @@
   },
   {
     "slug": "robotics",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-body-scanning/advertising",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2013,23 +2013,6 @@
     "slug": "services/3d-body-scanning/creatures",
     "width": 360,
     "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "robotics",
-    "width": 390,
-    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2062,8 +2045,8 @@
   },
   {
     "slug": "services/3d-body-scanning/advertising",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2081,6 +2064,23 @@
     "slug": "robotics",
     "width": 430,
     "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-body-scanning/advertising",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2129,6 +2129,23 @@
     ]
   },
   {
+    "slug": "services/3d-body-scanning/advertising",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-body-scanning/creatures",
     "width": 430,
     "height": 932,
@@ -2147,23 +2164,6 @@
   },
   {
     "slug": "services/3d-body-scanning/conversational-ai",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-body-scanning/advertising",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -2231,6 +2231,40 @@
     ]
   },
   {
+    "slug": "services/3d-body-scanning/holograms",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-body-scanning/gaming",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-body-scanning/events",
     "width": 390,
     "height": 844,
@@ -2265,9 +2299,9 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/gaming",
-    "width": 320,
-    "height": 568,
+    "slug": "services/3d-body-scanning/holograms",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2282,9 +2316,9 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/holograms",
-    "width": 320,
-    "height": 568,
+    "slug": "services/3d-body-scanning/gaming",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2334,8 +2368,8 @@
   },
   {
     "slug": "services/3d-body-scanning/holograms",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2351,8 +2385,25 @@
   },
   {
     "slug": "services/3d-body-scanning/gaming",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-body-scanning/gaming",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2368,8 +2419,8 @@
   },
   {
     "slug": "services/3d-body-scanning/holograms",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2401,57 +2452,6 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/gaming",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-body-scanning/holograms",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-body-scanning/gaming",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/3d-body-scanning/influencers",
     "width": 320,
     "height": 568,
@@ -2503,23 +2503,6 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/influencers",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/3d-body-scanning/music-videos",
     "width": 320,
     "height": 568,
@@ -2540,6 +2523,23 @@
     "slug": "services/3d-body-scanning/robotics",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-body-scanning/influencers",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2571,9 +2571,9 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/influencers",
-    "width": 430,
-    "height": 932,
+    "slug": "services/3d-body-scanning/robotics",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2605,9 +2605,9 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/robotics",
-    "width": 360,
-    "height": 800,
+    "slug": "services/3d-body-scanning/influencers",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2690,7 +2690,7 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/music-videos",
+    "slug": "services/3d-body-scanning/robotics",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -2707,7 +2707,7 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/robotics",
+    "slug": "services/3d-body-scanning/music-videos",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -2759,23 +2759,6 @@
   },
   {
     "slug": "services/3d-body-scanning/vfx",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-modeling/advertising",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -2809,6 +2792,23 @@
     ]
   },
   {
+    "slug": "services/3d-modeling/advertising",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-body-scanning/sports",
     "width": 390,
     "height": 844,
@@ -2877,9 +2877,9 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/sports",
-    "width": 430,
-    "height": 932,
+    "slug": "services/3d-body-scanning/vfx",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -2894,9 +2894,9 @@
     ]
   },
   {
-    "slug": "services/3d-body-scanning/vfx",
-    "width": 390,
-    "height": 844,
+    "slug": "services/3d-body-scanning/sports",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3064,7 +3064,7 @@
     ]
   },
   {
-    "slug": "services/3d-modeling/fashion",
+    "slug": "services/3d-modeling/events",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -3081,7 +3081,7 @@
     ]
   },
   {
-    "slug": "services/3d-modeling/events",
+    "slug": "services/3d-modeling/fashion",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -3149,6 +3149,23 @@
     ]
   },
   {
+    "slug": "services/3d-modeling/events",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-modeling/creatures",
     "width": 390,
     "height": 844,
@@ -3167,8 +3184,8 @@
   },
   {
     "slug": "services/3d-modeling/events",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3217,9 +3234,26 @@
     ]
   },
   {
+    "slug": "services/3d-modeling/holograms",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-modeling/events",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3251,40 +3285,6 @@
     ]
   },
   {
-    "slug": "services/3d-modeling/events",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-modeling/holograms",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/3d-modeling/holograms",
     "width": 360,
     "height": 800,
@@ -3303,23 +3303,6 @@
   },
   {
     "slug": "services/3d-modeling/influencers",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-modeling/medical",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -3353,6 +3336,23 @@
     ]
   },
   {
+    "slug": "services/3d-modeling/medical",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-modeling/music-videos",
     "width": 320,
     "height": 568,
@@ -3387,23 +3387,6 @@
     ]
   },
   {
-    "slug": "services/3d-modeling/medical",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/3d-modeling/holograms",
     "width": 430,
     "height": 932,
@@ -3422,6 +3405,23 @@
   },
   {
     "slug": "services/3d-modeling/music-videos",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-modeling/medical",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -3506,23 +3506,6 @@
     ]
   },
   {
-    "slug": "services/3d-modeling/medical",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/3d-modeling/music-videos",
     "width": 430,
     "height": 932,
@@ -3540,6 +3523,23 @@
     ]
   },
   {
+    "slug": "services/3d-modeling/medical",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-modeling/robotics",
     "width": 320,
     "height": 568,
@@ -3560,57 +3560,6 @@
     "slug": "services/3d-modeling/robotics",
     "width": 360,
     "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-modeling/sports",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-modeling/vfx",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/3d-modeling/xr",
-    "width": 320,
-    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3642,9 +3591,9 @@
     ]
   },
   {
-    "slug": "services/3d-modeling/vfx",
-    "width": 360,
-    "height": 800,
+    "slug": "services/3d-modeling/xr",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3660,8 +3609,8 @@
   },
   {
     "slug": "services/3d-modeling/sports",
-    "width": 360,
-    "height": 800,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3710,9 +3659,26 @@
     ]
   },
   {
+    "slug": "services/3d-modeling/vfx",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/3d-modeling/sports",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3728,8 +3694,8 @@
   },
   {
     "slug": "services/3d-modeling/vfx",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3762,6 +3728,23 @@
   },
   {
     "slug": "services/3d-modeling/sports",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-modeling/xr",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -3779,8 +3762,8 @@
   },
   {
     "slug": "services/3d-modeling/vfx",
-    "width": 430,
-    "height": 932,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3795,7 +3778,7 @@
     ]
   },
   {
-    "slug": "services/3d-modeling/xr",
+    "slug": "services/3d-modeling/sports",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -3815,6 +3798,23 @@
     "slug": "services/ai-avatars/conversational-ai",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/3d-modeling/vfx",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3847,40 +3847,6 @@
   },
   {
     "slug": "services/ai-avatars/creatures",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/events",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/fashion",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -3932,42 +3898,8 @@
   },
   {
     "slug": "services/ai-avatars/events",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/fashion",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/creatures",
-    "width": 390,
-    "height": 844,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -3999,7 +3931,7 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/events",
+    "slug": "services/ai-avatars/creatures",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -4017,8 +3949,25 @@
   },
   {
     "slug": "services/ai-avatars/fashion",
-    "width": 390,
-    "height": 844,
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/events",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4050,6 +3999,74 @@
     ]
   },
   {
+    "slug": "services/ai-avatars/fashion",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/events",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/fashion",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/gaming",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/ai-avatars/events",
     "width": 430,
     "height": 932,
@@ -4084,6 +4101,23 @@
     ]
   },
   {
+    "slug": "services/ai-avatars/gaming",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/ai-avatars/holograms",
     "width": 320,
     "height": 568,
@@ -4102,8 +4136,25 @@
   },
   {
     "slug": "services/ai-avatars/gaming",
-    "width": 320,
-    "height": 568,
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/holograms",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4153,8 +4204,8 @@
   },
   {
     "slug": "services/ai-avatars/gaming",
-    "width": 360,
-    "height": 800,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4170,8 +4221,8 @@
   },
   {
     "slug": "services/ai-avatars/holograms",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4221,8 +4272,8 @@
   },
   {
     "slug": "services/ai-avatars/holograms",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4237,7 +4288,7 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/gaming",
+    "slug": "services/ai-avatars/medical",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -4271,41 +4322,24 @@
     ]
   },
   {
+    "slug": "services/ai-avatars/music-videos",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/ai-avatars/medical",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/gaming",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/holograms",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -4339,9 +4373,9 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/medical",
-    "width": 430,
-    "height": 932,
+    "slug": "services/ai-avatars/music-videos",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4374,8 +4408,25 @@
   },
   {
     "slug": "services/ai-avatars/music-videos",
-    "width": 320,
-    "height": 568,
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/robotics",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4424,9 +4475,9 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/sports",
-    "width": 360,
-    "height": 800,
+    "slug": "services/ai-avatars/music-videos",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4442,8 +4493,8 @@
   },
   {
     "slug": "services/ai-avatars/robotics",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4458,7 +4509,7 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/music-videos",
+    "slug": "services/ai-avatars/sports",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -4492,43 +4543,9 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/sports",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/ai-avatars/robotics",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/music-videos",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4544,42 +4561,8 @@
   },
   {
     "slug": "services/ai-avatars/sports",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/music-videos",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/robotics",
-    "width": 430,
-    "height": 932,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4611,77 +4594,9 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/vfx",
+    "slug": "services/ai-avatars/sports",
     "width": 430,
     "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/advertising",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/conversational-ai",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/conversational-ai",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/advertising",
-    "width": 360,
-    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4699,6 +4614,125 @@
     "slug": "services/ai-avatars/xr",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/vfx",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/advertising",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/xr",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/advertising",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/conversational-ai",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/ai-avatars/xr",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/advertising",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4730,9 +4764,9 @@
     ]
   },
   {
-    "slug": "services/animation/advertising",
-    "width": 390,
-    "height": 844,
+    "slug": "services/ai-avatars/xr",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4748,23 +4782,6 @@
   },
   {
     "slug": "services/animation/conversational-ai",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/xr",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -4816,23 +4833,6 @@
   },
   {
     "slug": "services/animation/conversational-ai",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/ai-avatars/xr",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -4866,24 +4866,7 @@
     ]
   },
   {
-    "slug": "services/ai-avatars/xr",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/creatures",
+    "slug": "services/animation/conversational-ai",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -4903,6 +4886,23 @@
     "slug": "services/animation/events",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/creatures",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4968,9 +4968,9 @@
     ]
   },
   {
-    "slug": "services/animation/gaming",
-    "width": 320,
-    "height": 568,
+    "slug": "services/animation/events",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -4985,7 +4985,7 @@
     ]
   },
   {
-    "slug": "services/animation/holograms",
+    "slug": "services/animation/gaming",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -5019,9 +5019,26 @@
     ]
   },
   {
+    "slug": "services/animation/holograms",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/animation/events",
-    "width": 390,
-    "height": 844,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5056,23 +5073,6 @@
     "slug": "services/animation/holograms",
     "width": 360,
     "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/events",
-    "width": 430,
-    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5138,6 +5138,23 @@
     ]
   },
   {
+    "slug": "services/animation/influencers",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/animation/gaming",
     "width": 430,
     "height": 932,
@@ -5172,23 +5189,6 @@
     ]
   },
   {
-    "slug": "services/animation/influencers",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/animation/medical",
     "width": 320,
     "height": 568,
@@ -5240,9 +5240,9 @@
     ]
   },
   {
-    "slug": "services/animation/robotics",
-    "width": 320,
-    "height": 568,
+    "slug": "services/animation/influencers",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5291,9 +5291,9 @@
     ]
   },
   {
-    "slug": "services/animation/music-videos",
-    "width": 360,
-    "height": 800,
+    "slug": "services/animation/robotics",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5308,7 +5308,24 @@
     ]
   },
   {
-    "slug": "services/animation/robotics",
+    "slug": "services/animation/influencers",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/music-videos",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -5342,6 +5359,23 @@
     ]
   },
   {
+    "slug": "services/animation/robotics",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/animation/music-videos",
     "width": 390,
     "height": 844,
@@ -5362,74 +5396,6 @@
     "slug": "services/animation/robotics",
     "width": 390,
     "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/influencers",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/music-videos",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/robotics",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/influencers",
-    "width": 430,
-    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5461,9 +5427,9 @@
     ]
   },
   {
-    "slug": "services/animation/sports",
-    "width": 360,
-    "height": 800,
+    "slug": "services/animation/music-videos",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5495,9 +5461,43 @@
     ]
   },
   {
-    "slug": "services/character-rigging/advertising",
-    "width": 320,
-    "height": 568,
+    "slug": "services/animation/sports",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/robotics",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/vfx",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5530,57 +5530,6 @@
   },
   {
     "slug": "services/animation/vfx",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/advertising",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/sports",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/advertising",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -5600,40 +5549,6 @@
     "slug": "services/animation/xr",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/animation/vfx",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/advertising",
-    "width": 430,
-    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5682,9 +5597,77 @@
     ]
   },
   {
+    "slug": "services/animation/sports",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/animation/xr",
     "width": 390,
     "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/animation/xr",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5716,9 +5699,26 @@
     ]
   },
   {
-    "slug": "services/animation/xr",
-    "width": 430,
-    "height": 932,
+    "slug": "services/character-rigging/advertising",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/creatures",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5751,8 +5751,25 @@
   },
   {
     "slug": "services/character-rigging/creatures",
-    "width": 320,
-    "height": 568,
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/advertising",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5770,6 +5787,23 @@
     "slug": "services/character-rigging/events",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/creatures",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5801,7 +5835,7 @@
     ]
   },
   {
-    "slug": "services/character-rigging/creatures",
+    "slug": "services/character-rigging/events",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -5818,9 +5852,9 @@
     ]
   },
   {
-    "slug": "services/character-rigging/events",
-    "width": 360,
-    "height": 800,
+    "slug": "services/character-rigging/creatures",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5838,40 +5872,6 @@
     "slug": "services/character-rigging/conversational-ai",
     "width": 430,
     "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/creatures",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/events",
-    "width": 390,
-    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5903,9 +5903,9 @@
     ]
   },
   {
-    "slug": "services/character-rigging/creatures",
-    "width": 430,
-    "height": 932,
+    "slug": "services/character-rigging/events",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -5988,6 +5988,23 @@
     ]
   },
   {
+    "slug": "services/character-rigging/holograms",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/character-rigging/fashion",
     "width": 430,
     "height": 932,
@@ -6022,6 +6039,23 @@
     ]
   },
   {
+    "slug": "services/character-rigging/holograms",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/character-rigging/influencers",
     "width": 320,
     "height": 568,
@@ -6056,9 +6090,9 @@
     ]
   },
   {
-    "slug": "services/character-rigging/influencers",
-    "width": 360,
-    "height": 800,
+    "slug": "services/character-rigging/holograms",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -6073,7 +6107,7 @@
     ]
   },
   {
-    "slug": "services/character-rigging/holograms",
+    "slug": "services/character-rigging/medical",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -6107,6 +6141,57 @@
     ]
   },
   {
+    "slug": "services/character-rigging/holograms",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/influencers",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/medical",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/character-rigging/influencers",
     "width": 390,
     "height": 844,
@@ -6125,25 +6210,8 @@
   },
   {
     "slug": "services/character-rigging/medical",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/holograms",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -6175,77 +6243,9 @@
     ]
   },
   {
-    "slug": "services/character-rigging/medical",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/holograms",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/medical",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/character-rigging/music-videos",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/holograms",
-    "width": 430,
-    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -6277,6 +6277,23 @@
     ]
   },
   {
+    "slug": "services/character-rigging/robotics",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/character-rigging/music-videos",
     "width": 360,
     "height": 800,
@@ -6294,6 +6311,57 @@
     ]
   },
   {
+    "slug": "services/character-rigging/robotics",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/sports",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/robotics",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/character-rigging/music-videos",
     "width": 390,
     "height": 844,
@@ -6311,6 +6379,57 @@
     ]
   },
   {
+    "slug": "services/character-rigging/sports",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/vfx",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/robotics",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/character-rigging/music-videos",
     "width": 430,
     "height": 932,
@@ -6329,91 +6448,6 @@
   },
   {
     "slug": "services/character-rigging/sports",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/vfx",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/sports",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/vfx",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/robotics",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/sports",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -6431,40 +6465,6 @@
   },
   {
     "slug": "services/character-rigging/vfx",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/xr",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/character-rigging/robotics",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -6498,9 +6498,43 @@
     ]
   },
   {
+    "slug": "services/character-rigging/vfx",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/advertising",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/character-rigging/xr",
-    "width": 360,
-    "height": 800,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -6532,9 +6566,43 @@
     ]
   },
   {
-    "slug": "services/character-rigging/robotics",
-    "width": 390,
-    "height": 844,
+    "slug": "services/hair-cloth/advertising",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/character-rigging/xr",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -6566,9 +6634,60 @@
     ]
   },
   {
-    "slug": "services/character-rigging/robotics",
-    "width": 430,
-    "height": 932,
+    "slug": "services/hair-cloth/advertising",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/creatures",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/conversational-ai",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -6601,159 +6720,6 @@
   },
   {
     "slug": "services/hair-cloth/advertising",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/conversational-ai",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/advertising",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/conversational-ai",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/creatures",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/advertising",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/events",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/conversational-ai",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/creatures",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/advertising",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -6770,7 +6736,7 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/events",
+    "slug": "services/hair-cloth/creatures",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -6821,23 +6787,6 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/events",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/hair-cloth/creatures",
     "width": 430,
     "height": 932,
@@ -6855,6 +6804,125 @@
     ]
   },
   {
+    "slug": "services/hair-cloth/fashion",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/events",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/gaming",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/hair-cloth/events",
     "width": 430,
     "height": 932,
@@ -6872,211 +6940,41 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/fashion",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/fashion",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/holograms",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/influencers",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/fashion",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/influencers",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/holograms",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/influencers",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/fashion",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/holograms",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/influencers",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/holograms",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/hair-cloth/gaming",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/fashion",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -7094,8 +6992,59 @@
   },
   {
     "slug": "services/hair-cloth/gaming",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
     "width": 360,
     "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/gaming",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7113,6 +7062,74 @@
     "slug": "services/hair-cloth/medical",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/influencers",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/holograms",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/medical",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/influencers",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7144,7 +7161,7 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/gaming",
+    "slug": "services/hair-cloth/medical",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -7161,9 +7178,9 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/medical",
-    "width": 360,
-    "height": 800,
+    "slug": "services/hair-cloth/influencers",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7212,7 +7229,7 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/gaming",
+    "slug": "services/hair-cloth/medical",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -7229,9 +7246,9 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/medical",
-    "width": 390,
-    "height": 844,
+    "slug": "services/hair-cloth/influencers",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7280,40 +7297,6 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/robotics",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/medical",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/hair-cloth/music-videos",
     "width": 430,
     "height": 932,
@@ -7331,75 +7314,7 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/sports",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/sports",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/xr",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/vfx",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/sports",
+    "slug": "services/hair-cloth/robotics",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -7416,60 +7331,9 @@
     ]
   },
   {
-    "slug": "services/hair-cloth/xr",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/vfx",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/hair-cloth/sports",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/hair-cloth/xr",
-    "width": 390,
-    "height": 844,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7502,6 +7366,74 @@
   },
   {
     "slug": "services/hair-cloth/vfx",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/sports",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/vfx",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/xr",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/sports",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -7518,7 +7450,58 @@
     ]
   },
   {
+    "slug": "services/hair-cloth/vfx",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/advertising",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/hair-cloth/xr",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/hair-cloth/sports",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -7553,40 +7536,6 @@
   },
   {
     "slug": "services/motion-capture/advertising",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/conversational-ai",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/conversational-ai",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -7603,77 +7552,9 @@
     ]
   },
   {
-    "slug": "services/motion-capture/advertising",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/creatures",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/events",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/conversational-ai",
+    "slug": "services/hair-cloth/xr",
     "width": 390,
     "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/creatures",
-    "width": 360,
-    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7705,24 +7586,7 @@
     ]
   },
   {
-    "slug": "services/motion-capture/events",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/conversational-ai",
+    "slug": "services/hair-cloth/xr",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -7756,9 +7620,111 @@
     ]
   },
   {
-    "slug": "services/motion-capture/events",
+    "slug": "services/motion-capture/conversational-ai",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/creatures",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/conversational-ai",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/creatures",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/conversational-ai",
     "width": 390,
     "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/events",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7790,9 +7756,43 @@
     ]
   },
   {
-    "slug": "services/motion-capture/events",
+    "slug": "services/motion-capture/conversational-ai",
     "width": 430,
     "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/events",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7824,43 +7824,9 @@
     ]
   },
   {
-    "slug": "services/motion-capture/fashion",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/gaming",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/fashion",
-    "width": 360,
-    "height": 800,
+    "slug": "services/motion-capture/events",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7892,9 +7858,43 @@
     ]
   },
   {
+    "slug": "services/motion-capture/events",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/fashion",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/motion-capture/gaming",
-    "width": 360,
-    "height": 800,
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -7926,7 +7926,58 @@
     ]
   },
   {
+    "slug": "services/motion-capture/gaming",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/motion-capture/influencers",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/holograms",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/medical",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -7960,94 +8011,9 @@
     ]
   },
   {
-    "slug": "services/motion-capture/fashion",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/motion-capture/influencers",
     "width": 360,
     "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/influencers",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/holograms",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/gaming",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/influencers",
-    "width": 430,
-    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8080,42 +8046,42 @@
   },
   {
     "slug": "services/motion-capture/medical",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/holograms",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/motion-capture/medical",
     "width": 360,
     "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/influencers",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/gaming",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8147,9 +8113,43 @@
     ]
   },
   {
-    "slug": "services/motion-capture/vfx",
-    "width": 320,
-    "height": 568,
+    "slug": "services/motion-capture/holograms",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/influencers",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/medical",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8165,6 +8165,23 @@
   },
   {
     "slug": "services/motion-capture/robotics",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/vfx",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -8198,9 +8215,9 @@
     ]
   },
   {
-    "slug": "services/motion-capture/medical",
-    "width": 430,
-    "height": 932,
+    "slug": "services/realtime-assets/conversational-ai",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8215,7 +8232,7 @@
     ]
   },
   {
-    "slug": "services/motion-capture/vfx",
+    "slug": "services/motion-capture/robotics",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -8232,7 +8249,7 @@
     ]
   },
   {
-    "slug": "services/motion-capture/robotics",
+    "slug": "services/motion-capture/vfx",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -8266,7 +8283,24 @@
     ]
   },
   {
-    "slug": "services/motion-capture/vfx",
+    "slug": "services/realtime-assets/conversational-ai",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/robotics",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -8283,7 +8317,7 @@
     ]
   },
   {
-    "slug": "services/motion-capture/robotics",
+    "slug": "services/motion-capture/vfx",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -8317,6 +8351,40 @@
     ]
   },
   {
+    "slug": "services/realtime-assets/conversational-ai",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/motion-capture/robotics",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/motion-capture/vfx",
     "width": 430,
     "height": 932,
@@ -8351,7 +8419,7 @@
     ]
   },
   {
-    "slug": "services/motion-capture/robotics",
+    "slug": "services/realtime-assets/conversational-ai",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -8368,26 +8436,9 @@
     ]
   },
   {
-    "slug": "services/realtime-assets/conversational-ai",
+    "slug": "services/realtime-assets/events",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/conversational-ai",
-    "width": 360,
-    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8419,9 +8470,9 @@
     ]
   },
   {
-    "slug": "services/realtime-assets/conversational-ai",
-    "width": 390,
-    "height": 844,
+    "slug": "services/realtime-assets/fashion",
+    "width": 320,
+    "height": 568,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8436,7 +8487,7 @@
     ]
   },
   {
-    "slug": "services/realtime-assets/events",
+    "slug": "services/realtime-assets/gaming",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -8470,9 +8521,9 @@
     ]
   },
   {
-    "slug": "services/realtime-assets/conversational-ai",
-    "width": 430,
-    "height": 932,
+    "slug": "services/realtime-assets/events",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8488,8 +8539,42 @@
   },
   {
     "slug": "services/realtime-assets/fashion",
-    "width": 320,
-    "height": 568,
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/events",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/gaming",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8522,8 +8607,8 @@
   },
   {
     "slug": "services/realtime-assets/fashion",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8539,8 +8624,42 @@
   },
   {
     "slug": "services/realtime-assets/events",
-    "width": 360,
-    "height": 800,
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/gaming",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/fashion",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8572,94 +8691,9 @@
     ]
   },
   {
-    "slug": "services/realtime-assets/events",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/fashion",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/realtime-assets/gaming",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/events",
     "width": 430,
     "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/fashion",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/gaming",
-    "width": 360,
-    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8677,40 +8711,6 @@
     "slug": "services/realtime-assets/holograms",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/gaming",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/holograms",
-    "width": 360,
-    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8742,43 +8742,9 @@
     ]
   },
   {
-    "slug": "services/realtime-assets/gaming",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/realtime-assets/medical",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/holograms",
-    "width": 390,
-    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8811,25 +8777,8 @@
   },
   {
     "slug": "services/realtime-assets/holograms",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/influencers",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8847,57 +8796,6 @@
     "slug": "services/realtime-assets/medical",
     "width": 360,
     "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/influencers",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/medical",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/medical",
-    "width": 430,
-    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8929,6 +8827,57 @@
     ]
   },
   {
+    "slug": "services/realtime-assets/holograms",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/influencers",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/medical",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/realtime-assets/music-videos",
     "width": 360,
     "height": 800,
@@ -8946,9 +8895,77 @@
     ]
   },
   {
+    "slug": "services/realtime-assets/holograms",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/medical",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/influencers",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/realtime-assets/music-videos",
     "width": 390,
     "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/music-videos",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -8983,74 +9000,6 @@
     "slug": "services/realtime-assets/sports",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/music-videos",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/robotics",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/sports",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/robotics",
-    "width": 390,
-    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9082,24 +9031,7 @@
     ]
   },
   {
-    "slug": "services/realtime-assets/sports",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/vfx",
+    "slug": "services/realtime-assets/robotics",
     "width": 360,
     "height": 800,
     "overflow": 0,
@@ -9117,8 +9049,8 @@
   },
   {
     "slug": "services/realtime-assets/sports",
-    "width": 430,
-    "height": 932,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9136,6 +9068,74 @@
     "slug": "services/realtime-assets/xr",
     "width": 320,
     "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/robotics",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/vfx",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/sports",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/xr",
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9185,8 +9185,25 @@
   },
   {
     "slug": "services/realtime-assets/xr",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/realtime-assets/sports",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9219,23 +9236,6 @@
   },
   {
     "slug": "services/realtime-assets/xr",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/realtime-assets/xr",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -9252,77 +9252,9 @@
     ]
   },
   {
-    "slug": "services/rendering/conversational-ai",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/rendering/advertising",
     "width": 320,
     "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/conversational-ai",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/advertising",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/conversational-ai",
-    "width": 390,
-    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9354,9 +9286,26 @@
     ]
   },
   {
+    "slug": "services/rendering/conversational-ai",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/rendering/advertising",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9388,23 +9337,6 @@
     ]
   },
   {
-    "slug": "services/rendering/conversational-ai",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/rendering/creatures",
     "width": 360,
     "height": 800,
@@ -9422,9 +9354,26 @@
     ]
   },
   {
+    "slug": "services/rendering/conversational-ai",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/rendering/advertising",
-    "width": 430,
-    "height": 932,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9473,9 +9422,43 @@
     ]
   },
   {
+    "slug": "services/rendering/conversational-ai",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/rendering/events",
     "width": 390,
     "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/advertising",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9507,7 +9490,7 @@
     ]
   },
   {
-    "slug": "services/rendering/events",
+    "slug": "services/rendering/conversational-ai",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -9524,9 +9507,9 @@
     ]
   },
   {
-    "slug": "services/rendering/fashion",
-    "width": 320,
-    "height": 568,
+    "slug": "services/rendering/events",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9559,23 +9542,6 @@
   },
   {
     "slug": "services/rendering/fashion",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/influencers",
     "width": 320,
     "height": 568,
     "overflow": 0,
@@ -9627,6 +9593,57 @@
   },
   {
     "slug": "services/rendering/fashion",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/influencers",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/holograms",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/gaming",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -9660,9 +9677,77 @@
     ]
   },
   {
+    "slug": "services/rendering/fashion",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/rendering/holograms",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/gaming",
+    "width": 430,
+    "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/influencers",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/holograms",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9695,91 +9780,6 @@
   },
   {
     "slug": "services/rendering/influencers",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/gaming",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/holograms",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/influencers",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/gaming",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/holograms",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -9830,9 +9830,77 @@
     ]
   },
   {
+    "slug": "services/rendering/robotics",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
     "slug": "services/rendering/medical",
     "width": 360,
     "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/music-videos",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/robotics",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/medical",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -9864,75 +9932,7 @@
     ]
   },
   {
-    "slug": "services/rendering/robotics",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/rendering/music-videos",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/sports",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/robotics",
-    "width": 360,
-    "height": 800,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/medical",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -9949,7 +9949,7 @@
     ]
   },
   {
-    "slug": "services/rendering/music-videos",
+    "slug": "services/rendering/robotics",
     "width": 390,
     "height": 844,
     "overflow": 0,
@@ -9983,26 +9983,9 @@
     ]
   },
   {
-    "slug": "services/rendering/robotics",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
     "slug": "services/rendering/sports",
-    "width": 390,
-    "height": 844,
+    "width": 360,
+    "height": 800,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -10037,6 +10020,23 @@
     "slug": "services/rendering/robotics",
     "width": 430,
     "height": 932,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "services/rendering/sports",
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -10099,6 +10099,88 @@
       "compact",
       "feature",
       "offset"
+    ]
+  },
+  {
+    "slug": "vfx",
+    "width": 320,
+    "height": 568,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "services/rendering/vfx",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "vfx",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
+    ]
+  },
+  {
+    "slug": "services/rendering/xr",
+    "width": 360,
+    "height": 800,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature",
+      "offset"
+    ]
+  },
+  {
+    "slug": "vfx",
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "issues": [],
+    "projectCards": 3,
+    "storySections": 0,
+    "sectionPatterns": [
+      "feature",
+      "offset",
+      "gallery",
+      "compact",
+      "feature"
     ]
   },
   {
@@ -10119,25 +10201,9 @@
     ]
   },
   {
-    "slug": "vfx",
-    "width": 320,
-    "height": 568,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
     "slug": "services/rendering/vfx",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -10153,8 +10219,8 @@
   },
   {
     "slug": "services/rendering/xr",
-    "width": 360,
-    "height": 800,
+    "width": 390,
+    "height": 844,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -10170,8 +10236,8 @@
   },
   {
     "slug": "vfx",
-    "width": 360,
-    "height": 800,
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -10182,23 +10248,6 @@
       "gallery",
       "compact",
       "feature"
-    ]
-  },
-  {
-    "slug": "services/rendering/vfx",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
     ]
   },
   {
@@ -10219,9 +10268,9 @@
     ]
   },
   {
-    "slug": "services/rendering/xr",
-    "width": 390,
-    "height": 844,
+    "slug": "services/rendering/vfx",
+    "width": 430,
+    "height": 932,
     "overflow": 0,
     "issues": [],
     "projectCards": 3,
@@ -10236,23 +10285,7 @@
     ]
   },
   {
-    "slug": "vfx",
-    "width": 390,
-    "height": 844,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
-    ]
-  },
-  {
-    "slug": "services/rendering/vfx",
+    "slug": "services/rendering/xr",
     "width": 430,
     "height": 932,
     "overflow": 0,
@@ -10283,39 +10316,6 @@
       "compact",
       "feature",
       "offset"
-    ]
-  },
-  {
-    "slug": "services/rendering/xr",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature",
-      "offset"
-    ]
-  },
-  {
-    "slug": "vfx",
-    "width": 430,
-    "height": 932,
-    "overflow": 0,
-    "issues": [],
-    "projectCards": 3,
-    "storySections": 0,
-    "sectionPatterns": [
-      "feature",
-      "offset",
-      "gallery",
-      "compact",
-      "feature"
     ]
   },
   {
