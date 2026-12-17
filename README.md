@@ -121,3 +121,5 @@ Mobile verification covers all 336 routes at 320, 360, 390 and 430 pixels. Conte
 Text-only editorial grids span a sole child across both tracks. Long standalone desktop copy uses balanced text columns, and single-card contrast sections avoid nested panels. The empty-column audit covers all 336 routes at 1920, 1440, 768, 390 and 320 pixels, with 1,680 checks passing.
 
 The static-page review covers 42 pages at desktop, tablet and phone widths. Twelve pages replace oversized heading sidebars beside long content with headings above balanced prose or numbered card grids. Phone cards stack into one column. The privacy reading layout remains unchanged.
+
+Service-page verification covers 155 routes. Lone capability cards fill their column, desktop card tracks match the item count, and odd tablet rows span the remaining space. Mobile cards stack in one column. Hero copy sits above the contrast overlay. Service checks include 775 spacing checks, 465 card-grid checks and 620 phone-layout checks.
